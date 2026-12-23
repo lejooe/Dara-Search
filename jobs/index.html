@@ -27,7 +27,7 @@ body{margin:0;background:var(--creme);color:var(--texte);font:16px/1.55 Manrope,
 h1,h2,h3,p{margin:0}a{color:inherit}
 input,select,button{font:inherit;color:inherit}
 input,select{width:100%;height:48px;border:1px solid #d5c8b9;border-radius:10px;background:#fff;padding:0 14px}
-button{cursor:pointer}
+button{cursor:pointer}[hidden]{display:none!important}
 :focus-visible{outline:3px solid var(--sable);outline-offset:2px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border:0;border-radius:99px;background:var(--brun);color:#fff;font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}
 .btn:hover{background:var(--cuivre)}
@@ -45,8 +45,11 @@ button{cursor:pointer}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 40px);background:var(--brun2);color:#fff;padding:14px 20px;border-radius:14px;box-shadow:0 8px 28px rgba(0,0,0,.3);z-index:9}.top nav a{text-decoration:none}.top nav a:hover{text-decoration:underline}
 .hero h1{font-weight:300;font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.02em;max-width:13em;padding-top:clamp(18px,4vw,48px)}
 .hero p{font-size:18px;color:rgba(255,255,255,.82);max-width:34em;margin-top:18px}
-.find{display:flex;gap:10px;max-width:640px;margin-top:30px;padding-bottom:clamp(40px,6vw,76px)}
-.find input{height:56px;border:0;font-size:17px}.find .btn{height:56px;background:var(--sable);color:var(--brun2)}.find .btn:hover{background:#fff}
+#sug{position:absolute;top:62px;left:0;right:0;z-index:20;background:#fff;color:var(--texte);border-radius:12px;box-shadow:0 14px 40px rgba(0,0,0,.28);padding:6px;max-height:340px;overflow:auto}
+#sug button{display:flex;justify-content:space-between;gap:12px;width:100%;text-align:left;background:none;border:0;border-radius:8px;padding:11px 12px;font-size:16px}#sug button:hover,#sug button[aria-selected=true]{background:var(--lin)}#sug i{font-style:normal;font-size:14px;color:var(--gris);white-space:nowrap}
+.note{background:var(--lin);border-radius:12px;padding:14px 18px;margin-bottom:12px}.note .link{min-height:0;margin-left:6px}
+.find{position:relative;display:flex;gap:10px;max-width:640px;margin-top:30px;padding-bottom:clamp(40px,6vw,76px)}
+.find input{height:56px;border:0;font-size:17px;color:var(--texte)}.find input::placeholder{color:var(--gris);opacity:1}.find .btn{height:56px;background:var(--sable);color:var(--brun2)}.find .btn:hover{background:#fff}
 .slim h1,.slim p,.slim .find{display:none}
 @media(max-width:640px){.top nav a{display:none}.find .btn{padding:0 18px}}
 </style>
@@ -54,7 +57,7 @@ button{cursor:pointer}
  <div class="top"><span class="brand"><img src="/assets/logo-dara.svg" alt="Dara" width="93" height="24">Jobs</span><nav><a href="https://www.dara-advisory.com/">Dara Search</a><a href="#recruter">Vous recrutez ?</a><button id="mine" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.2 12.8a5 5 0 0 1 7.1-7.1l.7.7.7-.7a5 5 0 0 1 7.1 7.1z"/></svg>Mes offres <b id="nm">0</b></button></nav></div>
  <h1>Votre prochain poste est en Afrique</h1>
  <p>Les postes qualifiés du continent ouverts à la diaspora, réunis au même endroit. Gratuit, sans inscription.</p>
- <form class="find" id="find"><input id="q" type="search" aria-label="Rechercher un poste ou une entreprise" placeholder="Poste ou entreprise"><button class="btn">Chercher</button></form>
+ <form class="find" id="find"><input id="q" type="search" aria-label="Rechercher un poste ou une entreprise" placeholder="Poste ou entreprise" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug" aria-autocomplete="list"><div id="sug" role="listbox" aria-label="Suggestions" hidden></div><button class="btn">Chercher</button></form>
 </div></header>
 
 <style>
@@ -65,6 +68,8 @@ main{padding-block:clamp(28px,4vw,48px)}
 .chip i{font-style:normal;opacity:.65}
 .fl{width:22px;height:22px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
 .sel{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:16px}
+.sel .chip{align-self:end;justify-content:center;min-height:48px;border-radius:10px}.acts{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 20px}
+@media(max-width:640px){.bar{flex-wrap:wrap}.acts{justify-content:flex-start}.sel .chip{padding:0 8px;gap:6px;white-space:nowrap;font-size:14px;order:1;grid-column:1/-1}}
 .sel label{font-size:14px;color:var(--gris);display:grid;gap:4px}.sel select{color:var(--texte)}
 .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:26px 0 12px;min-height:44px}
 .bar h2{font-size:20px;font-weight:600}
@@ -103,15 +108,16 @@ main{padding-block:clamp(28px,4vw,48px)}
  <div id="fil">
  <div class="quick" id="quick" role="group" aria-label="Pays"></div>
  <div class="sel">
-  <label>Autre pays<select id="pays"><option value="">Tous les pays</option></select></label>
+  <label>Pays<select id="pays"><option value="">Tous les pays</option></select></label>
   <label>Métier<select id="metier"><option value="">Tous les métiers</option></select></label>
-  <label>Niveau<select id="niveau"><option value="">Tous les niveaux</option><option value="j">Jeune diplômé, moins de 5 ans</option><option value="c">Confirmé, 5 ans et plus</option></select></label>
-  <label>Langue<select id="langue"><option value="">Toutes les langues</option><option value="f">Français demandé</option><option value="e">Anglais, français non exigé</option></select></label>
-  <label>Trier par<select id="tri"><option value="s">Sélection Dara d'abord</option><option value="d">Plus récentes</option><option value="x">Date limite proche</option></select></label>
+  <label>Niveau<select id="niveau"><option value="">Tous les niveaux</option></select></label>
+  <button class="chip" id="langue" type="button" aria-pressed="false">Français demandé <i></i></button>
+  <label>Trier par<select id="tri"><option value="s">Sélection Dara d'abord</option><option value="d">Plus récentes</option></select></label>
  </div></div>
- <div class="bar"><h2 id="count" aria-live="polite">Chargement des offres…</h2><button class="link" id="reset" hidden>Effacer les filtres</button></div>
+ <div class="bar"><h2 id="count" aria-live="polite">Chargement des offres…</h2><div class="acts"><button class="link" id="lien" hidden>Copier le lien</button><button class="link" id="reset" hidden>Effacer les filtres</button></div></div>
  <p id="since" hidden></p>
  <div id="wa" hidden><a class="btn" target="_blank" rel="noopener">Envoyer ma liste sur WhatsApp</a><span>Choisissez votre propre conversation pour la garder, ou un proche pour la partager.</span></div>
+ <div class="note" id="note" role="status" hidden></div>
  <div id="l1"></div>
  <div id="l2"></div>
  <div class="more"><button class="btn" id="more" hidden>Voir plus d'offres</button></div>
@@ -125,20 +131,20 @@ h2.big{font-size:clamp(28px,3.4vw,40px);font-weight:300;line-height:1.12;letter-
 .rec{background:var(--brun);color:#fff;padding-block:clamp(40px,6vw,72px)}.rec h2.big{color:#fff}
 .offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:32px}
 .offers div{border-top:1px solid rgba(255,255,255,.3);padding-top:18px}.offers h3{font-size:19px;font-weight:600}.offers p{color:rgba(255,255,255,.78);margin-top:6px}
-.rec .mail{display:inline-block;margin-top:34px;font-size:clamp(19px,2.6vw,28px);font-weight:300;overflow-wrap:anywhere}
-#opt{background:none;border:0;padding:0;font-size:14px;text-decoration:underline}
+.offers .btn{margin-top:20px;background:#fff;color:var(--brun)}.offers .btn:hover{background:var(--sable)}
+footer .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}footer img{display:block;opacity:.8}footer a{text-decoration:none}footer a:hover{color:#fff}@media(max-width:480px){footer .w{gap:8px;font-size:12px;flex-wrap:nowrap;white-space:nowrap}footer img{width:50px;height:auto}}
 footer{background:var(--brun2);color:rgba(255,255,255,.65);font-size:14px;padding-block:26px}
+@media(max-width:760px){.row .de{display:none}}
 @media(max-width:760px){.offers{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="rec" id="recruter"><div class="w">
  <h2 class="big">Vous recrutez en Afrique ?</h2>
  <div class="offers">
-  <div><h3>Offre relayée</h3><p>Envoyez-nous le lien. Si le poste est qualifié et ouvert à la diaspora, nous le publions gratuitement.</p></div>
-  <div><h3>Mandat Dara Search</h3><p>Pour vos postes stratégiques, nous cherchons, évaluons et vous présentons les candidats.</p></div>
+  <div><h3>Publier une offre</h3><p>Envoyez-nous le lien de votre annonce. Si le poste correspond à notre sélection, nous la publions gratuitement.</p><a class="btn" data-t="entreprise-offre" href="mailto:recruitment@dara-advisory.com?subject=Offre%20%C3%A0%20publier%20sur%20Dara%20Jobs">Envoyer une offre</a></div>
+  <div><h3>Nous confier un recrutement</h3><p>Pour vos postes stratégiques, nous cherchons, évaluons et vous présentons les candidats.</p><a class="btn" data-t="entreprise-mandat" href="mailto:recruitment@dara-advisory.com?subject=Recrutement%20%C3%A0%20confier%20%C3%A0%20Dara%20Search">Parler à Dara Search</a></div>
  </div>
- <a class="mail" href="mailto:recruitment@dara-advisory.com">recruitment@dara-advisory.com</a>
 </div></section>
-<footer><div class="w">© 2026 Dara Search SAS. <a href="https://www.dara-advisory.com/#mentions">Mentions légales</a>. Les candidatures se font sur le site de chaque employeur. Le niveau est parfois déduit de l'intitulé du poste. Les logos appartiennent à leurs propriétaires. Nous comptons les visites sans cookies, avec Umami. <button id="opt">Ne pas me compter</button></div></footer>
+<footer><div class="w"><img src="/assets/logo-dara.svg" alt="Dara" width="62" height="16"><span>© 2026 Dara Search SAS</span><a href="/#mentions">Mentions légales</a></div></footer>
 
 <script>
 {
@@ -146,10 +152,71 @@ const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=
 const P={ci:"Côte d'Ivoire",sn:'Sénégal',bj:'Bénin',cm:'Cameroun',cd:'RD Congo',bi:'Burundi',ng:'Nigeria',ke:'Kenya',gh:'Ghana',rw:'Rwanda',ug:'Ouganda',et:'Éthiopie',eg:'Égypte',za:'Afrique du Sud',mw:'Malawi',mz:'Mozambique',tz:'Tanzanie'};
 const FR=['ci','sn','bj','cm','cd','bi'],TODAY=new Date(new Date().setHours(0,0,0,0));
 const day=s=>{const[a,b,c]=s.split('-');return new Date(a,b-1,c)},nice=s=>day(s).toLocaleDateString('fr-FR',{day:'numeric',month:'long'});
-const track=(n,j,k=0)=>{if(!window.umami)return void(k<8&&setTimeout(()=>track(n,j,k+1),600));try{window.umami.track(n,j?{offre:`${j.t}, ${j.e}`.slice(0,200),pays:j.c.length>2?'Plusieurs pays':j.c.map(c=>P[c]).join(', ')}:undefined)}catch{}};
+const track=(n,j,k=0)=>{if(!window.umami)return void(k<8&&setTimeout(()=>track(n,j,k+1),600));try{window.umami.track(n,j?.raw||(j?{offre:`${j.t}, ${j.e}`.slice(0,200),pays:j.c.length>2?'Plusieurs pays':j.c.map(c=>P[c]).join(', ')}:undefined))}catch{}};
 const flag=c=>`<img class="fl" src="flags/${c}.svg" alt="">`;
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-let J=[],zone='',n=20,seen=null;
+let J=[],zone='',fr=false,n=20,seen=null;
+const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
+// Niveau : junior relevé dans l'annonce, direction d'après l'intitulé
+const NV={j:'Junior',c:'Confirmé',d:'Direction'};
+const level=j=>j.n==='j'?'j':j.f==='Direction générale'||/\b(director|directeur|directrice|head|chief|general manager|managing director|vice president|vp)\b/.test(norm(j.t))?'d':'c';
+// Recherche : mots français (et anglais courants) -> intitulés réels, souvent en anglais
+const SY=[
+ [/(assistante?|responsable) rh/,/ressources humaines/],
+ [/jeunes? diplome\w*|graduate\w*/,/graduate|jeunes? diplome|junior/],
+ [/(chef\w*|gestion\w*|directeur) (de |d')?projets?|project manage\w*/,/\bproject|\bprogram|travaux/],
+ [/chef\w* (de |d')?produits?|product manage\w*/,/product manager|chef de produit/],
+ [/control\w* (de |d')?gestion/,/fp&a|financial (planning|analysis)|controller|controle de gestion/],
+ [/(service|relations?) clients?|customer\w*/,/customer|\bclient|\bcrm\b|merchant experience/],
+ [/(affaires|relations) (publiques|institutionnelles)/,/government relations|regulatory|public affairs/],
+ [/ressources? humaines?|human resources?|\bd?rh\b|\bhr\b/,/ressources humaines/],
+ [/recrut\w*/,/recruit|recrut|\btalent/],
+ [/\bdaf\b|\bcfo\b|directeurs? (administratifs? et )?financiers?|directrices? (administratives? et )?financieres?/,/head of finance|finance director|fp&a director|financial officer|directeur financier/],
+ [/analystes? financi[a-z]*|financial analysts?/,/financial analy|financial planning|fp&a|investment/],
+ [/charge\w* d'affaires?/,/account manager|business develop|relationship/],
+ [/jurist\w*|avocat\w*|lawyer\w*/,/\blegal|counsel|jurist|responsable juridique/],
+ [/compliance/,/compliance|conformite/],
+ [/comptab\w*|accounting/,/accountant|accounting|accounts payable|comptab/],
+ [/ventes?|vendeu\w*/,/\bsales\b|account manager|\bvente/],
+ [/ingenieu\w*|engineer\w*/,/engineer|ingenieur|travaux/],
+ [/stag\w+|alternan\w*|intern(ship)?s?/,/\bintern(ship)?\b|\bstag|trainee|alternan/],
+ [/directeurs?|directrices?|directors?|\bdg\b/,/\bdirection\b/],
+ [/responsables?|managers?/,/manager|responsable|\blead\b|\bhead\b/],
+ [/analystes?|analysts?/,/analyst/],
+ [/auditeu\w*|auditrices?/,/audit/],
+ [/tresor\w*/,/treasury|tresor/],
+ [/fiscal\w*|impots?/,/\btax\b|fiscal/],
+ [/achats?|acheteu\w*|approvisionne\w*/,/procurement|purchas|buyer|\bachat|raw materials/],
+ [/financi[eè]r\w*/,/finance/],
+ [/fraudes?/,/fraud/],
+ [/blanchiment|\blcb\b/,/\baml\b|financial crime/],
+ [/communication\w*|reseaux sociaux/,/social media|communicat|\bbrand/],
+ [/publicit\w*/,/\bpaid\b|advertis|publicit/],
+ [/marques?/,/\bbrand|marque/],
+ [/partenariats?/,/partnership|partenariat/],
+ [/m ?& ?a|m and a|fusions?.{1,4}acquisitions?|mergers?( (&|and) acquisitions?)?/,/corporate development|\bm&a\b|merger|fusion/],
+ [/private equity|capital.investissement|(investment bank\w*|banque d'(investissement|affaires))/,/\binvest|banker/],
+ [/strateg\w*/,/strateg|corporate development|expansion/],
+ [/investisse\w*/,/invest|banker/],
+ [/banquiers?/,/banker/],
+ [/\bpaie\b|remuneration\w*/,/compensation|payroll|\bpaie\b/],
+ [/informatique|\bit\b/,/technical|developer|software|engineer|\bai\b/],
+ [/transports?/,/logist|fleet|transport/],
+ [/teletravail|distanciel/,/\bremote\b|teletravail/],
+ [/debutante?s?/,/junior/],
+ [/\brdc\b/,/rd congo/],[/\brci\b/,/cote d'ivoire/]
+].map(([a,b])=>[new RegExp((''+a).slice(1,-1).replace(/^(?!\\b)/,'\\b(?:')+(/^\/\\b/.test(''+a)?'':')(?![a-z])')),b]);
+const SEC=/^(hotel|tourism|fintech|banque|bancaire|ong(?=$)|onu(?=$)|energie|petrole|agroaliment|agricol|cacao|chocolat|ciment|drone|paiement|boisson|construction|btp|crypto|maritime|electri)/;
+const STOP=/^(de|du|des|d|l|le|la|les|un|une|en|et|a|au|aux|dans|the|of|in|and|for|emplois?|postes?|offres?|jobs?|travail|afrique)$/;
+function parse(v){
+ let q=norm(v).replace(/[’`]/g,"'").trim();const out=[];
+ for(const[a,b]of SY){const m=q.match(a);if(m){out.push(j=>b.test(j.k)||j.k.includes(m[0]));q=q.replace(m[0],' ')}}
+ for(let w of q.split(/[\s,;/]+/)){
+  w=w.replace(/^[dl]'(?=\w)/,'').replace(/^[^\w]+|[^\w]+$/g,'');if(!w||STOP.test(w))continue;
+  const x=w.length>4?w.replace(/[sx]$/,''):w,re=new RegExp('\\b'+x.replace(/[^\w]/g,'\\$&')+(x.length<3?'\\b':'')),sec=x.match(SEC)?.[1];
+  out.push(j=>re.test(j.k)||sec&&j.w.includes(sec));
+ }
+ return out}
 const E={"Accor": "Groupe hôtelier français, avec des marques comme Sofitel, Fairmont et Novotel.", "BERD": "Banque européenne de développement, qui finance des entreprises et des projets, dont en Afrique.", "Banque africaine de développement": "Institution panafricaine basée à Abidjan, qui finance le développement du continent.", "Barry Callebaut": "Fabricant suisse de chocolat, qui achète et transforme le cacao en Afrique.", "CMA CGM": "Groupe français de transport maritime et de logistique, basé à Marseille.", "Cauridor": "Fintech de transferts d'argent et de paiements en Afrique.", "Coca-Cola": "Groupe américain de boissons, présent dans la plupart des pays africains.", "Dangote": "Premier groupe industriel du Nigeria : ciment, raffinage, engrais et alimentation.", "GiveDirectly": "ONG qui verse de l'argent directement aux ménages les plus pauvres.", "IFC (Banque mondiale)": "Filiale de la Banque mondiale qui investit dans les entreprises privées.", "Jumia": "Site de vente en ligne présent dans plusieurs pays d'Afrique.", "Kuda": "Banque en ligne nigériane, sans agence.", "Lesaffre": "Groupe familial français, spécialiste des levures et de la fermentation.", "Louis Dreyfus Company": "Négociant mondial de matières premières agricoles.", "Luno": "Plateforme d'achat et de vente de cryptomonnaies.", "M-KOPA": "Fintech née au Kenya, qui finance smartphones et motos électriques par petits paiements quotidiens.", "Moniepoint": "Fintech nigériane de paiement et de services bancaires pour les commerçants.", "Nestlé": "Groupe agroalimentaire suisse, fabricant de Maggi et Nescafé.", "One Acre Fund": "ONG qui fournit semences, crédit et formation aux petits agriculteurs d'Afrique.", "Ozow": "Fintech sud-africaine de paiement par virement instantané.", "SGS": "Groupe suisse d'inspection, de contrôle et de certification.", "Schneider Electric": "Groupe français d'équipements électriques et d'automatismes.", "SpaceX (Starlink)": "Groupe spatial américain, qui déploie l'internet par satellite Starlink.", "TotalEnergies": "Groupe français de l'énergie, avec un large réseau de stations-service en Afrique.", "UNOPS": "Agence de l'ONU spécialisée dans les infrastructures et la gestion de projets.", "VINCI Construction": "Groupe français de construction, actif en Afrique à travers Sogea-Satom.", "Visa": "Réseau mondial de paiement par carte.", "Wave": "Application de paiement mobile très utilisée en Afrique de l'Ouest.", "Zipline": "Entreprise américaine qui livre médicaments et colis par drone, dont au Rwanda et au Ghana."},HOME='https://www.dara-advisory.com/jobs/';
 try{const x=JSON.parse(localStorage.getItem('dara-vu'));if(Array.isArray(x))seen=new Set(x)}catch{}
 const inZone=(j,z)=>!z||(z==='fr'?j.c.some(c=>FR.includes(c)):j.c.includes(z));
@@ -161,60 +228,143 @@ const logo=j=>LG[j.e]?`<img class="lo" src="logos/${LG[j.e]}.png" alt="" loading
 const heart=j=>`<button class="fav" data-u="${esc(j.u)}" aria-pressed="${fav.has(j.u)}" aria-label="Sauvegarder l'offre ${esc(j.t)}"><svg viewBox="0 0 24 24"><path d="M12 20.5 4.2 12.8a5 5 0 0 1 7.1-7.1l.7.7.7-.7a5 5 0 0 1 7.1 7.1z"/></svg></button>`;
 const LA={f:'Français demandé',e:'Anglais, français non exigé'};
 const fresh=j=>!!seen&&!seen.has(j.u);
-const exp=j=>j.x||(j.n==='j'?'Moins de 5 ans':'5 ans et plus');
 const tags=j=>(j.s?'<span class="tag">Sélection Dara</span>':'')+(fresh(j)?'<span class="tag new">Nouveau</span>':'');
-const row=j=>`<article class="row"><div class="hd">${logo(j)}<div>${tags(j)}<h3><a href="#${j.id}">${esc(j.t)}</a></h3><p class="co">${esc(j.e)}</p><div class="meta"><span>${j.c.slice(0,3).map(flag).join('')}${esc(place(j))}</span><span>${esc(exp(j))}</span>${j.l?`<span class="end">Avant le ${nice(j.l)}</span>`:''}${j.g==='f'?'<span>Français demandé</span>':''}${age(j)?`<span>${age(j)}</span>`:''}</div></div></div><div class="side">${heart(j)}<a class="btn" href="#${j.id}" aria-label="Voir l'offre : ${esc(j.t)}, ${esc(j.e)}">Voir l'offre</a></div></article>`;
+const row=j=>`<article class="row"><div class="hd">${logo(j)}<div>${tags(j)}<h3><a href="#${j.id}">${esc(j.t)}</a></h3><p class="co">${esc(j.e)}</p>${E[j.e]?`<p class="de">${esc(E[j.e])}</p>`:''}<div class="meta"><span>${j.c.slice(0,3).map(flag).join('')}${esc(place(j))}</span>${j.x?`<span>${esc(j.x)}</span>`:''}${j.l?`<span class="end">Avant le ${nice(j.l)}</span>`:''}${j.g==='f'?'<span>Français demandé</span>':''}${age(j)?`<span>${age(j)}</span>`:''}</div></div></div><div class="side">${heart(j)}<a class="btn" href="#${j.id}" aria-label="Voir l'offre : ${esc(j.t)}, ${esc(j.e)}">Voir l'offre</a></div></article>`;
 function draw(){
- const q=norm($('q').value.trim()).split(/\s+/).filter(Boolean),f=$('metier').value,l=$('niveau').value,s=$('tri').value,g=$('langue').value;
+ const Q=$('q').value.trim(),R=search(Q),hit=new Set(R.r),f=$('metier').value,l=$('niveau').value,s=$('tri').value;
  const kept=J.filter(j=>fav.has(j.u)).length;$('nm').textContent=kept;$('mine').setAttribute('aria-pressed',mine);
- const r=J.filter(j=>inZone(j,zone)&&(!f||j.f===f)&&(!l||j.n===l)&&(!g||j.g===g)&&(!mine||fav.has(j.u))&&q.every(w=>j.k.includes(w)));
- r.sort((a,b)=>s==='s'?(b.s||0)-(a.s||0)||b.d.localeCompare(a.d):s==='x'?(a.l||'9').localeCompare(b.l||'9')||b.d.localeCompare(a.d):b.d.localeCompare(a.d));
+ // Chaque liste compte les offres selon les autres filtres actifs
+ const base=J.filter(j=>(!mine||fav.has(j.u))&&hit.has(j));
+ const T={z:j=>inZone(j,zone),f:j=>!f||j.f===f,l:j=>!l||j.lv===l,g:j=>!fr||j.g==='f'};
+ const but=k=>base.filter(j=>Object.keys(T).every(x=>x===k||T[x](j)));
+ const r=but(''),bz=but('z'),bf=but('f'),bl=but('l'),count=(o,c)=>{o.text=o.dataset.t+` (${c})`};
+ for(const o of $('pays').options)if(o.value)count(o,bz.filter(j=>inZone(j,o.value)).length);
+ for(const o of $('metier').options)if(o.value)count(o,bf.filter(j=>j.f===o.value).length);
+ for(const o of $('niveau').options)if(o.value)count(o,bl.filter(j=>j.lv===o.value).length);
+ for(const c of $('quick').children)c.querySelector('i').textContent=bz.filter(j=>inZone(j,c.dataset.z)).length;
+ $('langue').setAttribute('aria-pressed',fr);$('langue').querySelector('i').textContent=but('g').filter(j=>j.g==='f').length;
+ r.sort((a,b)=>s==='s'?(b.s||0)-(a.s||0)||b.d.localeCompare(a.d):b.d.localeCompare(a.d));
  $('count').textContent=mine?(r.length?`Mes offres : ${r.length}`:'Mes offres'):r.length?`${r.length} offre${r.length>1?'s':''}`:'Aucune offre';
- $('reset').textContent=mine?'Voir toutes les offres':'Effacer les filtres';$('reset').hidden=!(q.length||f||l||zone||g||mine);
- const k=!!zone+!!f+!!l+!!g;$('nf').textContent=k?`(${k})`:'';
+ if(!mine&&(R.m==='proche'||R.m==='rien')&&r.length)$('count').textContent=R.m==='rien'?'Sélection Dara':`${r.length} offre${r.length>1?'s':''} proche${r.length>1?'s':''}`;
+ note(R,Q,r.length);
+ $('reset').textContent=mine?'Voir toutes les offres':'Effacer les filtres';const on=!!($('q').value.trim()||f||l||zone||fr);$('reset').hidden=!(on||mine);$('lien').hidden=!on||mine;$('lien').textContent='Copier le lien';
+ const k=!!zone+!!f+!!l+!!fr;$('nf').textContent=k?`(${k})`:'';
  $('l1').innerHTML=r.length?r.slice(0,5).map(row).join(''):mine&&!kept?'<div class="none">Vous n\'avez encore rien sauvegardé. Cliquez sur le cœur d\'une offre pour la retrouver ici.</div>':'<div class="none">Aucune offre pour le moment. Élargissez les filtres ou effacez-les.</div>';
  $('l2').innerHTML=r.slice(5,n).map(row).join('');
  $('more').hidden=r.length<=n;
  $('wa').hidden=!(mine&&r.length);
  if(mine&&r.length)$('wa').firstChild.href='https://wa.me/?text='+encodeURIComponent('Ma liste Dara Jobs\n\n'+r.slice(0,20).map(j=>`${j.t}, ${j.e} (${place(j)})${j.l?`, avant le ${nice(j.l)}`:''}\n${HOME}#${j.id}`).join('\n\n')+(r.length>20?`\n\net ${r.length-20} autres sur ${HOME}`:''));
  for(const b of $('quick').children)b.setAttribute('aria-pressed',b.dataset.z===zone);
- $('pays').value=[...$('pays').options].some(o=>o.value===zone)?zone:'';
+ $('pays').value=zone;save();empty(R.m==='proche'||R.m==='rien'?0:1,R.f);
 }
+function note(R,q,c){const e=$('note'),fl=zone||$('metier').value||$('niveau').value||fr;let t='';
+ if(q&&!mine){const b=`« ${esc(q)} »`;
+  if(!c&&R.r.length&&fl&&R.m!=='rien')t=`${R.r.length} offre${R.r.length>1?'s correspondent':' correspond'} à votre recherche sans les filtres.<button class="link" data-clear>Retirer les filtres</button>`;
+  else if(R.m==='faute')t=`Résultats pour « ${esc(R.c)} ».`;
+  else if(R.m==='proche'&&c)t=`Pas d'offre exacte pour ${b}. Voici les plus proches${R.f?`, en ${esc(R.f)}`.replace('en niveau','au niveau'):''}.`;
+  else if(R.m==='rien')t=`Pas d'offre pour ${b} en ce moment.${c?' Voici notre sélection.':''}`}
+ e.innerHTML=t;e.hidden=!t}
+$('note').onclick=e=>{if(e.target.closest('[data-clear]')){zone='';fr=false;$('metier').value=$('niveau').value='';go()}};
+// Les filtres vivent dans l'adresse, pour partager une recherche
+const GEN=/^(managers?|directors?|leads?|heads?|officers?|specialists?|associates?|analysts?|assistants?|consultants?|coordinators?|supervisors?|partners?|agents?|advisors?|responsables?|directeurs?|chefs?|seniors?|juniors?|groups?|experts?|engineers?|planners?|owners?|operations?|general|regional|area|department|business|projects?|international|national|corporate|and|of|the|de|du|des|la|le|les|en|et|d|l)$/;
+const toks=v=>norm(v).replace(/œ/g,'oe').replace(/[^a-z0-9&+]+/g,' ').trim().split(' ').filter(Boolean),st=w=>w.length>4?w.replace(/[sx]$/,''):w;
+let MT=null,ML=null,VO=null;
+// Dictionnaire des métiers (ESCO, français et anglais), chargé quand on commence à chercher
+const metiers=()=>ML||(ML=fetch('metiers.json').then(r=>r.json()).then(d=>{MT=d.m.map(l=>{const[a,b,f,e]=l.split('|');const x=[...f.split(';'),...e.split(';')].filter(Boolean);return{f:a===''?'':d.c[a],nm:b,l:x.map(t=>t.split(' ').map(st))}});cache.clear();draw()}).catch(()=>{ML=null}));
+const cache=new Map;
+function concepts(w){ // métiers dont un intitulé contient tous les mots cherchés, les plus proches d'abord
+ if(!MT||!w.length)return[];const o=[];
+ for(const m of MT){let b=0;for(const t of m.l){if(w.every((x,i)=>t.some(y=>y===x||i===w.length-1&&x.length>3&&y.startsWith(x))))b=Math.max(b,w.length/t.length)}if(b)o.push([b,m])}
+ return o.sort((a,b)=>b[0]-a[0]).slice(0,25)}
+const inTitle=(j,t)=>t.some(x=>!GEN.test(x))&&t.every(x=>j.tt.has(x));
+function near(a,b,m){ // distance entre deux mots, bornée
+ if(Math.abs(a.length-b.length)>m)return 9;let p=[...Array(b.length+1).keys()],pp;
+ for(let i=1;i<=a.length;i++){const c=[i];for(let k=1;k<=b.length;k++){c[k]=Math.min(p[k]+1,c[k-1]+1,p[k-1]+(a[i-1]!==b[k-1]));if(i>1&&k>1&&a[i-1]===b[k-2]&&a[i-2]===b[k-1])c[k]=Math.min(c[k],pp[k-2]+1)}pp=p;p=c}return p[b.length]}
+function fix(v){ // faute de frappe : mot connu le plus proche
+ if(!VO){VO=new Map;const add=(w,n)=>w.length>3&&VO.set(w,(VO.get(w)||0)+n);J.forEach(j=>j.k.split(/[^a-z]+/).forEach(w=>add(w,50)));'comptable juriste avocat finance financier marketing vente ingenieur logistique recrutement tresorerie fiscaliste auditeur investissement partenariat communication directeur responsable stage banque hotel strategie informatique acheteur'.split(' ').forEach(w=>add(w,200));if(MT)MT.forEach(m=>m.l.forEach(t=>t.forEach(w=>add(w,1))))}
+ let ch=false;const o=toks(v).map(w=>{if(w.length<5||VO.has(w)||VO.has(st(w)))return w;let b=null,s=1e9;for(const[x,n]of VO){const m=w.length>7?2:1;const d=near(w,x,m);if(d<=m){const z=d*1000-n;if(z<s){s=z;b=x}}}if(b){ch=true;return b}return w});
+ return ch?o.join(' '):''}
+function exact(v){const t=parse(v),a=t.length?J.filter(j=>t.every(f=>f(j))):J;if(a.length)return a;
+ const w=toks(v).filter(x=>!STOP.test(x)).map(st);if(!w.length)return[];const c=concepts(w);
+ return J.filter(j=>c.some(([b,m])=>b>=.5&&m.l.some(t=>inTitle(j,t))))}
+function search(v){v=v.trim();if(!v)return{m:'',r:J};if(cache.has(v))return cache.get(v);
+ let o,a=exact(v);
+ if(a.length)o={m:'',r:a};
+ else{const c=fix(v),b=c?exact(c):[];
+  if(b.length)o={m:'faute',r:b,c};
+  else if(/\b(stag\w+|alternan\w*|interns?|internships?)\b/.test(norm(v)))o={m:'proche',r:J.filter(j=>j.lv==='j'),f:'niveau Junior'};
+  else{const w=toks(c||v).filter(x=>!STOP.test(x)).map(st),vo={};let cs=concepts(w);if(!cs.length&&w.length>1)cs=w.filter(x=>!GEN.test(x)&&x.length>3).flatMap(x=>concepts([x]).slice(0,6));
+   cs.slice(0,10).forEach(([b,m])=>{const k=m.f||'-';vo[k]=(vo[k]||0)+b**3});const f=Object.keys(vo).sort((x,y)=>vo[y]-vo[x])[0];
+   const place=J.filter(j=>w.some(x=>x.length>3&&norm([j.v,...j.c.map(c=>P[c])].join(' ')).includes(x)));
+   let r=f&&f!=='-'?J.filter(j=>j.f===f):[];if(r.length&&place.length){const z=r.filter(j=>place.includes(j));if(z.length)r=z}
+   o=r.length?{m:'proche',r,f}:place.length?{m:'proche',r:place,f:''}:{m:'rien',r:J.filter(j=>j.s)}}}
+ cache.set(v,o);return o}
+const params=()=>{const p=new URLSearchParams,q=$('q').value.trim();if(q)p.set('q',q);if(zone)p.set('pays',zone==='fr'?'afrique-francophone':slug(P[zone]));if($('metier').value)p.set('metier',slug($('metier').value));if($('niveau').value)p.set('niveau',slug(NV[$('niveau').value]));if(fr)p.set('langue','francais');return p};
+const KEYS=['q','pays','metier','niveau','langue'];
+function save(){const u=new URL(location.href);KEYS.forEach(k=>u.searchParams.delete(k));params().forEach((v,k)=>u.searchParams.set(k,v));
+ // Appel direct au prototype : Umami compterait sinon chaque filtre comme une visite
+ if(u.href!==location.href)try{History.prototype.replaceState.call(history,history.state,'',u)}catch{}}
+function load(){const p=new URLSearchParams(location.search),pick=(i,k,f)=>{const o=[...$(i).options].find(o=>o.value&&f(o)===p.get(k));if(o)$(i).value=o.value};
+ $('q').value=(p.get('q')||'').slice(0,80);const z=p.get('pays');zone=z==='afrique-francophone'?'fr':Object.keys(P).find(c=>slug(P[c])===z&&J.some(j=>j.c.includes(c)))||'';
+ pick('metier','metier',o=>slug(o.value));pick('niveau','niveau',o=>slug(NV[o.value]));fr=p.get('langue')==='francais'}
+let te;const told=new Set;
+function empty(c,f){clearTimeout(te);const q=norm($('q').value.trim()).slice(0,60);if(c||mine||q.length<3||/[@\d]{1}/.test(q)||told.has(q))return;
+ te=setTimeout(()=>{told.add(q);track('recherche-vide',{raw:{recherche:q,propose:f||'sélection'}})},2000)}
 function route(){
  const j=J.find(j=>'#'+j.id===location.hash);
  $('offres').hidden=!!j;$('fiche').hidden=!j;document.querySelector('.hero').classList.toggle('slim',!!j);
  if(!j){return}
  const link=HOME+'#'+j.id,msg=encodeURIComponent(`${j.t}, ${j.e} (${place(j)})\n${link}`);
  const near=J.filter(o=>o!==j&&(o.f===j.f||o.e===j.e)&&o.c.some(c=>j.c.includes(c)||FR.includes(c)&&j.c.some(x=>FR.includes(x)))).slice(0,3);
- $('fiche').innerHTML=`<p><a href="#offres">← Toutes les offres</a></p><div style="margin-top:18px">${logo(j)}</div><h1>${esc(j.t)}</h1><p class="co">${esc(j.e)}</p><p class="de">${esc(E[j.e])}</p><dl><div><dt>Lieu</dt><dd>${j.c.slice(0,5).map(flag).join('')}${esc((j.v?j.v+', ':'')+j.c.map(c=>P[c]).join(', '))}</dd></div><div><dt>Expérience</dt><dd>${esc(exp(j))}</dd></div><div><dt>Métier</dt><dd>${esc(j.f)}</dd></div><div><dt>Langue</dt><dd>${LA[j.g]||'Non précisée'}</dd></div><div><dt>Date limite</dt><dd>${j.l?nice(j.l):'Non précisée'}</dd></div></dl><div class="act"><a class="btn" href="${esc(j.u)}" target="_blank" rel="noopener">Postuler sur le site de l'employeur</a><a class="btn o" href="https://wa.me/?text=${msg}" target="_blank" rel="noopener">Partager sur WhatsApp</a><button class="btn o" id="cp">Copier le lien</button>${heart(j)}</div><p class="rep">Le poste n'est plus ouvert ? <a href="mailto:recruitment@dara-advisory.com?subject=${encodeURIComponent('Offre expirée : '+j.t+', '+j.e)}&body=${encodeURIComponent(link)}">Signaler une offre expirée</a></p>${near.length?`<h2>Offres proches</h2>${near.map(row).join('')}`:''}`;
+ $('fiche').innerHTML=`<p><a href="#offres">← Toutes les offres</a></p><div style="margin-top:18px">${logo(j)}</div><h1>${esc(j.t)}</h1><p class="co">${esc(j.e)}</p><p class="de">${esc(E[j.e])}</p><dl><div><dt>Lieu</dt><dd>${j.c.slice(0,5).map(flag).join('')}${esc((j.v?j.v+', ':'')+j.c.map(c=>P[c]).join(', '))}</dd></div><div><dt>Expérience</dt><dd>${j.x?esc(j.x):"À voir dans l'annonce"}</dd></div><div><dt>Métier</dt><dd>${esc(j.f)}</dd></div><div><dt>Langue</dt><dd>${LA[j.g]||'Non précisée'}</dd></div><div><dt>Date limite</dt><dd>${j.l?nice(j.l):'Non précisée'}</dd></div></dl><div class="act"><a class="btn" href="${esc(j.u)}" target="_blank" rel="noopener">Postuler sur le site de l'employeur</a><a class="btn o" href="https://wa.me/?text=${msg}" target="_blank" rel="noopener">Partager sur WhatsApp</a><button class="btn o" id="cp">Copier le lien</button>${heart(j)}</div><p class="rep">Le poste n'est plus ouvert ? <a href="mailto:recruitment@dara-advisory.com?subject=${encodeURIComponent('Offre expirée : '+j.t+', '+j.e)}&body=${encodeURIComponent(link)}">Signaler une offre expirée</a></p>${near.length?`<h2>Offres proches</h2>${near.map(row).join('')}`:''}`;
  $('fiche').querySelector('.act a').onclick=()=>track('postuler',j);$('fiche').querySelector('.act a.o').onclick=()=>track('partage-whatsapp',j);track('offre-ouverte',j);
  $('cp').onclick=async()=>{track('copie-lien',j);try{await navigator.clipboard.writeText(link);$('cp').textContent='Lien copié'}catch{$('cp').textContent='Copie impossible ici'}};
  scrollTo(0,0);
 }
 const go=()=>{n=20;draw()};
 fetch('jobs.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
- const ids={};J=d.filter(j=>!j.l||day(j.l)>=TODAY).map(j=>({...j,id:(b=>{ids[b]=(ids[b]||0)+1;return ids[b]>1?b+'-'+ids[b]:b})('offre-'+norm(j.t+' '+j.e).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,70)),k:norm([j.t,j.e,j.v,j.f,...j.c.map(c=>P[c])].join(' '))}));
+ const ids={};J=d.filter(j=>!j.l||day(j.l)>=TODAY).map(j=>({...j,id:(b=>{ids[b]=(ids[b]||0)+1;return ids[b]>1?b+'-'+ids[b]:b})('offre-'+norm(j.t+' '+j.e).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,70)),lv:level(j),w:norm(E[j.e]||''),tt:new Set(toks(j.t).map(st)),k:norm([j.t,j.e,j.v,j.f,NV[level(j)],...j.c.map(c=>P[c])].join(' ')).replace(/’/g,"'")}));
  const by=z=>J.filter(j=>inZone(j,z)).length;
- $('quick').innerHTML=[['','Tous'],['fr','Afrique francophone'],['ci',P.ci],['sn',P.sn],['bj',P.bj],['ng',P.ng],['ke',P.ke]].map(([z,t])=>`<button class="chip" data-z="${z}">${z.length===2&&z!=='fr'?flag(z):''}${t} <i>${by(z)}</i></button>`).join('');
- const cs=Object.keys(P).sort((a,b)=>P[a].localeCompare(P[b],'fr'));
- for(const c of cs){$('pays').add(new Option(`${P[c]} (${by(c)})`,c))}
- for(const f of [...new Set(J.map(j=>j.f))].sort((a,b)=>a.localeCompare(b,'fr'))){$('metier').add(new Option(f,f))}
+ $('quick').innerHTML=[['','Tous'],['fr','Afrique francophone'],['ci',P.ci],['sn',P.sn]].map(([z,t])=>`<button class="chip" data-z="${z}">${z.length===2&&z!=='fr'?flag(z):''}${t} <i>${by(z)}</i></button>`).join('');
+ const add=(i,t,v)=>{const o=new Option(t,v);o.dataset.t=t;$(i).add(o)};
+ add('pays','Afrique francophone','fr');
+ for(const c of Object.keys(P).filter(by).sort((a,b)=>P[a].localeCompare(P[b],'fr')))add('pays',P[c],c);
+ for(const l in NV)add('niveau',NV[l],l);
+ for(const f of [...new Set(J.map(j=>j.f))].sort((a,b)=>a.localeCompare(b,'fr')))add('metier',f,f);
  if(seen){const c=J.filter(fresh).length;if(c){$('since').hidden=false;$('since').textContent=`${c} nouvelle${c>1?'s':''} offre${c>1?'s':''} depuis votre dernière visite`}}
- draw();route();addEventListener('hashchange',route);
+ load();if($('q').value)metiers();draw();route();addEventListener('hashchange',route);
  try{localStorage.setItem('dara-vu',JSON.stringify(J.map(j=>j.u)))}catch{}
 }).catch(()=>{$('count').textContent="Les offres n'ont pas pu être chargées. Rechargez la page."});
 $('quick').onclick=e=>{const b=e.target.closest('button');if(b){zone=b.dataset.z;go()}};
 $('pays').onchange=e=>{zone=e.target.value;go()};
-$('q').oninput=go;for(const i of['metier','niveau','langue','tri'])$(i).onchange=go;
-$('find').onsubmit=e=>{e.preventDefault();if($('offres').hidden){location.hash='offres'}$('offres').scrollIntoView({behavior:'smooth'})};
+let cur=-1,SG=[];
+function suggest(){const v=$('q').value,w=norm(v).trim();SG=[];cur=-1;if(w.length>1){
+  const ac=v.trim().toLowerCase()!==w&&v.trim().toLowerCase();const at=t=>{if(ac&&!t.toLowerCase().includes(ac))return false;const x=norm(t);return x.startsWith(w)||x.includes(' '+w)||x.includes("'"+w)},seenT=new Set,push=(t,k,c,run)=>{if(c&&SG.length<7&&!seenT.has(norm(t))){seenT.add(norm(t));SG.push({t,k,c,run})}};
+  const text=t=>()=>{$('q').value=t};
+  for(const o of $('metier').options)if(o.value&&at(o.value))push(o.value,'Métier',J.filter(j=>j.f===o.value).length,()=>{$('q').value='';$('metier').value=o.value});
+  for(const c in P)if(at(P[c]))push(P[c],'Pays',J.filter(j=>j.c.includes(c)).length,()=>{$('q').value='';zone=c});
+  for(const e of new Set(J.map(j=>j.e)))if(at(e))push(e,'Entreprise',J.filter(j=>j.e===e).length,text(e));
+  if(MT){let k=0;const c=MT.filter(m=>m.nm&&norm(m.nm).startsWith(w)).sort((a,b)=>a.nm.length-b.nm.length).slice(0,12);for(const m of c){if(k>2)break;const x=exact(m.nm);if(x.length&&x.length<J.length){push(m.nm[0].toUpperCase()+m.nm.slice(1),'Métier',x.length,text(m.nm));k++}}}
+  for(const j of J)if(at(j.t))push(j.t,j.e,J.filter(x=>x.t===j.t).length,text(j.t))}
+ $('sug').innerHTML=SG.map((x,i)=>`<button type="button" role="option" id="s${i}" aria-selected="false" tabindex="-1"><span>${esc(x.t)}</span><i>${esc(x.k)}${x.c>1||x.k==='Métier'||x.k==='Pays'?` · ${x.c}`:''}</i></button>`).join('');
+ show(SG.length>0)}
+function show(o){$('sug').hidden=!o;$('q').setAttribute('aria-expanded',o);if(!o){cur=-1;$('q').removeAttribute('aria-activedescendant')}}
+function take(i){SG[i].run();show(false);track('suggestion',{raw:{choix:SG[i].t.slice(0,100)}});go();$('q').blur();if($('offres').hidden)location.hash='offres';$('offres').scrollIntoView({behavior:'smooth'})}
+$('sug').onpointerdown=e=>e.preventDefault();$('sug').onclick=e=>{const b=e.target.closest('button');if(b)take(+b.id.slice(1))};
+$('q').onfocus=()=>{metiers();if($('q').value.trim())suggest()};$('q').onblur=()=>setTimeout(()=>show(false),120);
+$('q').onkeydown=e=>{if($('sug').hidden)return;if(e.key==='Escape'){show(false);e.preventDefault()}else if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();cur=(cur+(e.key==='ArrowDown'?1:-1)+SG.length)%SG.length;[...$('sug').children].forEach((b,i)=>b.setAttribute('aria-selected',i===cur));$('q').setAttribute('aria-activedescendant','s'+cur);$('sug').children[cur].scrollIntoView({block:'nearest'})}else if(e.key==='Enter'&&cur>=0){e.preventDefault();take(cur)}};
+$('q').oninput=()=>{metiers();go();suggest()};for(const i of['metier','niveau','tri'])$(i).onchange=go;
+$('langue').onclick=()=>{fr=!fr;go()};
+$('lien').onclick=async()=>{track('copie-recherche');try{await navigator.clipboard.writeText(HOME+'?'+params());$('lien').textContent='Lien copié'}catch{$('lien').textContent='Copie impossible ici'}};
+$('find').onsubmit=e=>{e.preventDefault();show(false);if($('offres').hidden){location.hash='offres'}$('offres').scrollIntoView({behavior:'smooth'})};
 $('wa').firstChild.onclick=()=>track('liste-whatsapp');
-$('opt').onclick=()=>{try{localStorage.setItem('umami.disabled','1');toast('Vos visites ne seront plus comptées sur cet appareil.')}catch{}};
+document.querySelectorAll('.offers .btn').forEach(a=>a.onclick=()=>track(a.dataset.t));
 $('mine').onclick=()=>{const l=!$('offres').hidden;mine=l?!mine:true;if(!l)location.hash='offres';go();$('offres').scrollIntoView({behavior:'smooth'})};
 let tm;const toast=m=>{$('toast').textContent=m;$('toast').hidden=false;clearTimeout(tm);tm=setTimeout(()=>$('toast').hidden=true,4500)};
 document.addEventListener('click',e=>{const b=e.target.closest('.fav');if(!b)return;const u=b.dataset.u;const add=!fav.has(u);if(add)track('sauvegarde',J.find(j=>j.u===u));add?fav.add(u):fav.delete(u);toast(add?'Sauvegardée dans « Mes offres », sur cet appareil.':'Retirée de « Mes offres ».');try{localStorage.setItem('dara-fav',JSON.stringify([...fav]))}catch{}
  for(const x of document.querySelectorAll('.fav'))x.setAttribute('aria-pressed',fav.has(x.dataset.u));if(mine)draw();else $('nm').textContent=J.filter(j=>fav.has(j.u)).length});
 $('tog').onclick=()=>{const o=$('fil').classList.toggle('on');$('tog').setAttribute('aria-expanded',o)};
-$('reset').onclick=()=>{zone='';mine=false;for(const i of['q','metier','niveau','langue'])$(i).value='';go()};
+$('reset').onclick=()=>{zone='';mine=fr=false;for(const i of['q','metier','niveau'])$(i).value='';go()};
 $('more').onclick=()=>{n+=20;draw()};
 }
 </script>

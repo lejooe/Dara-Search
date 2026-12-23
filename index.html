@@ -129,6 +129,8 @@
   footer details summary:hover{color:#fff}
   .legal{max-width:var(--max);margin:0 auto;padding:0 40px 40px;color:rgba(255,255,255,.6);font-size:13px;line-height:1.8;display:none}
   .legal.on{display:block}
+  .legal button{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
+  .legal button:disabled{text-decoration:none;color:#fff;cursor:default}
   .legal h6{color:#fff;font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin:20px 0 6px}
 
   /* Apparition au défilement */
@@ -257,6 +259,8 @@
     <p>Dara Search, SAS au capital de 1 000 €, immatriculée au RCS de Paris sous le n° 108 740 697. Siège social : 60 rue François 1er, 75008 Paris.</p>
     <h6>Hébergement</h6>
     <p>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+    <h6>Dara Jobs</h6>
+    <p>Les logos des employeurs appartiennent à leurs propriétaires. Nous comptons les visites de la page d'offres, les clics et les recherches sans offre exacte, sans cookies, avec Umami. <button id="opt" type="button">Ne pas me compter</button> La recherche s'appuie sur ESCO, la classification des métiers de la Commission européenne, que nous avons adaptée.</p>
   </div>
 </footer>
 
@@ -267,6 +271,9 @@
   // Mentions légales dépliables
   const ml=document.getElementById('ml'),box=document.getElementById('mentions');
   ml.addEventListener('click',e=>{e.preventDefault();box.classList.toggle('on');if(box.classList.contains('on'))box.scrollIntoView({behavior:'smooth'});});
+  // Arrivée directe depuis Dara Jobs (/#mentions)
+  if(location.hash==='#mentions'){box.classList.add('on');addEventListener('load',()=>box.scrollIntoView());}
+  document.getElementById('opt').onclick=e=>{try{localStorage.setItem('umami.disabled','1');e.target.textContent='Vos visites ne sont plus comptées sur cet appareil.';e.target.disabled=true;}catch{}};
 
   // Coulée de sable animée sur la photo du canyon
   (function(){
