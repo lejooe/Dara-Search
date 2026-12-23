@@ -30,13 +30,45 @@ FORT = re.compile(r"\bchef(?:fe)? (?:de (?:projets?|produits?|service|d[eé]part
 DUR = re.compile(r"\b(?:intern|interns|internship|stage|stagiaires?|alternan\w*|apprenti\w*|trainee|learner|b[eé]n[eé]vole|volunteer|sous chef|chef de (?:partie|rang)|sushi|teppanyaki|bartender|butler|butcher|boucher|steward|driver|chauffeur|housekeep\w*|laundry|night manager|duty manager|(?:restaurant|bar|outlet|shift|store|retail) manager|guest relations?|reservations?|technicien\w*|technicians?|handyman|teacher|enseignante?|magasin|executive assistant|help ?desk|engineering (?:administrator|operator|painter))\b(?! steward)", re.I)
 LOCAL = re.compile(r"only open to (?:citizens|nationals)|(?:nationals?|citizens?) only|open to (?:\w+ ){1,3}nationals only|r[eé]serv[eé]e? aux (?:nationaux|ressortissants)|nationalit[eé] \w+ (?:exig|requis|obligatoire)|[eê]tre de nationalit[eé] \w+|must be an? (?:\w+ ){1,2}(?:national|citizen)\b", re.I)
 DOUTE = re.compile(r"local (?:recruitment|hire|appointment)|recrutement local|currently based in|must (?:already )?(?:be based|reside) in|r[eé]sider d[eé]j[aà]", re.I)
-METIERS = [('Direction générale', r'^general manager|country (?:director|manager)|directeur g[eé]n[eé]ral|directeur pays|director of country|managing director|program director|chief of staff|hotel manager'),
+METIERS = [('Direction générale', r'^general manager|country (?:director|manager)|directeur g[eé]n[eé]ral|directeur pays|director of country|managing director|program director|chief of staff|hotel manager|business unit director'),
  ('Commercial et marketing', r'business developp?er|account executive'), ('Ingénierie et technique', r'\bing[eé]nieur|\bengineer|architecte?\b|d[eé]veloppeu|developer(?!s? for)|devops|maintenance|travaux|g[eé]nie|electrical|m[eé]canique|mechanical|instrumentation|automation|power plant|chantier'), ('Commercial et marketing', r'account manager|key account|business developer'), ('Ressources humaines', r'\bhr\b|\brh\b|drh|human (?:resource|capital)|ressources humaines|\bpeople\b|\btalent|recrut|recruit|compensation|p&c|\bformation\b|learning|payroll|\bpaie\b'),
  ('Juridique et conformité', r'legal|juri|counsel|complian|conformit|\baml\b|regulatory|r[eé]glement|crime|government relations|fraud'),
  ('Finance et risque', r'financ|account|comptab|\btax|fiscal|treasury|tr[eé]sorer|audit|credit|cr[eé]dit|revenue assurance|banker|risk|risque|fp&a|invest|contr[oô]le de gestion|contr[oô]leur|controller|economist|[eé]conomiste|\bdaf\b|actuar'),
  ('Données et produit', r'data|donn[eé]es|product|produit|crm|analyst|\bit\b|digital|technolog|cyber|syst[eè]mes?|informati|\bdsi\b|programme deliv'),
  ('Commercial et marketing', r'sales|ventes?|market|commerc|growth|brand|marque|partnership|partenariat|retail|retention|revenue|merchant|seller|acquisition|social media|customer|client|business (?:partner|develop)|sustainab|expansion|communication'),
- ('Opérations et logistique', r'logisti|supply|operation|op[eé]ration|transit|procure|purchas|achat|acheteu|approvision|stock|warehouse|entrep[oô]t|transport|customs|demurrage|fleet|import|cargo|freight|magasin|raw material|pi[eè]ces|parts manager|qualit|qhse|hsse?|\bhse\b|safety|s[uû]ret|s[eé]curit|security|facilit|planner|planning|production|process|store|agence|branch|city manager|tunnel|mine\b|mining|contract manager'), ('Projets et expertise', r'.')]
+ ('Opérations et logistique', r'logisti|supply|operation|op[eé]ration|transit|procure|purchas|achat|acheteu|approvision|stock|warehouse|entrep[oô]t|transport|customs|demurrage|fleet|import|cargo|freight|magasin|raw material|pi[eè]ces|parts manager|qualit|qhse|hsse?|\bhse\b|safety|s[uû]ret|s[eé]curit|security|facilit|planner|planning|production|process|store|agence|branch|city manager|tunnel|mine\b|mining|contract manager'),
+ # ce qui suit ne trie que les intitulés qu'aucune règle ci-dessus n'a reconnus
+ ('Programmes, santé et éducation', r"m&e|meal|monitoring and eval|chief of party|humanitarian|human rights|disarmament|political|nutrition|\bhealth\b|sant[eé]\b|medical|m[eé]dica|pharmac|\bwash\b|protection|safeguard|sauvegarde|\bgrants?\b|subventions|[eé]ducati|\bschool\b|campus|primaire|curricul|biblioth|social development|social performance|community program"),
+ ('Finance et risque', r'\bcfo\b|\bitts\b|\bfaas\b|recouvrement|collections|portefeuille|middle office|internal control|insurance|\bpayments\b|industry manager'),
+ ('Ressources humaines', r'\brewards?\b|training officer'),
+ ('Juridique et conformité', r'public policy'),
+ ('Données et produit', r"applicati(?:f|ons?)\b|applicatifs|scrum|\bia\b|\bmis\b|tech lead|backend|technical project"),
+ ('Ingénierie et technique', r"construction|b[aâ]timent|bureau d.[eé]tudes|reliability|m[eé]tallurg|heavy mobile|pre-strip|workshop|ftth|system tests|\bmines\b|asset extraction|environmental|\bdumps\b|unit[eé] d.intervention"),
+ ('Commercial et marketing', r'relationship manager|segment manager|category manager|business manager|\bcasa\b|deposit|loyalty|broadband|smartphone|ecosystem|diaspora|core offers|printing|premium executive|designer'),
+ ('Opérations et logistique', r"administrati|traceab|\btrains\b|inspection|service delivery|liquidity|shift leader|regional lead|responsable ville|locatif|realty|restauration|\brooms\b|agronomy|\bfield\b|site manager|backline"),
+ ('Projets et expertise', r'.')]
+# chez ces employeurs, un intitulé passe-partout (« Project Officer ») est un poste de programme
+ONG = re.compile(r'Catholic Relief|Save the Children|Plan International|IMPACT Initiatives|Norwegian Refugee|Médecins Sans|Humanité & Inclusion|GiveDirectly|Management Sciences|AGRA$|IITA|^ONU$|UNESCO|PNUD|Expertise France|Enko Education|^PUR$')
+SENIOR = re.compile(r'\bsenior\b|\bhead\b|\bdirector\b|\bdirect(?:eur|rice)\b|\bprincipal\b|\blead\b|\bchief\b', re.I)
+INTERNE = re.compile(r"\binternal (?:applicant|candidate)|candidat\w*(?:\.e)?s? internes?|\((?:internal|internes?)\b(?! control)", re.I)
+EXTERNE = re.compile(r"\s*\((?:external (?:applicants?|candidates?)|candidat\w*(?:\.e)?s? externes?|externes?|external)\)?\s*$", re.I)
+
+
+def metier(t, e):
+    f = next(k for k, m in METIERS if re.search(m, t, re.I))
+    vague = f == 'Projets et expertise' or f == 'Opérations et logistique' and re.search(r'\bfield\b', t, re.I)
+    return 'Programmes, santé et éducation' if vague and ONG.search(e) else f
+
+
+def remettre_au_propre(off):
+    """Applique les règles du jour aux offres déjà connues. Celles choisies à la main gardent leur fiche."""
+    for k, v in list(off.items()):
+        r = v['r']
+        if INTERNE.search(r['t']): del off[k]; continue
+        if r.get('s'): continue
+        r['t'] = re.sub(r'\s*\($', '', EXTERNE.sub('', r['t']))
+        if v['source'] != 'main' or r['f'] == 'Projets et expertise': r['f'] = metier(r['t'], r['e'])
+        if SENIOR.search(r['t']): r['n'] = 'c'
 
 
 def cle(u):
@@ -98,6 +130,7 @@ def titre(t):
     t = re.sub(r'\s+,', ',', re.sub(r'[\s_]+', ' ', t)).strip(' -–,')
     t = re.sub(r'(?i)(charg[eé]) \(e\)', r'\1(e)', t)
     t = re.sub(r'(?<=[a-z])\.[A-Z][\w &-]+$', '', t)  # service répété après un point
+    t = re.sub(r'\s*\($', '', EXTERNE.sub('', t))  # « (External Applicants) », parenthèse restée ouverte
     if not re.sub(r'\(e\)', '', t).isupper() or len(t) <= 6: return t
     t = t.capitalize()
     if FRANCAIS.search(t):
@@ -126,6 +159,7 @@ def langue(txt):
 def juge(o, auj):
     """Rend (verdict, raison). verdict : oui, doute, non."""
     t = titre(o['titre'])
+    if INTERNE.search(o['titre']): return 'non', 'réservée aux candidats internes'
     if o['limite'] and o['limite'] < auj: return 'non', 'date limite passée'
     if o['publie'] and (dt.date.fromisoformat(auj) - dt.date.fromisoformat(o['publie'])).days > AGE_MAX: return 'non', 'trop ancienne'
     if re.search(r'^national(?:e|\(e\))? |\bnational position|national consultanc|\bnational\(e\)|open to (?:tier|internal|affected)|staff only|for internal applica|contrat national|local contract|ouvert aux candidats internes|\bG-?[2-7]\b', t, re.I): return 'non', 'réservée aux nationaux'
@@ -174,7 +208,7 @@ def fiche(o, nom, auj):
     nom = NOMS.get(nom, nom)
     t = titre(o['titre']); c = pays(o['lieu']); n = annees(o['texte'])
     senior = re.search(r'senior|head|director|direct(?:eur|rice)|principal|\blead\b|chief|manager|responsable', t, re.I)
-    r = dict(t=t, e=nom, v=ville(o['lieu'], c), c=c, f=next(k for k, m in METIERS if re.search(m, t, re.I)), n='c' if (True if re.search(r'\bP-?[3-7]\b|\bD-?[12]\b', t) else n >= 5 if n else senior) else 'j', d=o['publie'] or auj, u=o['url'])
+    r = dict(t=t, e=nom, v=ville(o['lieu'], c), c=c, f=metier(t, nom), n='c' if (True if SENIOR.search(t) or re.search(r'\bP-?[3-7]\b|\bD-?[12]\b', t) else n >= 5 if n else senior) else 'j', d=o['publie'] or auj, u=o['url'])
     if not o['publie']: r['i'] = 1  # date de publication inconnue : la page n'affiche pas « publiée aujourd'hui »
     if o['limite']: r['l'] = o['limite']
     g = langue(o['texte'])
@@ -306,6 +340,7 @@ def main(mode):
     etat = json.loads(fe.read_text()) if fe.exists() else {'offres': {}, 'sources': {}, 'total': 0}
     for r in json.loads(pub.read_text()):  # offres ajoutées à la main sur la page
         if r.get('s'): etat['offres'].setdefault(cle(r['u']), dict(source='main', r=r, manque=0, depuis=auj))
+    remettre_au_propre(etat['offres'])
     with cf.ThreadPoolExecutor(8) as e: lues = list(e.map(lire_source, sources))
     # une offre choisie à la main garde sa fiche, même si le robot la voit aussi
     etat, J, A, viv = mettre_a_jour(etat, sources, lues, auj); verifier_manuelles(etat, viv)

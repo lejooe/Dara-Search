@@ -6,6 +6,7 @@ on:
 permissions:
   contents: write
   issues: write
+  pages: write
 concurrency: offres
 env:
   MODE: publier            # « essai » : rapport seulement, la page ne change pas
@@ -27,6 +28,18 @@ jobs:
           git add robot/etat.json robot/essai jobs/jobs.json jobs/employeurs.json jobs/logos
           git diff --cached --quiet || git commit -m "Offres du $(date +%F) ($MODE)"
           git pull --rebase && git push
+      - name: Mettre en ligne et vérifier
+        if: env.MODE == 'publier'
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          # l'envoi automatique ne met pas toujours le site à jour : on le demande, puis on contrôle le site réel
+          gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds" || echo "Demande refusée, on contrôle quand même"
+          attendu=$(sha256sum < jobs/jobs.json)
+          for i in $(seq 40); do
+            [ "$(curl -sfL -m 20 "https://www.dara-advisory.com/jobs/jobs.json?v=$GITHUB_RUN_ID-$i" | sha256sum)" = "$attendu" ] && echo "En ligne" && exit 0
+            sleep 20
+          done
+          printf '\n- Le site affiche encore les anciennes offres 13 minutes après la mise à jour.\n' >> robot/alertes.md
       - name: Prévenir en cas d'anomalie
         if: hashFiles('robot/alertes.md') != ''
         env: { GH_TOKEN: '${{ github.token }}' }

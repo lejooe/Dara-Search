@@ -55,10 +55,10 @@ button{cursor:pointer}[hidden]{display:none!important}
 .find{position:relative;display:flex;gap:10px;max-width:640px;margin-top:30px;padding-bottom:clamp(40px,6vw,76px)}
 .find input{height:56px;border:0;font-size:17px;color:var(--texte)}.find input::placeholder{color:var(--gris);opacity:1}.find .btn{height:56px;background:var(--sable);color:var(--brun2)}.find .btn:hover{background:#fff}
 .slim h1,.slim p,.slim .find{display:none}
-@media(max-width:640px){.top .act2 a,#mine span{display:none}.brand{gap:12px}.brand img{height:20px;width:auto}.top .sw a{padding:0 11px;min-height:34px;font-size:13.5px}#mine{padding:0 11px;gap:6px}.top{gap:8px}.find .btn{padding:0 18px}}
+@media(max-width:640px){.top .act2 a{display:none}#mine span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.brand{gap:12px}.brand img{height:20px;width:auto}.top .sw a{padding:0 11px;min-height:34px;font-size:13.5px}#mine{padding:0 11px;gap:6px}.top{gap:8px}.find .btn{padding:0 18px}}
 </style>
 <header class="hero"><div class="w">
- <div class="top"><span class="brand"><img src="/assets/logo-dara.svg" alt="Dara" width="93" height="24"><nav class="sw" aria-label="Choisir une page"><a href="/candidats/" aria-current="page">Candidats</a><a href="/entreprises/">Entreprises</a></nav></span><nav class="act2"><button id="mine" aria-pressed="false" aria-label="Mes offres"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.2 12.8a5 5 0 0 1 7.1-7.1l.7.7.7-.7a5 5 0 0 1 7.1 7.1z"/></svg><span>Mes offres</span> <b id="nm">0</b></button></nav></div>
+ <div class="top"><span class="brand"><img src="/assets/logo-dara.svg" alt="Dara" width="93" height="24"><nav class="sw" aria-label="Choisir une page"><a href="/candidats/" aria-current="page">Candidats</a><a href="/entreprises/">Entreprises</a></nav></span><nav class="act2"><button id="mine" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.2 12.8a5 5 0 0 1 7.1-7.1l.7.7.7-.7a5 5 0 0 1 7.1 7.1z"/></svg><span>Mes offres</span> <b id="nm">0</b></button></nav></div>
  <h1>Votre prochain poste est en Afrique</h1>
  <p>Les postes qualifiés du continent ouverts à la diaspora, réunis au même endroit. Gratuit, sans inscription.</p>
  <form class="find" id="find"><input id="q" type="search" aria-label="Rechercher un poste ou une entreprise" placeholder="Poste ou entreprise" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug" aria-autocomplete="list"><div id="sug" role="listbox" aria-label="Suggestions" hidden></div><button class="btn">Chercher</button></form>
@@ -141,8 +141,8 @@ footer{background:var(--brun2);color:rgba(255,255,255,.65);font-size:14px;paddin
 @media(max-width:760px){.row .de{display:none}}
 @media(max-width:760px){.offers{grid-template-columns:minmax(0,1fr)}}
 </style>
-<section class="rec" id="recruter"><div class="w">
- <h2 class="big">Vous recrutez en Afrique ?</h2>
+<section class="rec" id="recruter" aria-labelledby="rec-t"><div class="w">
+ <h2 class="big" id="rec-t">Vous recrutez en Afrique ?</h2>
  <div class="offers">
   <div><h3>Publier une offre</h3><p>Envoyez-nous le lien de votre annonce. Si le poste correspond à notre sélection, nous la publions gratuitement.</p><a class="btn" data-t="entreprise-offre" href="mailto:recruitment@dara-advisory.com?subject=Offre%20%C3%A0%20publier%20sur%20Dara%20Jobs">Envoyer une offre</a></div>
   <div><h3>Nous confier un recrutement</h3><p>Pour vos postes stratégiques, nous cherchons, évaluons et vous présentons les candidats.</p><a class="btn" data-t="entreprise-mandat" href="/entreprises/">Découvrir Dara Search</a></div>
@@ -170,7 +170,7 @@ const level=j=>j.n==='j'?'j':j.f==='Direction générale'||/\b(director|directeu
 const SY=[
  [/(assistante?|responsable) rh/,/ressources humaines/],
  [/jeunes? diplome\w*|graduate\w*/,/graduate|jeunes? diplome|junior/],
- [/(chef\w*|gestion\w*|directeur) (de |d')?projets?|project manage\w*/,/\bproject|\bprogram|travaux/],
+ [/(chef\w*|gestion\w*|directeur) (de |d')?projets?|project manage\w*/,/\bproject|\bprogram(?!mes, sante)|travaux/],
  [/chef\w* (de |d')?produits?|product manage\w*/,/product manager|chef de produit/],
  [/control\w* (de |d')?gestion/,/fp&a|financial (planning|analysis)|controller|controle de gestion/],
  [/(service|relations?) clients?|customer\w*/,/customer|\bclient|\bcrm\b|merchant experience/],
@@ -270,7 +270,7 @@ function note(R,q,c){const e=$('note'),fl=zone||$('metier').value||$('niveau').v
  e.innerHTML=t;e.hidden=!t}
 $('note').onclick=e=>{if(e.target.closest('[data-clear]')){zone='';$('metier').value=$('niveau').value='';go()}};
 // Les filtres vivent dans l'adresse, pour partager une recherche
-const GEN=/^(managers?|directors?|leads?|heads?|officers?|specialists?|associates?|analysts?|assistants?|consultants?|coordinators?|supervisors?|partners?|agents?|advisors?|responsables?|directeurs?|chefs?|seniors?|juniors?|groups?|experts?|engineers?|planners?|owners?|operations?|general|regional|area|department|business|projects?|international|national|corporate|and|of|the|de|du|des|la|le|les|en|et|d|l)$/;
+const GEN=/^(charges?|services?|managers?|directors?|leads?|heads?|officers?|specialists?|associates?|analysts?|assistants?|consultants?|coordinators?|supervisors?|partners?|agents?|advisors?|responsables?|directeurs?|chefs?|seniors?|juniors?|groups?|experts?|engineers?|planners?|owners?|operations?|general|regional|area|department|business|projects?|international|national|corporate|and|of|the|de|du|des|la|le|les|en|et|d|l)$/;
 const toks=v=>norm(v).replace(/œ/g,'oe').replace(/[^a-z0-9&+]+/g,' ').trim().split(' ').filter(Boolean),st=w=>w.length>4?w.replace(/[sx]$/,''):w;
 let MT=null,ML=null,VO=null;
 // Dictionnaire des métiers (ESCO, français et anglais), chargé quand on commence à chercher
