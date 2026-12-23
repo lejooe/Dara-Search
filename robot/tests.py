@@ -1,0 +1,31 @@
+"""Pannes simulées, sans réseau. python robot/tests.py"""
+import copy, robot as B
+S = [{'nom': 'X', 'type': 'x'}]
+def of(i, titre='Finance Manager', lieu="Abidjan, CI", **k):
+    return {**dict(titre=titre, lieu=lieu, url=f'https://jobs.x.com/job/a/{10000 + i}/', publie='2027-01-04', limite='', texte='texte'), **k}
+def jour(e, brutes, d, err=''):
+    e, J, A, _ = B.mettre_a_jour(e, S, [(S[0], copy.deepcopy(brutes), err)], d, details=lambda o: o); return e, J, A
+def neuf(n=10): return jour({}, [of(i) for i in range(n)], '2027-01-05')[0]
+n = lambda e: len(e['offres']); ok = 0
+def verifie(nom, c):
+    global ok
+    print('OK ' if c else 'ÉCHEC', nom); ok += bool(c); assert c, nom
+
+e = neuf(); verifie('10 offres ajoutées', n(e) == 10)
+e, J, A = jour(e, None, '2027-01-06', 'HTTPError 500'); verifie('site en panne : rien ne bouge, pas d\'alerte le 1er jour', n(e) == 10 and not A)
+e, J, A = jour(e, None, '2027-01-07', 'HTTPError 500'); verifie('2e jour de panne : alerte', n(e) == 10 and len(A) == 1)
+e = neuf(); e, J, A = jour(e, [], '2027-01-06'); verifie('liste vide : rien ne bouge', n(e) == 10)
+e = neuf(); e, J, A = jour(e, [of(i) for i in range(3)], '2027-01-06'); verifie('liste coupée de moitié : rien ne bouge', n(e) == 10)
+e = neuf()
+for k, (d, att) in enumerate([('2027-01-06', 10), ('2027-01-07', 10), ('2027-01-08', 10), ('2027-01-09', 6)]):
+    e, J, A = jour(e, [of(i) for i in range(6)], d); verifie(f'4 disparues sur 10, jour {k + 1} : {att} offres', n(e) == att); verifie(f'   alerte jour {k + 1}', bool(A) == (k < 2))
+e = neuf(); e, J, A = jour(e, [of(i) for i in range(9)], '2027-01-06'); verifie('1 disparue : gardée au 1er passage', n(e) == 10)
+f = copy.deepcopy(e); e, J, A = jour(e, [of(i) for i in range(9)], '2027-01-07'); verifie('1 disparue : retirée au 2e passage', n(e) == 9)
+f, J, A = jour(f, [of(i) for i in range(10)], '2027-01-07'); verifie('elle revient : gardée, compteur remis à zéro', n(f) == 10 and all(v['manque'] == 0 for v in f['offres'].values()))
+e = jour({}, [of(1, limite='2027-01-05')], '2027-01-05')[0]; verifie('date limite du jour : encore visible', n(e) == 1); e = jour(e, [of(1, limite='2027-01-05')], '2027-01-06')[0]; verifie('date limite passée : retirée', n(e) == 0)
+e, J, A = jour({}, [of(1, texte='This role is only open to citizens or permanent residents of Kenya'), of(2, titre='Chauffeur'), of(3, lieu='Casablanca, MA'), of(4, titre='Paralegalisation X'), of(5)], '2027-01-05'); verifie('tri : nationaux, exécution et Maroc écartés, ambigu mis de côté', n(e) == 1 and len(J['doute']) == 1)
+e, J, A = jour({}, [of(1), of(1, url='https://jobs.x.com/autre/10001/')], '2027-01-05'); verifie('identifiants confondus : rien ajouté, alerte', n(e) == 0 and A)
+L = [dict(t='a', e='X', c=['ci'], u=f'https://x/{i}', n='c', d='2027-01-01') for i in range(30)]
+verifie('liste saine acceptée', not B.controler(L, 30)); verifie('chute de moitié bloquée', B.controler(L, 100)); verifie('liste trop courte bloquée', B.controler(L[:5], 0)); verifie('double bloqué', B.controler(L + L[:1], 30)); verifie('fiche cassée bloquée', B.controler([{**L[0], 'c': []}] + L[1:], 30))
+for l, c in {'Democratic Republic of Congo': ['cd'], 'Brazzaville, Congo': ['cg'], 'Niamey, Niger': ['ne'], 'Lagos, Nigeria': ['ng'], 'Gaffney, SC, US, 29341': [], 'Abidjan, CI, 01 BP 1045': ['ci'], 'Conakry, GIN': ['gn'], 'Port Moresby, Papua New Guinea': [], 'Benin City, Nigeria': ['ng'], ', MG': ['mg'], 'Tunis, TN': []}.items(): verifie(f'lieu « {l} »', B.pays(l) == c)
+print(ok, 'contrôles réussis')

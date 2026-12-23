@@ -1,0 +1,33 @@
+name: Offres Dara Jobs
+on:
+  schedule:
+    - cron: '17 5 * * *'   # 6 h 17 à Paris l'hiver, 7 h 17 l'été
+  workflow_dispatch:
+permissions:
+  contents: write
+  issues: write
+concurrency: offres
+env:
+  MODE: essai              # passer à « publier » pour mettre la page à jour
+jobs:
+  robot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: python robot/tests.py
+      - run: python robot/robot.py "$MODE"
+      - run: cat robot/essai/rapport.md >> "$GITHUB_STEP_SUMMARY"
+      - name: Enregistrer
+        run: |
+          git config user.name "Robot Dara Jobs"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add robot/etat.json robot/essai jobs/jobs.json
+          git diff --cached --quiet || git commit -m "Offres du $(date +%F) ($MODE)"
+          git pull --rebase && git push
+      - name: Prévenir en cas d'anomalie
+        if: hashFiles('robot/alertes.md') != ''
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: test ! -s robot/alertes.md || gh issue create --title "Dara Jobs, alerte du $(date +%F)" --body-file robot/alertes.md

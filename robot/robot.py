@@ -1,0 +1,260 @@
+"""Robot Dara Jobs. Usage : python robot/robot.py [essai|publier]
+essai   : écrit robot/essai/ (rapport et liste proposée), la page en ligne ne change pas.
+publier : écrit aussi jobs/jobs.json, seulement si tous les contrôles passent."""
+import collections, concurrent.futures as cf, datetime as dt, json, os, re, sys, unicodedata, urllib.error, urllib.parse
+from pathlib import Path
+import lecteurs as L
+
+ICI = Path(__file__).parent; RACINE = ICI.parent
+PLAFOND, AGE_MAX, AGE_MANUEL, SEUIL_CHUTE, JOURS_GEL = 10, 90, 45, .30, 3
+
+PAYS = {  # code : (ISO3, motif de noms et villes)
+ 'ci': ('CIV', "ivoire|ivory coast|abidjan|yamoussoukro|bouak[eé]|san[- ]p[eé]dro"), 'sn': ('SEN', 's[eé]n[eé]gal|dakar|thi[eè]s|diogo'), 'bj': ('BEN', r'b[eé]nin(?! city)|cotonou|parakou'),
+ 'cm': ('CMR', 'camero(?:on|un)|cameroun|douala|yaound'), 'tg': ('TGO', r'\btogo\b|lom[eé]\b'), 'ml': ('MLI', r'\bmali\b|bamako'), 'bf': ('BFA', 'burkina|ouagadougou'),
+ 'ne': ('NER', r'\bniger\b|niamey'), 'gn': ('GIN', r'(?<!papua new )(?<!equatorial )guin[eé]e?a?\b(?![- ]bissau)|conakry'), 'ga': ('GAB', r'\bgabon\b|libreville|port-gentil'),
+ 'cd': ('COD', r'\brdc\b|\bdrc\b|d[eé]mocratique du congo|democratic republic|dr congo|kinshasa|lubumbashi|kolwezi|goma'), 'cg': ('COG', r'(?<!du )(?<!dr )(?<!the )\bcongo\b(?!,? (?:the )?democratic)|brazzaville|pointe[- ]noire'),
+ 'mg': ('MDG', 'madagascar|antananarivo|tamatave|toamasina'), 'km': ('COM', r'\bcomor(?:es|os)\b|moroni'), 'dj': ('DJI', 'djibouti'), 'td': ('TCD', r'\btchad\b|\bchad\b|ndjamena'), 'cf': ('CAF', 'centrafrique|central african'),
+ 'bi': ('BDI', 'burundi|bujumbura|muramvya'), 'rw': ('RWA', 'rwanda|kigali'), 'ng': ('NGA', r'nigeria|\blagos\b|abuja|port harcourt|obajana'), 'gh': ('GHA', r'\bghana\b|accra|kumasi'),
+ 'ke': ('KEN', r'\bkenya\b|nairobi|mombasa'), 'ug': ('UGA', 'uganda|kampala|jinja'), 'tz': ('TZA', 'tanzania|dar es salaam|zanzibar'), 'et': ('ETH', 'ethiopia|addis'),
+ 'eg': ('EGY', r'\begypt\b|\bcairo\b|giza|alexandria, eg'), 'za': ('ZAF', 'south africa|johannesburg|cape town|durban|pretoria'), 'mz': ('MOZ', 'mozambique|maputo'), 'zm': ('ZMB', 'zambia|lusaka'),
+ 'mw': ('MWI', 'malawi|lilongwe'), 'zw': ('ZWE', 'zimbabwe|harare'), 'ao': ('AGO', r'\bangola\b|luanda'), 'bw': ('BWA', 'botswana|gaborone'), 'na': ('NAM', 'namibia|windhoek'),
+ 'sl': ('SLE', 'sierra leone|freetown'), 'lr': ('LBR', 'liberia|monrovia'), 'gm': ('GMB', r'gambia\b|banjul'), 'mu': ('MUS', 'mauritius|maurice|ebene'), 'ss': ('SSD', 'south sudan|juba'), 'so': ('SOM', 'somalia|mogadishu'), 'cv': ('CPV', 'cabo verde|cap-vert')}
+MOTIF = {k: re.compile(v[1], re.I) for k, v in PAYS.items()}; ISO3 = {v[0]: k for k, v in PAYS.items()}
+FRANCO = set('ci sn bj cm tg ml bf ne gn ga cd cg mg km dj td cf bi'.split())
+
+NON = re.compile(r"\b(?:stock (?:controller|clerk)|field (?:officer|sales|operations?|agent|force)|oficial de campo|officier de terrain|team leader|technicien(?:ne)?|technician|operator|op[eé]rateur|operatrice|driver|chauffeur|cashier|caissi|cleaner|waiter|waitress|serveu|commis|chef de (?:partie|rang)|barista|receptionist|r[eé]ceptionnist|attendant|guest|housekeep|steward|security (?:guard|officer|agent)|guard|gardien|vigile|nurse|infirmi|sales (?:agent|rep|executive|associate)|direct sales|agent|commerciaux? terrain|t[eé]l[eé]vend|telesales|customer (?:service|support|care|experience) (?:agent|rep|associate|officer)|assistante?|clerk|inspector|sampler|cook|cuisini|chef|bartender|barman|plumb|plomb|electric(?:ian|al)|[eé]lectricien|mechanic|m[eé]canicien|spa|therapist|intern|internship|stage|stagiaire|alternan|trainee|coordinat(?:or|eur|rice)|demi|front (?:desk|office)|reservations?|laborator|laboratory|laborantin|welder|soudeur|fitter|supervis(?:or|eur)|warehouse|magasinier|laundry|bellm|porter|butcher|engineer|ing[eé]nieur|developer|d[eé]veloppeu|software|night|kitchen|banquet|volunteer|b[eé]n[eé]vole|enqu[eê]teu|enumerator|animat(?:eur|rice)|superviseuse|housekeeping|artisan|apprenti\w*|runner|server|butler|sommelier|painter|commi|housekeeper|th[eé]rapeute|motorista|millwright|hygienist|formateur|r[eé]alisateur|recruiter|paralegal|representative|administrators?|admin|client support|(?:restaurant|duty|retail|site|store|shift|bar|outlet) manager|administrative officer|administration control officer|(?:cash|inventory|licen[cs]e|service support|relationship|safety|control) officer|field auditor|nest lead|fulfil\w*|maintenance|automation|technical support|talent community|express interest|agronomist|mineralogist|forwarder|storekeeper|cost? control(?:ler)?|secr[eé]taire|secretary)\b", re.I)
+OUI = re.compile(r"\b(?:manager|director|directeur|directrice|head|lead|leader|chief|principal|senior|associate|associ[eé]e?|analyste?|specialist|sp[eé]cialiste|counsel|legal|juri\w+|finance|financ\w+|strateg\w+|strat[eé]gi\w+|product owner|partner|officer|consultante?|responsable|charg[eé]e?|auditor|auditeur|auditrice|accountant|comptable|controller|contr[oô]leu\w+|compliance|conformit[eé]|risk|risque|marketing|graduate|dipl[oô]m[eé]s|economist|[eé]conomiste|advisor|conseiller|gestionnaire|planner|business developer|chef de (?:projet|produit|mission|service|d[eé]partement)|daf|drh|dsi|banker)\b", re.I)
+LOCAL = re.compile(r"only open to (?:citizens|nationals)|(?:nationals?|citizens?) only|open to (?:\w+ ){1,3}nationals only|r[eé]serv[eé]e? aux (?:nationaux|ressortissants)|nationalit[eé] \w+ (?:exig|requis|obligatoire)|must be an? (?:\w+ ){1,2}(?:national|citizen)\b", re.I)
+DOUTE = re.compile(r"local (?:recruitment|hire|appointment)|recrutement local|currently based in|must (?:already )?(?:be based|reside) in|r[eé]sider d[eé]j[aà]", re.I)
+METIERS = [('Direction générale', r'^general manager|country (?:director|manager)|directeur g[eé]n[eé]ral|directeur pays|director of country|managing director|program director|chief of staff|hotel manager'),
+ ('Commercial et marketing', r'account manager|key account'), ('Ressources humaines', r'\bhr\b|\brh\b|drh|human|humaines|people|talent|recrut|recruit|compensation|p&c|formation'),
+ ('Juridique et conformité', r'legal|juri|counsel|complian|conformit|\baml\b|regulatory|r[eé]glement|crime|government relations|fraud'),
+ ('Finance et risque', r'financ|account|comptab|\btax|fiscal|treasury|tr[eé]sorer|audit|credit|cr[eé]dit|revenue assurance|banker|risk|risque|fp&a|invest|contr[oô]le de gestion|contr[oô]leur|controller|economist|[eé]conomiste|\bdaf\b|actuar'),
+ ('Données et produit', r'data|donn[eé]es|product|produit|crm|analyst|\bit\b|digital|technolog|cyber|syst[eè]mes?|informati|\bdsi\b|programme deliv'),
+ ('Commercial et marketing', r'sales|ventes?|market|commerc|growth|brand|marque|partnership|partenariat|retail|retention|revenue|merchant|seller|acquisition|social media|customer|client|business (?:partner|develop)|sustainab|expansion|communication'),
+ ('Opérations et logistique', r'.')]
+
+
+def cle(u):
+    p = urllib.parse.urlsplit(u); gh = re.search(r'gh_jid=(\d+)', p.query)
+    n = [gh[1]] if gh else re.findall(r'[0-9a-f]{8}-[0-9a-f-]{27}|\d{3,}', p.path)
+    return '.'.join(p.netloc.split('.')[-2:]) + '|' + (n[-1] if n else p.path.rstrip('/').lower())
+
+
+def pays(lieu):
+    out = []
+    for seg in re.split(r'[;/|]', lieu):
+        code = re.search(r'\b([A-Z]{2,3})\b\)?\s*(?:,\s*[\w -]*\d[\w -]*)?$', seg.strip())
+        if code:
+            k = ISO3.get(code[1]) or (code[1].lower() if code[1].lower() in PAYS else None)
+            if k:
+                out.append(k); continue
+            if re.search(r',', seg) or len(seg.strip()) <= 3:
+                if code[1] not in ('RDC', 'DRC'):
+                    continue
+        t = [k for k, m in MOTIF.items() if m.search(seg)]
+        if 'cd' in t and 'cg' in t and not re.search('brazza|pointe', seg, re.I): t.remove('cg')
+        out += t
+    return list(dict.fromkeys(out))
+
+
+GRANDES = r"\b(?:Abidjan|Dakar|Cotonou|Lom[eé]|Douala|Yaound[eé]|Bamako|Ouagadougou|Niamey|Conakry|Libreville|Kinshasa|Lubumbashi|Kolwezi|Brazzaville|Pointe-Noire|Antananarivo|Bujumbura|Kigali|Lagos|Abuja|Port Harcourt|Accra|Kumasi|Nairobi|Mombasa|Kampala|Dar es Salaam|Addis Ababa|Cairo|Johannesburg|Cape Town|Durban|Maputo|Lusaka|Harare|Lilongwe|Freetown|Monrovia|Banjul)\b"
+VILLES = {'Lome': 'Lomé', 'Yaounde': 'Yaoundé', 'Dar Es Salaam': 'Dar es Salaam', 'Cairo': 'Le Caire', 'Cape Town': 'Le Cap', 'Addis Ababa': 'Addis-Abeba', 'Kolwazi': 'Kolwezi'}
+def ville(lieu, codes):
+    if len(codes) != 1:
+        return ''
+    connue = re.search(GRANDES, lieu, re.I)
+    if connue: return VILLES.get(connue[0].title(), connue[0].title())
+    v = re.split(r'[,;(]', lieu)[0].strip()
+    if not v or re.search(r'\d|remote|flexible|multiple|head office|\bhq\b|plant', v, re.I) or len(v) > 28 or re.fullmatch(r'[A-Z]{2,3}', v):
+        return ''
+    if re.search(r'^(?:c[oô]te|ivory|s[eé]n|b[eé]nin$|camero|togo$|mali$|burkina|niger|ghana|kenya|rwanda|uganda|tanzania|ethiopia|egypt|south afr|gabon$|madag|democratic|drc|rdc|malawi$|mozamb|zambi[ae])', v, re.I):
+        return ''
+    return VILLES.get(v, v)
+
+
+def titre(t):
+    t = re.sub(r"\s*[-–]?\s*Jumia\s*[-–]?\s*\(?\s*Full Time\s*\)?|\s*\(?(?:Fixed-Term|full[- ]time|H/F|F/H|M/F|H/F/X)\)?|\s*[-–]\s*Full Time", '', t, flags=re.I)
+    t = re.sub(r'^[\d/-]+/?\s*GD-\w+/\s*|^SN - ', '', t); t = re.sub(r'\(e\)', '(e)', t)
+    t = re.sub(r'\s+', ' ', t).strip(' -–')
+    return t.capitalize() if t.isupper() and len(t) > 6 else t
+
+
+def annees(txt):
+    m = re.search(r"(\d{1,2})\s*(?:\+|ans|years?|à\s*\d+\s*ans|(?:-|to)\s*\d+\s*years?)[^.]{0,60}(?:exp[eé]rience)|(?:exp[eé]rience)[^.]{0,60}?(\d{1,2})\s*(?:\+|ans|years?)", txt or '', re.I)
+    n = int(m[1] or m[2]) if m else None
+    return n if n and n <= 20 else None
+
+
+def langue(txt):
+    if len(txt or '') < 150:
+        return None
+    if len(re.findall(r'\b(?:les|des|vous|pour|dans|une|avec)\b', txt)) > len(re.findall(r'\b(?:the|and|with|you|for|our)\b', txt)):
+        return 'f'
+    for m in re.finditer(r'[^.;]{0,90}\bFrench\b[^.;]{0,70}', txt):
+        if not re.search(r'advantage|\bplus\b|asset|desirable|preferred|or french|nice to have|beneficial', m[0], re.I):
+            return 'f'
+    return 'e'
+
+
+def juge(o, auj):
+    """Rend (verdict, raison). verdict : oui, doute, non."""
+    t = titre(o['titre'])
+    if o['limite'] and o['limite'] < auj: return 'non', 'date limite passée'
+    if o['publie'] and (dt.date.fromisoformat(auj) - dt.date.fromisoformat(o['publie'])).days > AGE_MAX: return 'non', 'trop ancienne'
+    if NON.search(t): return 'non', 'poste hors cible'
+    if not OUI.search(t): return 'doute', 'intitulé ambigu'
+    return 'oui', ''
+
+
+def lire_source(s):
+    try:
+        return s, L.LECTEURS[s['type']](s), ''
+    except Exception as e:
+        return s, None, f'{type(e).__name__} : {str(e)[:90]}'
+
+
+def lire_detail(o):
+    if o['texte'] or not o.get('detail'): return o
+    try:
+        t = L.lire(o['detail'], essais=2)
+        if t.lstrip().startswith('<'):
+            t = re.sub(r'(?s)<(script|style)[^>]*>.*?</\1>', ' ', t); i = max(t.find('class="jobdescription'), t.find('itemprop="description'))
+            t = t[i:i + 40000] if i > 0 else t
+        o['texte'] = L.brut(t)
+    except Exception:
+        pass
+    return o
+
+
+def fiche(o, nom, auj):
+    t = titre(o['titre']); c = pays(o['lieu']); n = annees(o['texte'])
+    senior = re.search(r'senior|head|director|direct(?:eur|rice)|principal|\blead\b|chief|manager|responsable', t, re.I)
+    r = dict(t=t, e=nom, v=ville(o['lieu'], c), c=c, f=next(k for k, m in METIERS if re.search(m, t, re.I)), n='c' if (n >= 5 if n else senior) else 'j', d=o['publie'] or auj, u=o['url'])
+    if o['limite']: r['l'] = o['limite']
+    g = langue(o['texte'])
+    if g: r['g'] = g
+    return r
+
+
+def mettre_a_jour(etat, sources, lues, auj, details=lire_detail):
+    """Applique les garde-fous et rend (etat, journal, alertes). Aucune écriture ici : testable hors ligne."""
+    off = etat.setdefault('offres', {}); src = etat.setdefault('sources', {})
+    J = dict(ajout=[], retrait=[], doute=[], ecart=collections.Counter()); A = []; vivantes = set(); saines = set()
+    for s, brutes, erreur in lues:
+        nom = s['nom']; m = src.setdefault(nom, dict(nb=0, echecs=0, gel=0)); siennes = [k for k, v in off.items() if v['source'] == nom]
+        if brutes is not None and m['nb'] >= 4 and len(brutes) < m['nb'] * .5:
+            erreur = f"liste anormalement courte ({len(brutes)} au lieu de {m['nb']})"; court = True
+        else: court = False
+        if brutes is None or not brutes and (m['nb'] or siennes) or court:
+            m['echecs'] += 1
+            if court and m['echecs'] >= JOURS_GEL: erreur = ''  # même constat 3 jours de suite : c'est la réalité
+            else:
+                if m['echecs'] >= 2: A.append(f"{nom} : {erreur or 'liste vide'}, {m['echecs']} jours de suite. Offres de la veille conservées.")
+                J['ecart'][f'{nom} non lu'] += 1; continue
+        m['echecs'] = 0
+        afr = {cle(o['url']): o for o in brutes if pays(o['lieu'])}
+        if len(afr) < len({o['url'] for o in brutes if pays(o['lieu'])}):
+            A.append(f"{nom} : des offres différentes ont le même identifiant. Offres de la veille conservées."); vivantes |= set(siennes); continue
+        absentes = [k for k in siennes if k not in afr]
+        soudaines = [k for k in absentes if not off[k].get('manque')]  # celles déjà signalées ne regèlent pas la source
+        if len(soudaines) > max(2, SEUIL_CHUTE * len(siennes)):
+            m['gel'] += 1
+            if m['gel'] < JOURS_GEL:
+                A.append(f"{nom} : {len(absentes)} offres sur {len(siennes)} ont disparu d'un coup. Rien n'est retiré (jour {m['gel']} sur {JOURS_GEL}).")
+                vivantes |= set(siennes); continue
+        m['gel'] = 0; m['nb'] = len(brutes); saines.add(nom); vivantes |= set(afr)
+        for k in absentes:
+            off[k]['manque'] = off[k].get('manque', 0) + 1
+        neuves = []
+        for k, o in afr.items():
+            if k in off:
+                off[k]['manque'] = 0
+                if o['limite']: off[k]['r']['l'] = o['limite']
+                continue
+            v, r = juge(o, auj)
+            if v == 'non': J['ecart'][r] += 1
+            elif v == 'doute': J['doute'].append((nom, titre(o['titre']), o['lieu'][:40], r, o['url']))
+            else: neuves.append((k, o))
+        with cf.ThreadPoolExecutor(4) as e:
+            list(e.map(lambda x: details(x[1]), neuves))
+        for k, o in neuves:
+            if LOCAL.search(o['texte']): J['ecart']['réservée aux nationaux'] += 1; continue
+            if DOUTE.search(o['texte']): J['doute'].append((nom, titre(o['titre']), o['lieu'][:40], 'recrutement local possible', o['url'])); continue
+            off[k] = dict(source=nom, r=fiche(o, nom, auj), manque=0, depuis=auj); J['ajout'].append(off[k]['r'])
+    for k, v in list(off.items()):
+        r = v['r']; raison = ''
+        age = (dt.date.fromisoformat(auj) - dt.date.fromisoformat(r['d'])).days
+        if r.get('l') and r['l'] < auj: raison = 'date limite passée'
+        elif v['manque'] >= 2: raison = "retirée par l'employeur"
+        elif v['source'] != 'main' and age > AGE_MAX: raison = 'trop ancienne'
+        elif v['source'] == 'main' and not r.get('l') and age > AGE_MANUEL and k not in vivantes: raison = 'ajoutée à la main il y a plus de 45 jours'
+        if raison: del off[k]; J['retrait'].append((r, raison))
+    return etat, J, A, vivantes
+
+
+def verifier_manuelles(etat, vivantes):
+    def f(kv):
+        k, v = kv
+        if k in vivantes: v['manque'] = 0; return
+        try: L.lire(v['r']['u'].replace(' ', '%20'), essais=1); v['manque'] = 0
+        except urllib.error.HTTPError as e:
+            if e.code in (404, 410): v['manque'] = v.get('manque', 0) + 1
+        except Exception: pass  # site inaccessible au robot : on ne conclut rien
+    with cf.ThreadPoolExecutor(6) as e: list(e.map(f, [x for x in etat['offres'].items() if x[1]['source'] == 'main']))
+
+
+def selection(etat, sources):
+    plaf = {s['nom']: s.get('plafond', PLAFOND) for s in sources}; par = collections.defaultdict(list); out = []
+    for v in etat['offres'].values():
+        (out if v['source'] == 'main' else par[v['source']]).append(v['r'])
+    coupees = {}
+    for nom, l in par.items():
+        l.sort(key=lambda r: r['d'], reverse=True); l.sort(key=lambda r: not (FRANCO & set(r['c'])))
+        out += l[:plaf.get(nom, PLAFOND)]
+        if len(l) > plaf.get(nom, PLAFOND): coupees[nom] = len(l) - plaf.get(nom, PLAFOND)
+    out.sort(key=lambda r: r['d'], reverse=True); out.sort(key=lambda r: -r.get('s', 0))
+    return out, coupees
+
+
+def controler(liste, avant):
+    E = []
+    if len(liste) < 20: E.append(f'seulement {len(liste)} offres')
+    if avant and len(liste) < avant * .6: E.append(f'{len(liste)} offres contre {avant} la veille')
+    if len({r['u'] for r in liste}) != len(liste): E.append('liens en double')
+    for r in liste:
+        if not (r['t'] and r['e'] and r['c'] and r['u'].startswith('https://') and r['n'] in 'jc' and set(r['c']) <= set(PAYS)): E.append(f"offre mal formée : {r['t'][:40]}"); break
+        dt.date.fromisoformat(r['d'])
+    return E
+
+
+def main(mode):
+    auj = os.environ.get('DATE_TEST') or dt.date.today().isoformat(); sources = json.loads((ICI / 'sources.json').read_text())
+    fe = ICI / 'etat.json'; pub = RACINE / 'jobs' / 'jobs.json'
+    etat = json.loads(fe.read_text()) if fe.exists() else {'offres': {}, 'sources': {}, 'total': 0}
+    for r in json.loads(pub.read_text()):  # offres ajoutées à la main sur la page
+        if r.get('s'): etat['offres'].setdefault(cle(r['u']), dict(source='main', r=r, manque=0, depuis=auj))
+    with cf.ThreadPoolExecutor(8) as e: lues = list(e.map(lire_source, sources))
+    # une offre choisie à la main garde sa fiche, même si le robot la voit aussi
+    etat, J, A, viv = mettre_a_jour(etat, sources, lues, auj); verifier_manuelles(etat, viv)
+    liste, coupees = selection(etat, sources); err = controler(liste, etat.get('total', 0))
+    if err: A.append('Publication bloquée : ' + ' ; '.join(err) + '. La page de la veille reste en ligne.')
+    essai = ICI / 'essai'; essai.mkdir(exist_ok=True)
+    fr = sum(bool(FRANCO & set(r['c'])) for r in liste); lig = lambda r: f"- {r['t']}, **{r['e']}** ({r['v'] + ', ' if r['v'] else ''}{'/'.join(r['c'])}) [lien]({r['u']})"
+    R = [f'# Robot Dara Jobs, {auj} ({mode})', '', f"**{len(liste)} offres, dont {fr} en Afrique francophone.** Ajoutées : {len(J['ajout'])}. Retirées : {len(J['retrait'])}. À trancher : {len(J['doute'])}.", '', '## Alertes', *([f'- {a}' for a in A] or ['Aucune.']),
+         '', '## Sources', *[f"- {s['nom']} : {'non lu, ' + e if b is None else str(len(b)) + ' lues, ' + str(sum(bool(pays(o['lieu'])) for o in b)) + ' dans la zone, ' + str(sum(v['source'] == s['nom'] for v in etat['offres'].values())) + ' retenues' + (', ' + str(coupees[s['nom']]) + ' au-delà du plafond' if s['nom'] in coupees else '')}" for s, b, e in lues],
+         '', '## Ajoutées', *([lig(r) for r in J['ajout']] or ['Aucune.']), '', '## Retirées', *([lig(r) + f' : {x}' for r, x in J['retrait']] or ['Aucune.']),
+         '', '## À trancher', *([f'- {t}, **{n}** ({l}) : {x} [lien]({u})' for n, t, l, x, u in J['doute']] or ['Aucune.']), '', '## Écartées', *[f'- {k} : {v}' for k, v in J['ecart'].most_common()]]
+    (essai / 'rapport.md').write_text('\n'.join(R) + '\n'); (essai / 'jobs.json').write_text(json.dumps(liste, ensure_ascii=False, indent=0))
+    (ICI / 'alertes.md').write_text('\n'.join(f'- {a}' for a in A))
+    if not err:
+        etat['total'] = len(liste)
+        if mode == 'publier':
+            tmp = pub.with_suffix('.tmp'); tmp.write_text(json.dumps(liste, ensure_ascii=False, indent=0)); json.loads(tmp.read_text()); tmp.replace(pub)
+    fe.write_text(json.dumps(etat, ensure_ascii=False, indent=0))
+    print(R[2]); [print('ALERTE', a) for a in A]
+    return 0
+
+
+if __name__ == '__main__':
+    sys.exit(main(sys.argv[1] if len(sys.argv) > 1 else 'essai'))
