@@ -13,7 +13,9 @@
 <meta property="og:image" content="https://www.dara-advisory.com/jobs/canyon.jpg">
 <meta name="theme-color" content="#2A1B14">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
-<script>try{if(/[?&]moi=1/.test(location.search))localStorage.setItem('umami.disabled','1')}catch{}</script>
+<script>try{if(/[?&]moi=1/.test(location.search))localStorage.setItem('umami.disabled','1');
+// Liens courts (?o=code) : ils servent aux posts LinkedIn, sauf si le lien donne une autre provenance
+const u=new URL(location.href);if(u.searchParams.has('o')&&!u.searchParams.has('utm_source')){u.searchParams.set('utm_source','linkedin');history.replaceState(null,'',u)}}catch{}</script>
 <script defer src="https://cloud.umami.is/script.js" data-website-id="a2231bc8-7f27-4102-8078-7d895c3143e2" data-domains="www.dara-advisory.com"></script>
 <style>
 @font-face{font-family:Manrope;font-weight:300;font-display:swap;src:url(/assets/fonts/manrope-300.woff2) format("woff2")}
@@ -312,6 +314,11 @@ function save(){const u=new URL(location.href);KEYS.forEach(k=>u.searchParams.de
 function load(){const p=new URLSearchParams(location.search),pick=(i,k,f)=>{const o=[...$(i).options].find(o=>o.value&&f(o)===p.get(k));if(o)$(i).value=o.value};
  $('q').value=(p.get('q')||'').slice(0,80);const z=p.get('pays');zone=z==='afrique-francophone'?'fr':Object.keys(P).find(c=>slug(P[c])===z&&J.some(j=>j.c.includes(c)))||'';
  pick('metier','metier',o=>slug(o.value));pick('niveau','niveau',o=>slug(NV[o.value]))}
+// Lien court d'une offre : même calcul que robot/ajouter.py
+const code=u=>{let h=2166136261;for(let i=0;i<u.length;i++)h=Math.imul(h^u.charCodeAt(i),16777619);return(h>>>0).toString(36)};
+function court(){const u=new URL(location.href),o=u.searchParams.get('o');if(!o)return;const j=J.find(j=>code(j.u)===o);u.searchParams.delete('o');if(j)u.hash=j.id;
+ try{History.prototype.replaceState.call(history,null,'',u)}catch{if(j)location.hash=j.id}
+ if(!j)toast("Cette offre n'est plus en ligne. Voici les autres postes ouverts.")}
 let te;const told=new Set;
 function empty(c,f){clearTimeout(te);const q=norm($('q').value.trim()).slice(0,60);if(c||mine||q.length<3||/[@\d]{1}/.test(q)||told.has(q))return;
  te=setTimeout(()=>{told.add(q);track('recherche-vide',{raw:{recherche:q,propose:f||'sélection'}})},2000)}
@@ -342,7 +349,7 @@ Promise.all([fetch('/jobs/jobs.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw
  for(const l in NV)add('niveau',NV[l],l);
  for(const f of [...new Set(J.map(j=>j.f))].sort((a,b)=>a.localeCompare(b,'fr')))add('metier',f,f);
  if(seen){const c=J.filter(fresh).length;if(c){$('since').hidden=false;$('since').textContent=`${c} nouvelle${c>1?'s':''} offre${c>1?'s':''} depuis votre dernière visite`}}
- load();if($('q').value)metiers();draw();route();addEventListener('hashchange',route);
+ load();if($('q').value)metiers();draw();court();route();addEventListener('hashchange',route);
  try{localStorage.setItem('dara-vu',JSON.stringify(J.map(j=>j.u)))}catch{}
 }).catch(()=>{$('count').textContent="Les offres n'ont pas pu être chargées. Rechargez la page."});
 $('quick').onclick=e=>{const b=e.target.closest('button');if(b){zone=b.dataset.z;go()}};

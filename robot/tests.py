@@ -35,4 +35,19 @@ for x in ['Data Analyst (Internal Applicants)', 'Responsable de Recherche, Goma 
 for x, y in {'Research Officer, Juba (External Applicants)': 'Research Officer, Juba', 'Expert.e Achats, Sénégal (': 'Expert.e Achats, Sénégal', 'Analyst (Cape Town)': 'Analyst (Cape Town)'}.items(): verifie(f'titre nettoyé : « {x} »', B.titre(x) == y)
 for (t, e), f in {('Project Officer', 'Catholic Relief Services'): 'Programmes, santé et éducation', ('Project Manager', 'Engie'): 'Projets et expertise', ('Finance Manager', 'UNESCO'): 'Finance et risque', ('Internal Control Officer', 'Moniepoint'): 'Finance et risque', ('Ingénieur civil', 'AGL'): 'Ingénierie et technique'}.items(): verifie(f'métier : {t}, {e}', B.metier(t, e) == f)
 for t, n_ in {'Senior Growth Analyst': 'c', 'Head of Performance Marketing': 'c', 'Growth Analyst': 'j'}.items(): verifie(f'niveau : {t}', B.fiche(of(1, titre=t, texte='2 years of experience'), 'X', '2027-01-05')['n'] == n_)
+import ajouter as A
+def ot(**k): return {**dict(t='Finance Manager', e='VINCI Construction', v='Abidjan', c=['ci'], n='c', u='https://jobs.vinci.com/en/job/-/-/1440/47884268928', l='', x=''), **k}
+def base(): return {'offres': {B.cle(ot()['u']): dict(source='VINCI', r=ot(d='2027-01-04', f='Finance et risque'), manque=0)}}
+def verdict(**k): return A.cherche(ot(**k), base()['offres'])[0]
+AUTRE = 'https://autre.com/annonce/finance-manager'
+verifie('ajout : même lien, déjà en ligne', verdict(t='Titre différent') == 'deja')
+verifie('ajout : même poste, autre lien, déjà en ligne', verdict(u=AUTRE, t='FINANCE MANAGER') == 'deja')
+verifie('ajout : même poste, nom court de l\'employeur, déjà en ligne', verdict(u=AUTRE, e='Vinci') == 'deja')
+verifie('ajout : intitulé proche, à trancher', verdict(u=AUTRE, t='Finance Manager West Africa') == 'doute')
+verifie('ajout : autre pays, nouvelle', verdict(u=AUTRE, c=['sn'], v='Dakar') == 'neuve')
+verifie('ajout : autre employeur, nouvelle', verdict(u=AUTRE, e='Nestlé') == 'neuve')
+verifie('ajout : autre poste, nouvelle', verdict(u=AUTRE, t='Responsable juridique') == 'neuve')
+e = base(); R = A.traiter([ot(post=True), ot(u=AUTRE, e='Nestlé', post=True), ot(u=AUTRE + '-bis', e='Nestlé')], e, '2027-01-05')
+verifie('ajout : une seule fiche par offre, même dans une même liste', [x['verdict'] for x in R] == ['deja', 'neuve', 'deja'] and len(e['offres']) == 2)
+verifie('ajout : offre du post marquée Sélection Dara', all(v['r'].get('s') == 1 and v['source'] == 'main' for v in e['offres'].values()))
 print(ok, 'contrôles réussis')
