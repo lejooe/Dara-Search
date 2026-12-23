@@ -16,6 +16,8 @@
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
 <link rel="canonical" href="https://www.dara-advisory.com/entreprises/">
 <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<script>try{if(/[?&]moi=1/.test(location.search))localStorage.setItem('umami.disabled','1')}catch{}</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="a2231bc8-7f27-4102-8078-7d895c3143e2" data-domains="www.dara-advisory.com"></script>
 <style>
   @font-face{font-family:"Manrope";font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/manrope-300.woff2) format("woff2")}
   @font-face{font-family:"Manrope";font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/manrope-400.woff2) format("woff2")}
@@ -266,7 +268,7 @@
     <h6>Hébergement</h6>
     <p>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
     <h6>Dara Jobs</h6>
-    <p>Les logos des employeurs appartiennent à leurs propriétaires. Nous comptons les visites de la page d'offres, les clics et les recherches sans offre exacte, sans cookies, avec Umami. <button id="opt" type="button">Ne pas me compter</button> La recherche s'appuie sur ESCO, la classification des métiers de la Commission européenne, que nous avons adaptée.</p>
+    <p>Les logos des employeurs appartiennent à leurs propriétaires. Nous comptons les visites des pages Candidats et Entreprises, les clics et les recherches sans offre exacte, sans cookies, avec Umami. <button id="opt" type="button">Ne pas me compter</button> La recherche s'appuie sur ESCO, la classification des métiers de la Commission européenne, que nous avons adaptée.</p>
   </div>
 </footer>
 
@@ -279,6 +281,10 @@
   ml.addEventListener('click',e=>{e.preventDefault();box.classList.toggle('on');if(box.classList.contains('on'))box.scrollIntoView({behavior:'smooth'});});
   // Arrivée directe depuis Dara Jobs (/entreprises/#mentions)
   if(location.hash==='#mentions'){box.classList.add('on');addEventListener('load',()=>box.scrollIntoView());}
+  // Clics comptés dans Umami (sans jamais bloquer le lien)
+  const track=(n,d)=>{try{window.umami?.track(n,d)}catch{}};
+  document.querySelectorAll('a[href^="mailto:"]').forEach(a=>a.addEventListener('click',()=>track('entreprise-mail',{bouton:a.classList.contains('mail')?'Adresse mail, bas de page':'Confier un recrutement, haut de page'})));
+  document.querySelectorAll('.soc a').forEach(a=>a.addEventListener('click',()=>track('entreprise-reseau',{reseau:/linkedin/.test(a.href)?'LinkedIn':'Instagram'})));
   document.getElementById('opt').onclick=e=>{try{localStorage.setItem('umami.disabled','1');e.target.textContent='Vos visites ne sont plus comptées sur cet appareil.';e.target.disabled=true;}catch{}};
 
   // Coulée de sable animée sur la photo du canyon
