@@ -14268,7 +14268,7 @@
 "d": "2026-12-14",
 "u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8043"
 },
-"manque": 0,
+"manque": 1,
 "depuis": "2026-12-23"
 },
 "oraclecloud.com|/hcmui/candidateexperience/en/sites/cx_1/job/8046": {
@@ -17435,7 +17435,7 @@
 "u": "https://www.cauridor.com/job/senior-merchant-partner-growth-associate/",
 "g": "f"
 },
-"manque": 0,
+"manque": 1,
 "depuis": "2026-12-23"
 },
 "groupesifca.com|/recrutement/ingenieur-de-production-sucrivoire-2": {
@@ -20819,7 +20819,7 @@
 "u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18519",
 "g": "e"
 },
-"manque": 0,
+"manque": 1,
 "depuis": "2026-12-23"
 },
 "oraclecloud.com|18460": {
@@ -24381,7 +24381,7 @@
 "u": "https://africapractice.bamboohr.com/careers/79",
 "g": "e"
 },
-"manque": 0,
+"manque": 1,
 "depuis": "2026-12-23"
 },
 "umba.applytojob.com|/apply/lcnlnflflw/asset-finance-manager-logbook-and-asset-financing": {
@@ -24716,11 +24716,923 @@
 },
 "manque": 0,
 "depuis": "2026-12-23"
+},
+"csod.com|/ux/ats/careersite/1/home/requisition/6085": {
+"source": "AXIAN Group",
+"r": {
+"t": "Lubricants Manager",
+"e": "AXIAN Group",
+"v": "",
+"c": [
+"mg"
+],
+"f": "Projets et expertise",
+"n": "c",
+"d": "2026-12-22",
+"u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6085?c=axian-group"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dangote.com|1380966357": {
+"source": "Dangote",
+"r": {
+"t": "Business Development Manager (Third-Party Customers)",
+"e": "Dangote",
+"v": "Lagos",
+"c": [
+"ng"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Business-Development-Manager-%28Third-Party-Customers%29-DIL/1380966357/",
+"i": 1,
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|18533": {
+"source": "Save the Children",
+"r": {
+"t": "District Officer",
+"e": "Save the Children",
+"v": "",
+"c": [
+"rw"
+],
+"f": "Programmes, santé et éducation",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18533",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|236482": {
+"source": "Hilton",
+"r": {
+"t": "Channel & Distribution Manager",
+"e": "Hilton",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Projets et expertise",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236482",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"coke.wd1.myworkdayjobs.com|/coca-cola-careers/job/kenya---kilimanjaro/senior-director--franchise-operations--eastern-cluster--east-and-central-africa-franchise_r-150550": {
+"source": "Coca-Cola",
+"r": {
+"t": "Senior Director, Franchise Operations, Eastern Cluster, East and Central Africa Franchise",
+"e": "Coca-Cola",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-22",
+"u": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Kenya---Kilimanjaro/Senior-Director--Franchise-Operations--Eastern-Cluster--East-and-Central-Africa-Franchise_R-150550",
+"l": "2027-01-11",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"coke.wd1.myworkdayjobs.com|/coca-cola-careers/job/egypt---cairo/consultant--business-operations---marketing-coordinator---candidates-with-disabilities-encouraged-to-apply_r-146702": {
+"source": "Coca-Cola",
+"r": {
+"t": "Consultant, Business Operations & Marketing Coordinator-- Candidates with Disabilities Encouraged to Apply",
+"e": "Coca-Cola",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Egypt---Cairo/Consultant--Business-Operations---Marketing-Coordinator---Candidates-with-Disabilities-Encouraged-to-Apply_R-146702",
+"l": "2027-01-11",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"coke.wd1.myworkdayjobs.com|/coca-cola-careers/job/kenya---kilimanjaro/director--channel---commercial-execution--ecaf_r-150410": {
+"source": "Coca-Cola",
+"r": {
+"t": "Director, Channel & Commercial Execution, ECAF",
+"e": "Coca-Cola",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Kenya---Kilimanjaro/Director--Channel---Commercial-Execution--ECAF_R-150410"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"coke.wd1.myworkdayjobs.com|/coca-cola-careers/job/egypt---cairo/reliability-engineer_r-148387": {
+"source": "Coca-Cola",
+"r": {
+"t": "Reliability Engineer",
+"e": "Coca-Cola",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-11-02",
+"u": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Egypt---Cairo/Reliability-Engineer_R-148387",
+"l": "2027-01-31",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"coke.wd1.myworkdayjobs.com|/coca-cola-careers/job/egypt---cairo/maintenance-engineer_r-148354": {
+"source": "Coca-Cola",
+"r": {
+"t": "Maintenance Engineer",
+"e": "Coca-Cola",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-10-29",
+"u": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Egypt---Cairo/Maintenance-Engineer_R-148354",
+"l": "2026-12-31",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"coke.wd1.myworkdayjobs.com|/coca-cola-careers/job/egypt---cairo/lab-analyst--1-year-contract--_r-148355": {
+"source": "Coca-Cola",
+"r": {
+"t": "Lab Analyst (1 Year Contract )",
+"e": "Coca-Cola",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-10-29",
+"u": "https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Egypt---Cairo/Lab-Analyst--1-Year-Contract--_R-148355",
+"l": "2026-12-31",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/cairo/lead-project---tender-sourcing-specialist_r5053760-2": {
+"source": "GE Vernova",
+"r": {
+"t": "Lead Project & Tender Sourcing Specialist",
+"e": "GE Vernova",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Projets et expertise",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Lead-Project---Tender-Sourcing-Specialist_R5053760-2",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/senegal/field-service-engineer_r5044976-2": {
+"source": "GE Vernova",
+"r": {
+"t": "Field Service Engineer",
+"e": "GE Vernova",
+"v": "",
+"c": [
+"sn"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-22",
+"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Senegal/Field-Service-Engineer_R5044976-2",
+"l": "2027-01-16",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/cairo/indirect-tax-specialist_r5061435-1": {
+"source": "GE Vernova",
+"r": {
+"t": "Indirect Tax Specialist",
+"e": "GE Vernova",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Indirect-Tax-Specialist_R5061435-1",
+"l": "2026-12-30",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/cairo/commercial-counsel---ge-vernova-legal-center-of-efficiency_r5062527-1": {
+"source": "GE Vernova",
+"r": {
+"t": "Commercial Counsel — GE Vernova Legal Center of Efficiency",
+"e": "GE Vernova",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Juridique et conformité",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Commercial-Counsel---GE-Vernova-Legal-Center-of-Efficiency_R5062527-1",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/cairo/project-manager_r5061500-2": {
+"source": "GE Vernova",
+"r": {
+"t": "Project Manager",
+"e": "GE Vernova",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Projets et expertise",
+"n": "c",
+"d": "2026-12-20",
+"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Project-Manager_R5061500-2"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/cairo/abac-compliance-lead-specialist---mena_r5060636-2": {
+"source": "GE Vernova",
+"r": {
+"t": "ABAC Compliance Lead Specialist – MENA",
+"e": "GE Vernova",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Juridique et conformité",
+"n": "c",
+"d": "2026-12-10",
+"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/ABAC-Compliance-Lead-Specialist---MENA_R5060636-2"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/cairo/senior-ito-contract-manager_r5056565-2": {
+"source": "GE Vernova",
+"r": {
+"t": "Senior ITO Contract Manager",
+"e": "GE Vernova",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-06",
+"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Senior-ITO-Contract-Manager_R5056565-2"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/cairo/commissioning-specialist_r5059398-2": {
+"source": "GE Vernova",
+"r": {
+"t": "Commissioning Specialist",
+"e": "GE Vernova",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Projets et expertise",
+"n": "j",
+"d": "2026-11-30",
+"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Commissioning-Specialist_R5059398-2"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/johannesburg/outage-manager_r5059683-2": {
+"source": "GE Vernova",
+"r": {
+"t": "Outage Manager",
+"e": "GE Vernova",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Projets et expertise",
+"n": "c",
+"d": "2026-11-30",
+"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Johannesburg/Outage-Manager_R5059683-2"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/johannesburg/senior-psa-engineer_r5058553-2": {
+"source": "GE Vernova",
+"r": {
+"t": "Senior Power Systems Application Engineer",
+"e": "GE Vernova",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-11-24",
+"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Johannesburg/Senior-PSA-Engineer_R5058553-2"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/cairo/lead-primary-engineer_r5047341-1": {
+"source": "GE Vernova",
+"r": {
+"t": "Lead Primary Engineer",
+"e": "GE Vernova",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-11-08",
+"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Lead-Primary-Engineer_R5047341-1"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gatesfoundation.wd1.myworkdayjobs.com|/gates/job/nairobi-kenya/global-recruiting-partner_b021952-1": {
+"source": "Fondation Gates",
+"r": {
+"t": "Global Recruiting Partner",
+"e": "Fondation Gates",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-12-22",
+"u": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Nairobi-Kenya/Global-Recruiting-Partner_B021952-1",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gatesfoundation.wd1.myworkdayjobs.com|/gates/job/abuja-nigeria/senior-program-officer--women-s-health-innovations--nigeria_b021950-1": {
+"source": "Fondation Gates",
+"r": {
+"t": "Senior Program Officer, Women’s Health Innovations, Nigeria",
+"e": "Fondation Gates",
+"v": "Abuja",
+"c": [
+"ng"
+],
+"f": "Programmes, santé et éducation",
+"n": "c",
+"d": "2026-12-20",
+"u": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Abuja-Nigeria/Senior-Program-Officer--Women-s-Health-Innovations--Nigeria_B021950-1",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gatesfoundation.wd1.myworkdayjobs.com|/gates/job/johannesburg-south-africa/senior-program-officer--regional-product-introduction---women-s-health-innovations_b021944": {
+"source": "Fondation Gates",
+"r": {
+"t": "Senior Program Officer, Regional Product Introduction - Women's Health Innovations",
+"e": "Fondation Gates",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Johannesburg-South-Africa/Senior-Program-Officer--Regional-Product-Introduction---Women-s-Health-Innovations_B021944",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gatesfoundation.wd1.myworkdayjobs.com|/gates/job/nairobi-kenya/senior-program-officer--nutrition-data_b021947-1": {
+"source": "Fondation Gates",
+"r": {
+"t": "Senior Program Officer, Nutrition Data",
+"e": "Fondation Gates",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Nairobi-Kenya/Senior-Program-Officer--Nutrition-Data_B021947-1"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gatesfoundation.wd1.myworkdayjobs.com|/gates/job/nairobi-kenya/deputy-director--strategy-planning-and-management---eo---pgrp_b021930-1": {
+"source": "Fondation Gates",
+"r": {
+"t": "Deputy Director, Strategy Planning and Management - EO & PGRP",
+"e": "Fondation Gates",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-14",
+"u": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Nairobi-Kenya/Deputy-Director--Strategy-Planning-and-Management---EO---PGRP_B021930-1",
+"l": "2027-01-09",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gatesfoundation.wd1.myworkdayjobs.com|/gates/job/johannesburg-south-africa/associate-program-officer--southern-africa--12-month-lte-_b021921-1": {
+"source": "Fondation Gates",
+"r": {
+"t": "Associate Program Officer, Southern Africa (12-month LTE)",
+"e": "Fondation Gates",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Projets et expertise",
+"n": "j",
+"d": "2026-12-11",
+"u": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Johannesburg-South-Africa/Associate-Program-Officer--Southern-Africa--12-month-LTE-_B021921-1",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gatesfoundation.wd1.myworkdayjobs.com|/gates/job/abuja-nigeria/senior-program-officer--novel-technologies---regional---transboundary-policy--africa-_b021917-1": {
+"source": "Fondation Gates",
+"r": {
+"t": "Senior Program Officer, Novel Technologies – Regional & Transboundary Policy (Africa)",
+"e": "Fondation Gates",
+"v": "Abuja",
+"c": [
+"ng"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-10",
+"u": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Abuja-Nigeria/Senior-Program-Officer--Novel-Technologies---Regional---Transboundary-Policy--Africa-_B021917-1"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gatesfoundation.wd1.myworkdayjobs.com|/gates/job/abuja-nigeria/senior-program-officer--nutrition---nigeria_b021916": {
+"source": "Fondation Gates",
+"r": {
+"t": "Senior Program Officer, Nutrition - Nigeria",
+"e": "Fondation Gates",
+"v": "Abuja",
+"c": [
+"ng"
+],
+"f": "Programmes, santé et éducation",
+"n": "c",
+"d": "2026-12-09",
+"u": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Abuja-Nigeria/Senior-Program-Officer--Nutrition---Nigeria_B021916"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gatesfoundation.wd1.myworkdayjobs.com|/gates/job/abuja-nigeria/senior-program-officer--family-planning---nigeria_b021904": {
+"source": "Fondation Gates",
+"r": {
+"t": "Senior Program Officer, Family Planning - Nigeria",
+"e": "Fondation Gates",
+"v": "Abuja",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-04",
+"u": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Abuja-Nigeria/Senior-Program-Officer--Family-Planning---Nigeria_B021904"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"fhi.wd1.myworkdayjobs.com|/fhi_360_external_career_portal/job/accra-ghana/technical-advisor--capacity-strengthening-and-transition_requisition-2026201853-1": {
+"source": "FHI 360",
+"r": {
+"t": "Technical Advisor, Capacity Strengthening and Transition",
+"e": "FHI 360",
+"v": "Accra",
+"c": [
+"gh"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Accra-Ghana/Technical-Advisor--Capacity-Strengthening-and-Transition_Requisition-2026201853-1"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"fhi.wd1.myworkdayjobs.com|/fhi_360_external_career_portal/job/accra-ghana/technical-advisor--ghs_requisition-2026201852": {
+"source": "FHI 360",
+"r": {
+"t": "Technical Advisor, GHS",
+"e": "FHI 360",
+"v": "Accra",
+"c": [
+"gh"
+],
+"f": "Projets et expertise",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Accra-Ghana/Technical-Advisor--GHS_Requisition-2026201852"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"fhi.wd1.myworkdayjobs.com|/fhi_360_external_career_portal/job/accra-ghana/associate-technical-director--hiv_requisition-2026201850": {
+"source": "FHI 360",
+"r": {
+"t": "Associate Technical Director, HIV",
+"e": "FHI 360",
+"v": "Accra",
+"c": [
+"gh"
+],
+"f": "Projets et expertise",
+"n": "c",
+"d": "2026-12-22",
+"u": "https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Accra-Ghana/Associate-Technical-Director--HIV_Requisition-2026201850"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"fhi.wd1.myworkdayjobs.com|/fhi_360_external_career_portal/job/yaounde-cameroon/senior-strategic-information-advisor_requisition-2026201808": {
+"source": "FHI 360",
+"r": {
+"t": "Senior Strategic Information Advisor",
+"e": "FHI 360",
+"v": "Yaoundé",
+"c": [
+"cm"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Yaounde-Cameroon/Senior-Strategic-Information-Advisor_Requisition-2026201808"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"fhi.wd1.myworkdayjobs.com|/fhi_360_external_career_portal/job/kampala-uganda/response-preparedness-and-outbreak-coordinator_requisition-2026201799": {
+"source": "FHI 360",
+"r": {
+"t": "Response Preparedness and Outbreak Coordinator",
+"e": "FHI 360",
+"v": "Kampala",
+"c": [
+"ug"
+],
+"f": "Projets et expertise",
+"n": "j",
+"d": "2026-12-12",
+"u": "https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Kampala-Uganda/Response-Preparedness-and-Outbreak-Coordinator_Requisition-2026201799"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"fhi.wd1.myworkdayjobs.com|/fhi_360_external_career_portal/job/kampala-uganda/technical-advisor---global-health-security--outbreak-preparedness-and-response-_requisition-2026201797": {
+"source": "FHI 360",
+"r": {
+"t": "Technical Advisor – Global Health Security (Outbreak Preparedness and Response)",
+"e": "FHI 360",
+"v": "Kampala",
+"c": [
+"ug"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-12",
+"u": "https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Kampala-Uganda/Technical-Advisor---Global-Health-Security--Outbreak-Preparedness-and-Response-_Requisition-2026201797"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"fhi.wd1.myworkdayjobs.com|/fhi_360_external_career_portal/job/accra-ghana/clinical-specialist_requisition-2026201264": {
+"source": "FHI 360",
+"r": {
+"t": "Clinical Specialist",
+"e": "FHI 360",
+"v": "Accra",
+"c": [
+"gh"
+],
+"f": "Projets et expertise",
+"n": "j",
+"d": "2026-11-08",
+"u": "https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Accra-Ghana/Clinical-Specialist_Requisition-2026201264"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"path.wd1.myworkdayjobs.com|/external/job/ghana-accra-project-office/malaria-supply-chain-program-officer--afghs-path-project_jr3027-1": {
+"source": "PATH",
+"r": {
+"t": "Malaria Supply Chain Program Officer, AFGHS-PATH Project",
+"e": "PATH",
+"v": "Accra",
+"c": [
+"gh"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://path.wd1.myworkdayjobs.com/External/job/Ghana-Accra-Project-Office/Malaria-Supply-Chain-Program-Officer--AFGHS-PATH-Project_JR3027-1"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"path.wd1.myworkdayjobs.com|/external/job/ghana-accra-project-office/senior-technical-advisor--supply-chain-systems---afghs-path-project_jr3028": {
+"source": "PATH",
+"r": {
+"t": "Senior Technical Advisor, Supply Chain Systems - AFGHS-PATH Project",
+"e": "PATH",
+"v": "Accra",
+"c": [
+"gh"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-22",
+"u": "https://path.wd1.myworkdayjobs.com/External/job/Ghana-Accra-Project-Office/Senior-Technical-Advisor--Supply-Chain-Systems---AFGHS-PATH-Project_JR3028"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"path.wd1.myworkdayjobs.com|/external/job/senegal-dakar-country-program-office/market-dynamics-program--senegal-lead_jr2955": {
+"source": "PATH",
+"r": {
+"t": "Market Dynamics Program, Senegal Lead",
+"e": "PATH",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-15",
+"u": "https://path.wd1.myworkdayjobs.com/External/job/Senegal-Dakar-Country-Program-Office/Market-Dynamics-Program--Senegal-Lead_JR2955"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"path.wd1.myworkdayjobs.com|/external/job/senegal-dakar-country-program-office/consultant-e--pour-la-rationalisation-du-systme-d-information-sanitaire_jr3016": {
+"source": "PATH",
+"r": {
+"t": "Consultant(e) pour la rationalisation du Système d'Information Sanitaire",
+"e": "PATH",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-15",
+"u": "https://path.wd1.myworkdayjobs.com/External/job/Senegal-Dakar-Country-Program-Office/Consultant-e--pour-la-rationalisation-du-Systme-d-Information-Sanitaire_JR3016",
+"l": "2027-01-09",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"path.wd1.myworkdayjobs.com|/external/job/nigeria-abuja-project-office/regional-hub---country-director--west-central-africa_jr2636": {
+"source": "PATH",
+"r": {
+"t": "Regional HUB & Country Director, West-Central Africa",
+"e": "PATH",
+"v": "Abuja",
+"c": [
+"ng"
+],
+"f": "Direction générale",
+"n": "c",
+"d": "2026-12-09",
+"u": "https://path.wd1.myworkdayjobs.com/External/job/Nigeria-Abuja-Project-Office/Regional-HUB---Country-Director--West-Central-Africa_JR2636"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"path.wd1.myworkdayjobs.com|/external/job/drc-kinshasa-country-program-office/project-director--project-lead-and-senior-technical-assistance-advisor-to-the-ccsr--project-delivery-unit_jr2979": {
+"source": "PATH",
+"r": {
+"t": "Project Director, Project Lead and Senior Technical Assistance Advisor to the CCSR, Delivery Unit",
+"e": "PATH",
+"v": "Kinshasa",
+"c": [
+"cd"
+],
+"f": "Projets et expertise",
+"n": "c",
+"d": "2026-12-03",
+"u": "https://path.wd1.myworkdayjobs.com/External/job/DRC-Kinshasa-Country-Program-Office/Project-Director--Project-Lead-and-Senior-Technical-Assistance-Advisor-to-the-CCSR--Project-Delivery-Unit_JR2979"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"path.wd1.myworkdayjobs.com|/external/job/drc-kinshasa-country-program-office/program-associate--delivery-unit_jr2981": {
+"source": "PATH",
+"r": {
+"t": "Program Associate, Delivery Unit",
+"e": "PATH",
+"v": "Kinshasa",
+"c": [
+"cd"
+],
+"f": "Projets et expertise",
+"n": "j",
+"d": "2026-12-03",
+"u": "https://path.wd1.myworkdayjobs.com/External/job/DRC-Kinshasa-Country-Program-Office/Program-Associate--Delivery-Unit_JR2981"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"path.wd1.myworkdayjobs.com|/external/job/drc-kinshasa-country-program-office/senior-international-accountant--senior-international-accountant--global-accounting-operations_jr2568": {
+"source": "PATH",
+"r": {
+"t": "Senior International Accountant, Global Accounting Operations",
+"e": "PATH",
+"v": "Kinshasa",
+"c": [
+"cd"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-03",
+"u": "https://path.wd1.myworkdayjobs.com/External/job/DRC-Kinshasa-Country-Program-Office/Senior-International-Accountant--Senior-International-Accountant--Global-Accounting-Operations_JR2568"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"path.wd1.myworkdayjobs.com|/external/job/malawi-remote/program-officer---triple-elimination--primary-health-care--malawi_jr2963": {
+"source": "PATH",
+"r": {
+"t": "Program Officer – Triple Elimination, Primary Health Care, Malawi",
+"e": "PATH",
+"v": "",
+"c": [
+"mw"
+],
+"f": "Programmes, santé et éducation",
+"n": "j",
+"d": "2026-11-23",
+"u": "https://path.wd1.myworkdayjobs.com/External/job/Malawi-Remote/Program-Officer---Triple-Elimination--Primary-Health-Care--Malawi_JR2963"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"path.wd1.myworkdayjobs.com|/external/job/ethiopia-addis-ababa-country-program-office/monitoring--evaluation--accountability--and-learning--meal--and-reserach-advisor--integrated-innovation-highway--iih--project-ethiopia_jr2870": {
+"source": "PATH",
+"r": {
+"t": "Monitoring, Evaluation, Accountability and Learning (MEAL) and Research Manager - Integrated Innovation Highway (IIH) Project Ethiopia",
+"e": "PATH",
+"v": "Addis-Abeba",
+"c": [
+"et"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-11-08",
+"u": "https://path.wd1.myworkdayjobs.com/External/job/Ethiopia-Addis-Ababa-Country-Program-Office/Monitoring--Evaluation--Accountability--and-Learning--MEAL--and-Reserach-Advisor--Integrated-Innovation-Highway--IIH--Project-Ethiopia_JR2870"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"path.wd1.myworkdayjobs.com|/external/job/malawi-remote/open-call-for-consultants---health-policy-advocacy-and-communications_jr2819": {
+"source": "PATH",
+"r": {
+"t": "Open Call for Consultants – Health Policy Advocacy and Communications",
+"e": "PATH",
+"v": "",
+"c": [
+"mw"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-11-08",
+"u": "https://path.wd1.myworkdayjobs.com/External/job/Malawi-Remote/Open-Call-for-Consultants---Health-Policy-Advocacy-and-Communications_JR2819"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"path.wd1.myworkdayjobs.com|/external/job/uganda-kampala-country-program-office/consultant---digital-family-planning-register-application--uganda-country-program_jr2738": {
+"source": "PATH",
+"r": {
+"t": "Consultant - Digital Family Planning Register/Application, Uganda Country Program",
+"e": "PATH",
+"v": "Kampala",
+"c": [
+"ug"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-11-08",
+"u": "https://path.wd1.myworkdayjobs.com/External/job/Uganda-Kampala-Country-Program-Office/Consultant---Digital-Family-Planning-Register-Application--Uganda-Country-Program_JR2738"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"path.wd1.myworkdayjobs.com|/external/job/democratic-republic-of-the-congo-remote/ebola-response-consultant--epidemic-preparedness-and-response--global-health-programs_jr2649": {
+"source": "PATH",
+"r": {
+"t": "Ebola Response Consultant, Epidemic Preparedness and Response, Global Health Programs",
+"e": "PATH",
+"v": "",
+"c": [
+"cd"
+],
+"f": "Programmes, santé et éducation",
+"n": "j",
+"d": "2026-11-08",
+"u": "https://path.wd1.myworkdayjobs.com/External/job/Democratic-Republic-of-the-Congo-Remote/Ebola-Response-Consultant--Epidemic-Preparedness-and-Response--Global-Health-Programs_JR2649"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"path.wd1.myworkdayjobs.com|/external/job/ethiopia-remote/regional-clinical-officer--reach-malaria_jr2082": {
+"source": "PATH",
+"r": {
+"t": "Regional Clinical Officer, REACH Malaria",
+"e": "PATH",
+"v": "",
+"c": [
+"et"
+],
+"f": "Projets et expertise",
+"n": "j",
+"d": "2026-11-08",
+"u": "https://path.wd1.myworkdayjobs.com/External/job/Ethiopia-Remote/Regional-Clinical-Officer--REACH-Malaria_JR2082"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"path.wd1.myworkdayjobs.com|/external/job/ethiopia-remote/regional-clinical-officer--reach-malaria_jr2081": {
+"source": "PATH",
+"r": {
+"t": "Regional Clinical Officer, REACH Malaria",
+"e": "PATH",
+"v": "",
+"c": [
+"et"
+],
+"f": "Projets et expertise",
+"n": "j",
+"d": "2026-11-08",
+"u": "https://path.wd1.myworkdayjobs.com/External/job/Ethiopia-Remote/Regional-Clinical-Officer--REACH-Malaria_JR2081"
+},
+"manque": 0,
+"depuis": "2026-12-23"
 }
 },
 "sources": {
 "AXIAN Group": {
-"nb": 278,
+"nb": 279,
 "echecs": 0,
 "gel": 0
 },
@@ -24790,12 +25702,12 @@
 "gel": 0
 },
 "Moniepoint": {
-"nb": 54,
+"nb": 53,
 "echecs": 0,
 "gel": 0
 },
 "Louis Dreyfus Company": {
-"nb": 374,
+"nb": 375,
 "echecs": 0,
 "gel": 0
 },
@@ -24805,7 +25717,7 @@
 "gel": 0
 },
 "SGS": {
-"nb": 3233,
+"nb": 3235,
 "echecs": 0,
 "gel": 0
 },
@@ -24825,7 +25737,7 @@
 "gel": 0
 },
 "Dangote": {
-"nb": 181,
+"nb": 183,
 "echecs": 0,
 "gel": 0
 },
@@ -24835,7 +25747,7 @@
 "gel": 0
 },
 "CFAO": {
-"nb": 338,
+"nb": 339,
 "echecs": 0,
 "gel": 0
 },
@@ -24855,7 +25767,7 @@
 "gel": 0
 },
 "VINCI": {
-"nb": 5818,
+"nb": 5823,
 "echecs": 0,
 "gel": 0
 },
@@ -24885,7 +25797,7 @@
 "gel": 0
 },
 "MTN": {
-"nb": 21,
+"nb": 20,
 "echecs": 0,
 "gel": 0
 },
@@ -24975,7 +25887,7 @@
 "gel": 0
 },
 "Cauridor": {
-"nb": 26,
+"nb": 25,
 "echecs": 0,
 "gel": 0
 },
@@ -25105,7 +26017,7 @@
 "gel": 0
 },
 "UNFPA": {
-"nb": 44,
+"nb": 43,
 "echecs": 0,
 "gel": 0
 },
@@ -25125,12 +26037,12 @@
 "gel": 0
 },
 "Barrick": {
-"nb": 475,
+"nb": 474,
 "echecs": 0,
 "gel": 0
 },
 "WSP": {
-"nb": 4433,
+"nb": 4437,
 "echecs": 0,
 "gel": 0
 },
@@ -25145,7 +26057,7 @@
 "gel": 0
 },
 "Hilton": {
-"nb": 4308,
+"nb": 4316,
 "echecs": 0,
 "gel": 0
 },
@@ -25160,7 +26072,7 @@
 "gel": 0
 },
 "Honeywell": {
-"nb": 1208,
+"nb": 1206,
 "echecs": 0,
 "gel": 0
 },
@@ -25205,7 +26117,7 @@
 "gel": 0
 },
 "Africa Practice": {
-"nb": 5,
+"nb": 4,
 "echecs": 0,
 "gel": 0
 },
@@ -25230,38 +26142,38 @@
 "gel": 0
 },
 "Coca-Cola": {
-"nb": 0,
-"echecs": 2,
+"nb": 10,
+"echecs": 0,
 "gel": 0
 },
 "Visa": {
 "nb": 0,
-"echecs": 2,
+"echecs": 3,
 "gel": 0
 },
 "GE Vernova": {
-"nb": 0,
-"echecs": 2,
+"nb": 12,
+"echecs": 0,
 "gel": 0
 },
 "Fondation Gates": {
-"nb": 0,
-"echecs": 2,
+"nb": 9,
+"echecs": 0,
 "gel": 0
 },
 "FHI 360": {
-"nb": 0,
-"echecs": 2,
+"nb": 10,
+"echecs": 0,
 "gel": 0
 },
 "PATH": {
-"nb": 0,
-"echecs": 2,
+"nb": 21,
+"echecs": 0,
 "gel": 0
 },
 "Abbott": {
 "nb": 0,
-"echecs": 2,
+"echecs": 3,
 "gel": 0
 },
 "Management Sciences for Health": {
@@ -25271,9 +26183,9 @@
 },
 "Procter & Gamble": {
 "nb": 0,
-"echecs": 2,
+"echecs": 3,
 "gel": 0
 }
 },
-"total": 626
+"total": 667
 }
