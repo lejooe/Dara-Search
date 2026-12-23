@@ -36,7 +36,7 @@ METIERS = [('Direction générale', r'^general manager|country (?:director|manag
  ('Finance et risque', r'financ|account|comptab|\btax|fiscal|treasury|tr[eé]sorer|audit|credit|cr[eé]dit|revenue assurance|banker|risk|risque|fp&a|invest|contr[oô]le de gestion|contr[oô]leur|controller|economist|[eé]conomiste|\bdaf\b|actuar'),
  ('Données et produit', r'data|donn[eé]es|product|produit|crm|analyst|\bit\b|digital|technolog|cyber|syst[eè]mes?|informati|\bdsi\b|programme deliv'),
  ('Commercial et marketing', r'sales|ventes?|market|commerc|growth|brand|marque|partnership|partenariat|retail|retention|revenue|merchant|seller|acquisition|social media|customer|client|business (?:partner|develop)|sustainab|expansion|communication'),
- ('Opérations et logistique', r'.')]
+ ('Opérations et logistique', r'logisti|supply|operation|op[eé]ration|transit|procure|purchas|achat|acheteu|approvision|stock|warehouse|entrep[oô]t|transport|customs|demurrage|fleet|import|cargo|freight|magasin|raw material|pi[eè]ces|parts manager|qualit|qhse|hsse?|\bhse\b|safety|s[uû]ret|s[eé]curit|security|facilit|planner|planning|production|process|store|agence|branch|city manager|tunnel|mine\b|mining|contract manager'), ('Projets et expertise', r'.')]
 
 
 def cle(u):
@@ -175,6 +175,7 @@ def fiche(o, nom, auj):
     t = titre(o['titre']); c = pays(o['lieu']); n = annees(o['texte'])
     senior = re.search(r'senior|head|director|direct(?:eur|rice)|principal|\blead\b|chief|manager|responsable', t, re.I)
     r = dict(t=t, e=nom, v=ville(o['lieu'], c), c=c, f=next(k for k, m in METIERS if re.search(m, t, re.I)), n='c' if (True if re.search(r'\bP-?[3-7]\b|\bD-?[12]\b', t) else n >= 5 if n else senior) else 'j', d=o['publie'] or auj, u=o['url'])
+    if not o['publie']: r['i'] = 1  # date de publication inconnue : la page n'affiche pas « publiée aujourd'hui »
     if o['limite']: r['l'] = o['limite']
     g = langue(o['texte'])
     if g: r['g'] = g
@@ -194,7 +195,7 @@ def mettre_a_jour(etat, sources, lues, auj, details=lire_detail):
             m['echecs'] += 1
             if court and m['echecs'] >= JOURS_GEL: erreur = ''  # même constat 3 jours de suite : c'est la réalité
             else:
-                if m['echecs'] >= 2: A.append(f"{nom} : {erreur or 'liste vide'}, {m['echecs']} jours de suite. Offres de la veille conservées.")
+                if m['echecs'] == 2 or m['echecs'] % 7 == 0: A.append(f"{nom} : {erreur or 'liste vide'}, {m['echecs']} jours de suite. Offres de la veille conservées.")
                 J['ecart'][f'{nom} non lu'] += 1; continue
         m['echecs'] = 0
         afr = {cle(o['url']): o for o in brutes if pays(o['lieu'])}
@@ -260,7 +261,10 @@ def selection(etat, sources):
         l.sort(key=lambda r: r['d'], reverse=True); l.sort(key=lambda r: not (FRANCO & set(r['c'])))
         out += l[:plaf.get(nom, PLAFOND)]
         if len(l) > plaf.get(nom, PLAFOND): coupees[nom] = coupees.get(nom, 0) + len(l) - plaf.get(nom, PLAFOND)
-    out.sort(key=lambda r: r['d'], reverse=True); out.sort(key=lambda r: -r.get('s', 0))
+    # à date égale, on alterne les employeurs pour ne pas en aligner dix de suite
+    out.sort(key=lambda r: r['d'], reverse=True); rang = collections.Counter(); ordre = {}
+    for r in out: ordre[r['u']] = rang[(r['d'], r['e'])]; rang[(r['d'], r['e'])] += 1
+    out.sort(key=lambda r: ordre[r['u']]); out.sort(key=lambda r: r['d'], reverse=True); out.sort(key=lambda r: -r.get('s', 0))
     return out, coupees
 
 
@@ -275,6 +279,27 @@ def controler(liste, avant):
     return E
 
 
+def completer_employeurs(liste, lues, ecrire):
+    """Ajoute les nouveaux employeurs à la page. Leur logo est repris de l'annonce quand elle en donne un."""
+    f = RACINE / 'jobs' / 'employeurs.json'; em = json.loads(f.read_text()); logos = {}
+    for _, b, _ in lues:
+        for o in b or []:
+            if o.get('logo'): logos[NOMS.get(o.get('employeur'), o.get('employeur'))] = o['logo']
+    for e in sorted({r['e'] for r in liste}):
+        if em.get(e, {}).get('l'): continue
+        em.setdefault(e, dict(l='', p=''))
+        if e in logos and ecrire:
+            try:
+                d = L.urllib.request.urlopen(L.urllib.request.Request(logos[e], headers=L.UA), timeout=20).read(500001)
+                ext = 'png' if d[:4] == b'\x89PNG' else 'jpg' if d[:2] == b'\xff\xd8' else 'webp' if d[8:12] == b'WEBP' else ''
+                if ext and len(d) <= 500000:
+                    n = 'auto-' + re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFD', e).encode('ascii', 'ignore').decode().lower()).strip('-') + '.' + ext
+                    (RACINE / 'jobs' / 'logos' / n).write_bytes(d); em[e]['l'] = n
+            except Exception: pass
+    if ecrire: f.write_text(json.dumps(em, ensure_ascii=False, indent=0))
+    return sorted(e for e in {r['e'] for r in liste} if not em[e]['l'])
+
+
 def main(mode):
     auj = os.environ.get('DATE_TEST') or dt.date.today().isoformat(); sources = json.loads((ICI / 'sources.json').read_text())
     fe = ICI / 'etat.json'; pub = RACINE / 'jobs' / 'jobs.json'
@@ -286,11 +311,11 @@ def main(mode):
     etat, J, A, viv = mettre_a_jour(etat, sources, lues, auj); verifier_manuelles(etat, viv)
     liste, coupees = selection(etat, sources); err = controler(liste, etat.get('total', 0))
     if err: A.append('Publication bloquée : ' + ' ; '.join(err) + '. La page de la veille reste en ligne.')
-    essai = ICI / 'essai'; essai.mkdir(exist_ok=True)
+    essai = ICI / 'essai'; essai.mkdir(exist_ok=True); nus = completer_employeurs(liste, lues, mode == 'publier' and not err)
     fr = sum(bool(FRANCO & set(r['c'])) for r in liste); lig = lambda r: f"- {r['t']}, **{r['e']}** ({r['v'] + ', ' if r['v'] else ''}{'/'.join(r['c'])}) [lien]({r['u']})"
     R = [f'# Robot Dara Jobs, {auj} ({mode})', '', f"**{len(liste)} offres, dont {fr} en Afrique francophone.** Ajoutées : {len(J['ajout'])}. Retirées : {len(J['retrait'])}. À trancher : {len(J['doute'])}.", '', '## Alertes', *([f'- {a}' for a in A] or ['Aucune.']),
          '', '## Sources', *[f"- {s['nom']} : {'non lu, ' + e if b is None else str(len(b)) + ' lues, ' + str(sum(bool(pays(o['lieu'])) for o in b)) + ' dans la zone, ' + str(sum(v['source'] == s['nom'] for v in etat['offres'].values())) + ' retenues' + (', ' + str(coupees[s['nom']]) + ' au-delà du plafond' if s['nom'] in coupees else '')}" for s, b, e in lues],
-         '', '## Ajoutées', *([lig(r) for r in J['ajout']] or ['Aucune.']), '', '## Retirées', *([lig(r) + f' : {x}' for r, x in J['retrait']] or ['Aucune.']),
+         '', '## Logos à ajouter', ', '.join(nus) or 'Aucun.', '', '## Ajoutées', *([lig(r) for r in J['ajout']] or ['Aucune.']), '', '## Retirées', *([lig(r) + f' : {x}' for r, x in J['retrait']] or ['Aucune.']),
          '', '## À trancher', *([f'- {t}, **{n}** ({l}) : {x} [lien]({u})' for n, t, l, x, u in J['doute']] or ['Aucune.']), '', '## Écartées', *[f'- {k} : {v}' for k, v in J['ecart'].most_common()]]
     (essai / 'rapport.md').write_text('\n'.join(R) + '\n'); (essai / 'jobs.json').write_text(json.dumps(liste, ensure_ascii=False, indent=0))
     (ICI / 'alertes.md').write_text('\n'.join(f'- {a}' for a in A))

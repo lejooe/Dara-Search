@@ -125,27 +125,6 @@
 "manque": 0,
 "depuis": "2026-12-23"
 },
-"cauridor.com|/job/regional-finance-manager": {
-"source": "main",
-"r": {
-"t": "FP&A Director",
-"e": "Cauridor",
-"v": "",
-"c": [
-"sn"
-],
-"f": "Finance et risque",
-"n": "c",
-"d": "2026-12-23",
-"l": "",
-"x": "10 ans",
-"u": "https://www.cauridor.com/job/regional-finance-manager/",
-"s": 1,
-"g": "f"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
 "afdb.org|99535": {
 "source": "main",
 "r": {
@@ -161,26 +140,6 @@
 "l": "2027-01-07",
 "x": "10 ans",
 "u": "https://www.afdb.org/en/vacancy/group-chief-risk-officer-pgrf-99535",
-"s": 1
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"afdb.org|99531": {
-"source": "main",
-"r": {
-"t": "Chief Partnerships Officer",
-"e": "Banque africaine de développement",
-"v": "Abidjan",
-"c": [
-"ci"
-],
-"f": "Commercial et marketing",
-"n": "c",
-"d": "2026-12-23",
-"l": "2027-01-07",
-"x": "10 ans",
-"u": "https://www.afdb.org/en/vacancy/chief-partnerships-officer-pcpo-99531",
 "s": 1
 },
 "manque": 0,
@@ -224,6 +183,47 @@
 "u": "https://job-boards.greenhouse.io/spacexglobal/jobs/8841998002",
 "s": 1,
 "g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"cauridor.com|/job/regional-finance-manager": {
+"source": "main",
+"r": {
+"t": "FP&A Director",
+"e": "Cauridor",
+"v": "",
+"c": [
+"sn"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-23",
+"l": "",
+"x": "10 ans",
+"u": "https://www.cauridor.com/job/regional-finance-manager/",
+"s": 1,
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"afdb.org|99531": {
+"source": "main",
+"r": {
+"t": "Chief Partnerships Officer",
+"e": "Banque africaine de développement",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-23",
+"l": "2027-01-07",
+"x": "10 ans",
+"u": "https://www.afdb.org/en/vacancy/chief-partnerships-officer-pcpo-99531",
+"s": 1
 },
 "manque": 0,
 "depuis": "2026-12-23"
@@ -284,27 +284,6 @@
 "l": "",
 "x": "3 à 5 ans",
 "u": "https://jobs.barry-callebaut.com/job/Douala-Traceability-Data-Analyst-BP-570/1458266500/",
-"s": 1,
-"g": "f"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"barry-callebaut.com|1457486400": {
-"source": "main",
-"r": {
-"t": "Raw Materials Planner",
-"e": "Barry Callebaut",
-"v": "Douala",
-"c": [
-"cm"
-],
-"f": "Opérations et logistique",
-"n": "j",
-"d": "2026-12-16",
-"l": "",
-"x": "2 à 3 ans",
-"u": "https://jobs.barry-callebaut.com/job/Douala-Raw-Materials-Planner-BP-570/1457486400/",
 "s": 1,
 "g": "f"
 },
@@ -417,6 +396,27 @@
 "manque": 0,
 "depuis": "2026-12-23"
 },
+"barry-callebaut.com|1457486400": {
+"source": "main",
+"r": {
+"t": "Raw Materials Planner",
+"e": "Barry Callebaut",
+"v": "Douala",
+"c": [
+"cm"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-16",
+"l": "",
+"x": "2 à 3 ans",
+"u": "https://jobs.barry-callebaut.com/job/Douala-Raw-Materials-Planner-BP-570/1457486400/",
+"s": 1,
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
 "csod.com|/ux/ats/careersite/1/home/requisition/6088": {
 "source": "AXIAN Group",
 "r": {
@@ -515,7 +515,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-21",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6079?c=axian-group",
@@ -533,7 +533,7 @@
 "c": [
 "zm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-21",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6078?c=axian-group"
@@ -758,7 +758,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-14",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6036?c=axian-group"
@@ -829,7 +829,7 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-09",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6022?c=axian-group"
@@ -989,7 +989,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-02",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5988?c=axian-group",
@@ -1025,7 +1025,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-30",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5983?c=axian-group"
@@ -1042,7 +1042,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-30",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5982?c=axian-group"
@@ -1059,7 +1059,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-30",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5981?c=axian-group"
@@ -1076,7 +1076,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-30",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5979?c=axian-group"
@@ -1264,7 +1264,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-25",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5952?c=axian-group"
@@ -1298,7 +1298,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-25",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5436?c=axian-group"
@@ -1437,7 +1437,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-19",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5917?c=axian-group"
@@ -1506,7 +1506,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-16",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5896?c=axian-group"
@@ -1780,7 +1780,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-04",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5841?c=axian-group"
@@ -1865,7 +1865,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-03",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5830?c=axian-group"
@@ -1916,7 +1916,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-01",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5822?c=axian-group",
@@ -1934,7 +1934,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-10-30",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5816?c=axian-group"
@@ -2106,7 +2106,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-10-21",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5736?c=axian-group"
@@ -2176,7 +2176,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-10-15",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5679?c=axian-group"
@@ -2193,7 +2193,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-10-15",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5677?c=axian-group"
@@ -2244,7 +2244,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-10-12",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5658?c=axian-group"
@@ -2295,7 +2295,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-10-10",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5652?c=axian-group"
@@ -2363,7 +2363,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-10-09",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5646?c=axian-group"
@@ -2550,10 +2550,11 @@
 "c": [
 "mw"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6229395004/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -2568,10 +2569,11 @@
 "c": [
 "cd"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6291496004/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -2590,6 +2592,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6291422004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -2608,6 +2611,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6112039004/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -2626,6 +2630,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6201584004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -2644,6 +2649,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6275400004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -2662,6 +2668,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6272391004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -2676,10 +2683,11 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6295858004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -2698,6 +2706,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6285040004/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -2712,10 +2721,11 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6273637004/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -2734,6 +2744,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6013839004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -2752,6 +2763,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6101347004/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -2771,6 +2783,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6216596004/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -2789,6 +2802,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6279720004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -2807,6 +2821,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6228798004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -2825,6 +2840,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6229355004/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -2839,10 +2855,11 @@
 "c": [
 "cm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6279580004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -2861,6 +2878,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6275305004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -2879,6 +2897,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6233309004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -2897,6 +2916,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6121085004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -2915,6 +2935,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6272379004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -2936,6 +2957,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6289423004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -2954,6 +2976,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6297798004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -2972,6 +2995,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6108713004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -2990,6 +3014,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6140323004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -3008,6 +3033,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6272393004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -3022,10 +3048,11 @@
 "c": [
 "ml"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6281775004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -3044,6 +3071,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6113517004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -3062,6 +3090,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6260996004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -3080,6 +3109,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6228898004/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -3098,6 +3128,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6261004004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -3117,6 +3148,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6134012004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -3137,6 +3169,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6101291004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -3155,6 +3188,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6288972004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -3173,6 +3207,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6281638004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -3187,10 +3222,11 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6222489004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -3209,6 +3245,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6198056004/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -3227,6 +3264,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6282403004/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -3241,10 +3279,11 @@
 "c": [
 "ne"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.wave.com/en/careers/job/6211364004/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -3259,7 +3298,7 @@
 "c": [
 "gh"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-21",
 "u": "https://fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/1584",
@@ -3277,7 +3316,7 @@
 "c": [
 "cd"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-17",
 "u": "https://fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/1577",
@@ -3313,7 +3352,7 @@
 "c": [
 "cd"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-17",
 "u": "https://fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/1581",
@@ -3331,7 +3370,7 @@
 "c": [
 "cd"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-17",
 "u": "https://fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/1578",
@@ -3349,7 +3388,7 @@
 "c": [
 "cd"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-17",
 "u": "https://fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/1579",
@@ -3367,7 +3406,7 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-18",
 "u": "https://fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/1583",
@@ -3587,6 +3626,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://jobs.barry-callebaut.com/job/Abidjan-Finance-Data-Analyst-Africa-01-BP-1045/1424976300/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -3601,10 +3641,11 @@
 "c": [
 "cm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://jobs.barry-callebaut.com/job/Douala-Traceability-Coordinator-Cameroon-BP-570/1458282700/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -3619,7 +3660,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-09",
 "u": "https://careers.ofi.com/job/Abidjan-Cocoa-Agronomy-Manager/1457187900/",
@@ -3691,7 +3732,7 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39923?c=worldbankgroup",
@@ -3748,7 +3789,7 @@
 "c": [
 "gh"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-11",
 "u": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39784?c=worldbankgroup",
@@ -3768,7 +3809,7 @@
 "ke",
 "tz"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-11",
 "u": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39783?c=worldbankgroup",
@@ -3787,7 +3828,7 @@
 "c": [
 "gh"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-11",
 "u": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39782?c=worldbankgroup",
@@ -3806,7 +3847,7 @@
 "c": [
 "tz"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-11",
 "u": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39781?c=worldbankgroup",
@@ -3825,7 +3866,7 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-10",
 "u": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39756?c=worldbankgroup",
@@ -4100,7 +4141,7 @@
 "c": [
 "gh"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-10",
 "u": "https://job-boards.eu.greenhouse.io/jumia/jobs/5029063101",
@@ -4468,7 +4509,7 @@
 "za",
 "rw"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-09-29",
 "u": "https://www.zipline.com/open-roles/8006746003?gh_jid=8006746003",
@@ -4576,7 +4617,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://jobs.smartrecruiters.com/accorhotel/744000168694261",
@@ -4594,7 +4635,7 @@
 "c": [
 "bj"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-21",
 "u": "https://jobs.smartrecruiters.com/accorhotel/744000168236826",
@@ -4720,7 +4761,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-11",
 "u": "https://jobs.smartrecruiters.com/accorhotel/744000166666569",
@@ -4756,7 +4797,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-11",
 "u": "https://jobs.smartrecruiters.com/accorhotel/744000166665059",
@@ -4792,7 +4833,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-06",
 "u": "https://jobs.smartrecruiters.com/accorhotel/744000165541319",
@@ -4990,7 +5031,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-15",
 "u": "https://jobs.smartrecruiters.com/accorhotel/744000161685949",
@@ -5008,7 +5049,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-10",
 "u": "https://jobs.smartrecruiters.com/accorhotel/744000160799335",
@@ -5705,7 +5746,7 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-30",
 "u": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054900101",
@@ -5723,7 +5764,7 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-30",
 "u": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054907101",
@@ -5741,7 +5782,7 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-25",
 "u": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4782470101",
@@ -5975,7 +6016,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-22",
 "u": "https://jobs.smartrecruiters.com/sgs/744000168491039",
@@ -5993,7 +6034,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-15",
 "u": "https://jobs.smartrecruiters.com/sgs/744000167105449",
@@ -6137,7 +6178,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-06",
 "u": "https://jobs.smartrecruiters.com/sgs/744000160121609",
@@ -6227,7 +6268,7 @@
 "c": [
 "cd"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-04",
 "u": "https://job-boards.greenhouse.io/givedirectly/jobs/4750997005",
@@ -6413,7 +6454,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-10-02",
 "u": "https://jobs.ashbyhq.com/ozow/80c08a3a-e89c-4fc6-81b3-7579a9ffff29",
@@ -6597,6 +6638,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Obajana-Plant-Automation-Manager-Obaj/827622102/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6615,6 +6657,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Head-Office-Lagos-Area-Sales-Manager%2C-Corporate-Head/1362658757/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6633,6 +6676,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Ibese-Plant-Senior-Engineer-Electrical-Maintenance-Ibes/1378386357/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6647,10 +6691,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Business-Performance-&-Reporting-Specialist-%28Polypropylene%29-DIL/1380799957/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6669,6 +6714,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Head-Office-Lagos-Business-Planning-&-Performance-Management-Manager-Head/1380802357/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6687,6 +6733,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Mtwara-Plant-Tanzania-Senior-Instrumentation-Engineer-Mtwa/1380857557/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6705,6 +6752,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Regional-Sales-Manager%2C-East-Africa-DIL/1380860557/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6723,6 +6771,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Regional-Sales-Manager%2C-APAC%2C-Middle-East-DIL/1380834657/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6741,6 +6790,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Regional-Sales-Manager%2C-AMER%2C-Europe-DIL/1380839257/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6755,10 +6805,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Area-Manager-%2C-North-Central-%28NC%29-DIL/1380851557/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6773,10 +6824,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Area-Manager-%2C-South-West-%28SW%29-DIL/1380849857/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6795,6 +6847,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Mtwara-Plant-Tanzania-Mechanical-Engineer-Mtwa/1380853357/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6813,6 +6866,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Sales-Manager%2C-North-Region-%28Field%29-DIL/1380820257/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6831,6 +6885,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Sales-Manager%2C-LagosSW-Region-%28Field%29-DIL/1380828857/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6849,6 +6904,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Sales-Manager%2C-SSSE-Region-%28Field%29-DIL/1380824757/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6867,6 +6923,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Regional-Sales-Manager%2C-North-Africa-DIL/1380872657/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6885,6 +6942,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Regional-Sales-Manager%2C-West-Africa-DIL/1380876857/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6903,6 +6961,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Head%2C-Domestic-Sales-%28Polypropylene%29-DIL/1380751857/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6921,6 +6980,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Head%2C-Export-Sales-%28Polypropylene%29-DIL/1380755557/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6939,6 +6999,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Head-Office-Lagos-General-ManagerSenior-General-Manager-Mechanical-Head/1375742057/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6957,6 +7018,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Head-Office-Lagos-Fuel-Loading-and-Logistics-Officer-Head/1362302957/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6975,6 +7037,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Expediting-&-Logistics-Control-Engineer-DIL/1377949757/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -6993,6 +7056,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Planning-and-Reporting-Engineer-DIL/1377933557/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7011,6 +7075,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Mtwara-Plant-Tanzania-Human-Resource-Officer-Transport-Mtwa/1375436057/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7029,6 +7094,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Mtwara-Plant-Tanzania-Instrumentation-Engineer-Mtwa/1352950957/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7047,6 +7113,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Cost-Control-Engineer-DIL/1377943157/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7061,10 +7128,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DSR-F-Lagos-Mobilization-Officer-DSR/1380612357/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7079,10 +7147,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DSR-F-Lagos-Post-Trip-Inspection-Officer-DSR/1380613157/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7101,6 +7170,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Head-Office-Lagos-Security-Coordinator%2C-Fleet-Management-Head/1375322057/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7119,6 +7189,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Expediting-&-Logistics-Control-Manager-DIL/1377874157/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7137,6 +7208,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Planning-and-Reporting-Manager-DIL/1377877457/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7155,6 +7227,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Obajana-Plant-Mechanical-Manager-Power-Plant-Obaj/829064802/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7173,6 +7246,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Obajana-Plant-Power-Plant-Operations-Manager-Obaj/829061702/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7191,6 +7265,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Obajana-Plant-Electrical-Manager-Power-Plant-Obaj/829066402/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7209,6 +7284,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Lead%2C-Finance-DIL/1380330557/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7227,6 +7303,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Head-Projects-&-Engineering-Delivery-DIL/1380325957/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7245,6 +7322,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Lead-HSSE-&-Quality-DIL/1380339957/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7259,10 +7337,11 @@
 "c": [
 "cg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Dangote-Cement-R-Congo-Responsable-Departement-Mines-Head-of-Mines-Departement-Dang/1380355557/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -7281,6 +7360,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/SSC-P-Numan-Electrical-Maintenance-Engineer-SSC/1379997757/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7299,6 +7379,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/SSC-P-Numan-Instrumentation-Maintenance-Engineer-SSC/1379997957/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7317,6 +7398,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/SSC-P-Numan-Shift-Electrical-Engineer-New-Power-Plant-SSC/1379987057/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7335,6 +7417,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Head-Office-Lagos-Senior-General-Manager-Production-Head/1367234257/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7349,10 +7432,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Obajana-Plant-Head%2C-MIPS-Obaj/1379880157/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7371,6 +7455,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/SSC-P-Numan-Senior-Cogeneration-Engineer-SSC/1379971757/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7389,6 +7474,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/SSC-P-Numan-Boiler-Shift-Engineer-SSC/1379973557/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7407,6 +7493,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/SSC-P-Numan-Powerhouse-Shift-Electrical-Engineer-SSC/1379974057/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7425,6 +7512,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Tanzania-Dangote-Cement-Trans_-Fleet-Officer-Tanz/1329922657/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7443,6 +7531,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Head-Office-Lagos-Head-of-Finance-Head/1379778657/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7461,6 +7550,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Head-Strategy-&-Commercial-Planning-DIL/1379778157/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7475,10 +7565,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Head-Marine-Services-DIL/1379784457/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7497,6 +7588,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Lead-Governance%2C-Regulatory-&-Compliance-DIL/1379763857/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7515,6 +7607,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Financial-Planning-&-Analysis-%28FP&A%29-and-Budgeting-Manager-DIL/1379757257/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7533,6 +7626,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Head-Office-Lagos-Audit-Specialist-for-Nigeria-Head/1374510057/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7551,6 +7645,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Head-Office-Lagos-Regional-Head-Internal-Audit-for-Nigeria-Head/1374496157/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7569,6 +7664,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Head-Office-Lagos-Audit-Analyst-for-Nigeria-Head/1374485457/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7587,6 +7683,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Head-Office-Lagos-IT-Audit-Specialist-Head/1374313357/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7605,6 +7702,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Head-Office-Lagos-Business-&-Performance-Data-Analyst-Head/1374335357/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7623,6 +7721,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Talent-Acquisition-Specialist-DIL/1378988057/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7641,6 +7740,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Obajana-Plant-Mechanical-Engineer-Mix-Storage-Obaj/1378832357/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7659,6 +7759,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Dangote-Cement-Senegal-POUT-Directeur-Financier-et-Comptable-%28CFO%29-Dang/1378784657/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -7677,6 +7778,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Head-Office-Lagos-Tax-Manager-Head/1373836357/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7695,6 +7797,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Obajana-DCT-Legal-Officer-Obaj/1376374557/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7713,6 +7816,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Mtwara-Plant-Tanzania-DGM%2C-Instrumentation-Mtwa/1378743757/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7731,6 +7835,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Mtwara-Plant-Tanzania-AGM%2C-Power-Plant-Mtwa/1378743657/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7749,6 +7854,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Mtwara-Plant-Tanzania-AGM%2C-Mechanical-Mtwa/1378743557/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7767,6 +7873,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Mtwara-Plant-Tanzania-AGM%2C-Instrumentation-Mtwa/1378743457/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7785,6 +7892,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Mtwara-Plant-Tanzania-Head-of-Maintenance-Mtwa/1378743857/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7803,6 +7911,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Mtwara-Plant-Tanzania-Head%2C-Power-Plant-Mtwa/1378743957/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7821,6 +7930,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Head-Office-Lagos-Head%2C-Production-Head/1357019457/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7839,6 +7949,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Head-Office-Lagos-General-Manager%2C-Production-Head/1373621157/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7857,6 +7968,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Head-Office-Lagos-Assistant-General-Manager%2C-Process-Engineering-Head/1375944357/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7875,6 +7987,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Gboko-Plant-Deputy-General-Manager-Electrical-Gbok/1375991557/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7893,6 +8006,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Sales-Manager-Sales-Officer-DIL/1378487757/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -7997,7 +8111,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-18",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-ia_10797.aspx",
@@ -8213,7 +8327,7 @@
 "c": [
 "na"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-17",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-corporate-affairs-national-content-manager-m-f_10768.aspx",
@@ -8321,7 +8435,7 @@
 "c": [
 "ug"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-10",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-declaration-officer-oil-gas-m-f_10758.aspx",
@@ -8429,7 +8543,7 @@
 "c": [
 "rw"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-07",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-training-project-manager-_10741.aspx",
@@ -8537,7 +8651,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-04",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-de-support-applicatif-h-f_10734.aspx",
@@ -8555,7 +8669,7 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-04",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-billing-invoicing-officer-m-f_10733.aspx",
@@ -8591,7 +8705,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-04",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-expert-solution-solex-h-f_10732.aspx",
@@ -8645,7 +8759,7 @@
 "c": [
 "rw"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-03",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-p2p-support-officer-m-f_10728.aspx",
@@ -8663,7 +8777,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-03",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-pricing-aerien_10724.aspx",
@@ -8825,7 +8939,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-27",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-e-de-support-neofi-connectivite-bancaire-h-f-h-f_10708.aspx",
@@ -8915,7 +9029,7 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-25",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-regional-vertical-manager-rvm-aid-relief-healthcare-west-central-africa_10690.aspx",
@@ -8969,7 +9083,7 @@
 "c": [
 "zm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-23",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-materials-manager-m-f_10677.aspx",
@@ -9059,7 +9173,7 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-19",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-gestionnaire-marrins_10653.aspx",
@@ -9095,7 +9209,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-19",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-implementation-project-leader_10648.aspx",
@@ -9113,7 +9227,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-19",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-implementation-project-leader-m-f_10647.aspx",
@@ -9167,7 +9281,7 @@
 "c": [
 "rw"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-03",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-drive-deployment-project-leader-m-f_10645.aspx",
@@ -9203,7 +9317,7 @@
 "c": [
 "gn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-17",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-coordinateur-transferts_10641.aspx",
@@ -9257,7 +9371,7 @@
 "c": [
 "ga"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-13",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-e-d-affaires-reparation-navale-m-f_10629.aspx",
@@ -9275,7 +9389,7 @@
 "c": [
 "ga"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-13",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-superintendant-technique-reparation-navale-mco-m-f_10628.aspx",
@@ -9293,7 +9407,7 @@
 "c": [
 "ga"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-13",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-community-manager-h-f_10625.aspx",
@@ -9329,7 +9443,7 @@
 "c": [
 "tz"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-11",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-administration-wms-officer-m-f_10611.aspx",
@@ -9437,7 +9551,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-03",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-e-gestion-des-contrats_10569.aspx",
@@ -9455,7 +9569,7 @@
 "c": [
 "cm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-10-28",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-de-facturation-et-recouvrement-h-f_10562.aspx",
@@ -9509,7 +9623,7 @@
 "c": [
 "tz"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-10-27",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-mis-manager-m-f_10555.aspx",
@@ -9617,7 +9731,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-04",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-chef-de-projet-batiment-h-f_10517.aspx",
@@ -9653,7 +9767,7 @@
 "c": [
 "rw"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-07",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-sap-s4-hana-fi-co-support-officer_10505.aspx",
@@ -9671,7 +9785,7 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-10-13",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-deployment-leader-drive-2030-_10498.aspx",
@@ -9707,7 +9821,7 @@
 "c": [
 "ug"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-10-13",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-deployment-officers-m-f_10496.aspx",
@@ -9887,7 +10001,7 @@
 "c": [
 "rw"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-10-02",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-microsoft-dynamics-365-power-platform-technical-lead-_10430.aspx",
@@ -10085,7 +10199,7 @@
 "c": [
 "rw"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-09-29",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-head-of-hris-service-center-kssc_9792.aspx",
@@ -10103,7 +10217,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-03",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-developpement-offre-pme-_10370.aspx",
@@ -10121,7 +10235,7 @@
 "c": [
 "cd"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-10-22",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-director-strategic-projects-and-infrastructure-h-f_10338.aspx",
@@ -10175,7 +10289,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-04",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-project-management-h-f_10206.aspx",
@@ -10193,7 +10307,7 @@
 "c": [
 "gn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-10-01",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-electricite-h-f_10198.aspx",
@@ -10337,7 +10451,7 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-20",
 "u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-responsable-metier-printing_4082.aspx",
@@ -10823,7 +10937,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-11",
 "u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-assistant-manager-projects-agency-m-f_4355.aspx",
@@ -10895,7 +11009,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-06",
 "u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-science-head-za-responsible-pharmacist-m-f_4165.aspx",
@@ -11021,7 +11135,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-10-15",
 "u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-pharmacien-responsable-h-f_4238.aspx",
@@ -11039,7 +11153,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-10-13",
 "u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-assistant-manager-m-f_4226.aspx",
@@ -11075,7 +11189,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-10-01",
 "u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-technical-training-specialist-m-f_4000.aspx",
@@ -11138,1050 +11252,6 @@
 "manque": 0,
 "depuis": "2026-12-23"
 },
-"orange.jobs|589707": {
-"source": "Orange",
-"r": {
-"t": "Senior ServiceNow Developer - Lead",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589707EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589864": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589864EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589129": {
-"source": "Orange",
-"r": {
-"t": "Cloud DevOps Solution Expert",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589129EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589608": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589608EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|588150": {
-"source": "Orange",
-"r": {
-"t": "Security & SDWAN Expert",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Opérations et logistique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588150EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589708": {
-"source": "Orange",
-"r": {
-"t": "Security Manager",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589708EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589859": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589859EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589861": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589861EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589078": {
-"source": "Orange",
-"r": {
-"t": "DevOps Monitoring Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589078EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589431": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589431EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589439": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - Senior L3 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589439EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589858": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589858EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589857": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589857EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589863": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589863EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|588364": {
-"source": "Orange",
-"r": {
-"t": "Senior ServiceNow Developer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588364EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589221": {
-"source": "Orange",
-"r": {
-"t": "Cloud Avenue L3 Engineering - Sr",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589221EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589284": {
-"source": "Orange",
-"r": {
-"t": "Head of Customer Service Management",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Commercial et marketing",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589284EXTERNALFRFR/",
-"g": "f"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589436": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589436EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589697": {
-"source": "Orange",
-"r": {
-"t": "SD WAN Product Manager- Senior",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Données et produit",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589697EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589432": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589432EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|588528": {
-"source": "Orange",
-"r": {
-"t": "Solution integrator - Lead",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588528EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589689": {
-"source": "Orange",
-"r": {
-"t": "Test Automation Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589689EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589355": {
-"source": "Orange",
-"r": {
-"t": "L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589355EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589435": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589435EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589836": {
-"source": "Orange",
-"r": {
-"t": "Senior Security Project Manager",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589836EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589684": {
-"source": "Orange",
-"r": {
-"t": "Associate Security Project Manager",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Opérations et logistique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589684EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589430": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589430EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589515": {
-"source": "Orange",
-"r": {
-"t": "Talent Acquisition Specialist",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ressources humaines",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589515EXTERNALFRFR/",
-"g": "f"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|588791": {
-"source": "Orange",
-"r": {
-"t": "AIOps Presales Design Support Architect",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588791EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589872": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - Senior L3 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589872EXTERNALFRFR/",
-"g": "f"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589627": {
-"source": "Orange",
-"r": {
-"t": "Security Analyst & Auditor",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Finance et risque",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589627EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589692": {
-"source": "Orange",
-"r": {
-"t": "UC L3 Tech Expert (Cisco)",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Opérations et logistique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589692EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589873": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - Senior L3 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589873EXTERNALFRFR/",
-"g": "f"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589438": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589438EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|585212": {
-"source": "Orange",
-"r": {
-"t": "IT and Service Architect - Sr",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM585212EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589434": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589434EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589437": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589437EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589776": {
-"source": "Orange",
-"r": {
-"t": "Pro Practice & Bus Sup Analyst",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Données et produit",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589776EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589856": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589856EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|586265": {
-"source": "Orange",
-"r": {
-"t": "Senior L3 Security Support Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM586265EXTERNALFRFR/",
-"g": "f"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589616": {
-"source": "Orange",
-"r": {
-"t": "L1 Network and Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589616EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|584644": {
-"source": "Orange",
-"r": {
-"t": "IT and Service Architect",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM584644EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|588933": {
-"source": "Orange",
-"r": {
-"t": "Security Deploy engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588933EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589035": {
-"source": "Orange",
-"r": {
-"t": "QOS & UX business analyst",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Données et produit",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589035EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589871": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - Senior L3 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589871EXTERNALFRFR/",
-"g": "f"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589691": {
-"source": "Orange",
-"r": {
-"t": "UC L3 Tech Expert (Cisco)",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589691EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589465": {
-"source": "Orange",
-"r": {
-"t": "SOC Manager - SOC EG",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589465EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589452": {
-"source": "Orange",
-"r": {
-"t": "End-to-End Test and Integration Engineer – 4G/5G Mobile Core",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589452EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589862": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589862EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589222": {
-"source": "Orange",
-"r": {
-"t": "Cloud Avenue L3 Engineering - Sr",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589222EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589789": {
-"source": "Orange",
-"r": {
-"t": "Security Incident Manager",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589789EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|588664": {
-"source": "Orange",
-"r": {
-"t": "QOS & UX business analyst",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Données et produit",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588664EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589453": {
-"source": "Orange",
-"r": {
-"t": "5G Core DevOps & Platform Reliability Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589453EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|588806": {
-"source": "Orange",
-"r": {
-"t": "Sr Security Consultant",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588806EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589433": {
-"source": "Orange",
-"r": {
-"t": "OCD SOC - Senior L2 Network Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589433EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|587342": {
-"source": "Orange",
-"r": {
-"t": "Security Technical Management Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM587342EXTERNALFRFR/",
-"g": "f"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|589615": {
-"source": "Orange",
-"r": {
-"t": "L1 Network and Security Engineer",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589615EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|588792": {
-"source": "Orange",
-"r": {
-"t": "Senior Security & Compliance Presales Consultant",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Juridique et conformité",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588792EXTERNALFRFR/",
-"g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
 "orange.jobs|584202": {
 "source": "Orange",
 "r": {
@@ -12236,6 +11306,60 @@
 "manque": 0,
 "depuis": "2026-12-23"
 },
+"orange.jobs|589627": {
+"source": "Orange",
+"r": {
+"t": "Security Analyst & Auditor",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589627EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589873": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - Senior L3 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589873EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|588150": {
+"source": "Orange",
+"r": {
+"t": "Security & SDWAN Expert",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588150EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
 "orange.jobs|589359": {
 "source": "Orange",
 "r": {
@@ -12272,6 +11396,60 @@
 "manque": 0,
 "depuis": "2026-12-23"
 },
+"orange.jobs|589707": {
+"source": "Orange",
+"r": {
+"t": "Senior ServiceNow Developer - Lead",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589707EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589221": {
+"source": "Orange",
+"r": {
+"t": "Cloud Avenue L3 Engineering - Sr",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589221EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589433": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - Senior L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589433EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
 "orange.jobs|589609": {
 "source": "Orange",
 "r": {
@@ -12290,6 +11468,960 @@
 "manque": 0,
 "depuis": "2026-12-23"
 },
+"orange.jobs|588792": {
+"source": "Orange",
+"r": {
+"t": "Senior Security & Compliance Presales Consultant",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Juridique et conformité",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588792EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|587342": {
+"source": "Orange",
+"r": {
+"t": "Security Technical Management Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM587342EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589615": {
+"source": "Orange",
+"r": {
+"t": "L1 Network and Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589615EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|588806": {
+"source": "Orange",
+"r": {
+"t": "Sr Security Consultant",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588806EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589515": {
+"source": "Orange",
+"r": {
+"t": "Talent Acquisition Specialist",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ressources humaines",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589515EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589857": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589857EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|588364": {
+"source": "Orange",
+"r": {
+"t": "Senior ServiceNow Developer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588364EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589864": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589864EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589129": {
+"source": "Orange",
+"r": {
+"t": "Cloud DevOps Solution Expert",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589129EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589465": {
+"source": "Orange",
+"r": {
+"t": "SOC Manager - SOC EG",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Projets et expertise",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589465EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589608": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589608EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589284": {
+"source": "Orange",
+"r": {
+"t": "Head of Customer Service Management",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589284EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589452": {
+"source": "Orange",
+"r": {
+"t": "End-to-End Test and Integration Engineer – 4G/5G Mobile Core",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589452EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589863": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589863EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|588791": {
+"source": "Orange",
+"r": {
+"t": "AIOps Presales Design Support Architect",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588791EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589872": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - Senior L3 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589872EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589692": {
+"source": "Orange",
+"r": {
+"t": "UC L3 Tech Expert (Cisco)",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Projets et expertise",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589692EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589436": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589436EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589697": {
+"source": "Orange",
+"r": {
+"t": "SD WAN Product Manager- Senior",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589697EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589862": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589862EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589222": {
+"source": "Orange",
+"r": {
+"t": "Cloud Avenue L3 Engineering - Sr",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589222EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|585212": {
+"source": "Orange",
+"r": {
+"t": "IT and Service Architect - Sr",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM585212EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589432": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589432EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589078": {
+"source": "Orange",
+"r": {
+"t": "DevOps Monitoring Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589078EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|588933": {
+"source": "Orange",
+"r": {
+"t": "Security Deploy engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588933EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589689": {
+"source": "Orange",
+"r": {
+"t": "Test Automation Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589689EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589355": {
+"source": "Orange",
+"r": {
+"t": "L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589355EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589836": {
+"source": "Orange",
+"r": {
+"t": "Senior Security Project Manager",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589836EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589789": {
+"source": "Orange",
+"r": {
+"t": "Security Incident Manager",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589789EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589691": {
+"source": "Orange",
+"r": {
+"t": "UC L3 Tech Expert (Cisco)",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Projets et expertise",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589691EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589708": {
+"source": "Orange",
+"r": {
+"t": "Security Manager",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589708EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589859": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589859EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589434": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589434EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589776": {
+"source": "Orange",
+"r": {
+"t": "Pro Practice & Bus Sup Analyst",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589776EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589856": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589856EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589431": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589431EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589439": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - Senior L3 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589439EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|588528": {
+"source": "Orange",
+"r": {
+"t": "Solution integrator - Lead",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Projets et expertise",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588528EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|584644": {
+"source": "Orange",
+"r": {
+"t": "IT and Service Architect",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM584644EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589871": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - Senior L3 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589871EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589430": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589430EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589438": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589438EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589437": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589437EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589861": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589861EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|586265": {
+"source": "Orange",
+"r": {
+"t": "Senior L3 Security Support Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM586265EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589858": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589858EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589616": {
+"source": "Orange",
+"r": {
+"t": "L1 Network and Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589616EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589435": {
+"source": "Orange",
+"r": {
+"t": "OCD SOC - L2 Network Security Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589435EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589035": {
+"source": "Orange",
+"r": {
+"t": "QOS & UX business analyst",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589035EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589684": {
+"source": "Orange",
+"r": {
+"t": "Associate Security Project Manager",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589684EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589453": {
+"source": "Orange",
+"r": {
+"t": "5G Core DevOps & Platform Reliability Engineer",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589453EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|588664": {
+"source": "Orange",
+"r": {
+"t": "QOS & UX business analyst",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588664EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|7816728": {
+"source": "Orange",
+"r": {
+"t": "Security Manager",
+"e": "Orange",
+"v": "Pretoria",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBTMT7816728EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
 "orange.jobs|202655924": {
 "source": "Orange",
 "r": {
@@ -12299,46 +12431,10 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202655924EXTERNALFRFR/",
-"g": "f"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|202656349": {
-"source": "Orange",
-"r": {
-"t": "Support Specialist Applicatif",
-"e": "Orange",
-"v": "Abidjan",
-"c": [
-"ci"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-23",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656349EXTERNALFRFR/",
-"g": "f"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|202656043": {
-"source": "Orange",
-"r": {
-"t": "Contrôleur Interne Sénior",
-"e": "Orange",
-"v": "Antananarivo",
-"c": [
-"mg"
-],
-"f": "Finance et risque",
-"n": "c",
-"d": "2026-12-23",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656043EXTERNALFRFR/",
 "g": "f"
 },
 "manque": 0,
@@ -12353,7 +12449,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202655921EXTERNALFRFR/",
@@ -12398,42 +12494,6 @@
 "manque": 0,
 "depuis": "2026-12-23"
 },
-"orange.jobs|202654992": {
-"source": "Orange",
-"r": {
-"t": "Chef de Département Marketing Core Offers, Innovation et Contents",
-"e": "Orange",
-"v": "Antananarivo",
-"c": [
-"mg"
-],
-"f": "Commercial et marketing",
-"n": "c",
-"d": "2026-12-23",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202654992EXTERNALFRFR/",
-"g": "f"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|202656103": {
-"source": "Orange",
-"r": {
-"t": "Manager Sécurité des Réseaux Telco",
-"e": "Orange",
-"v": "Abidjan",
-"c": [
-"ci"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-23",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656103EXTERNALFRFR/",
-"g": "f"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
 "orange.jobs|202656114": {
 "source": "Orange",
 "r": {
@@ -12465,6 +12525,42 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202654106EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|202654992": {
+"source": "Orange",
+"r": {
+"t": "Chef de Département Marketing Core Offers, Innovation et Contents",
+"e": "Orange",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202654992EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|202656043": {
+"source": "Orange",
+"r": {
+"t": "Contrôleur Interne Sénior",
+"e": "Orange",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656043EXTERNALFRFR/",
 "g": "f"
 },
 "manque": 0,
@@ -12506,6 +12602,24 @@
 "manque": 0,
 "depuis": "2026-12-23"
 },
+"orange.jobs|202656349": {
+"source": "Orange",
+"r": {
+"t": "Support Specialist Applicatif",
+"e": "Orange",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Projets et expertise",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656349EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
 "orange.jobs|202656347": {
 "source": "Orange",
 "r": {
@@ -12524,20 +12638,20 @@
 "manque": 0,
 "depuis": "2026-12-23"
 },
-"orange.jobs|7816728": {
+"orange.jobs|202656103": {
 "source": "Orange",
 "r": {
-"t": "Security Manager",
+"t": "Manager Sécurité des Réseaux Telco",
 "e": "Orange",
-"v": "Pretoria",
+"v": "Abidjan",
 "c": [
-"za"
+"ci"
 ],
 "f": "Opérations et logistique",
 "n": "c",
 "d": "2026-12-23",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBTMT7816728EXTERNALFRFR/",
-"g": "e"
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656103EXTERNALFRFR/",
+"g": "f"
 },
 "manque": 0,
 "depuis": "2026-12-23"
@@ -12578,6 +12692,24 @@
 "manque": 0,
 "depuis": "2026-12-23"
 },
+"orange.jobs|/fr/fr/job/oyvoczgbmnt8x76v693externalfrfr": {
+"source": "Orange",
+"r": {
+"t": "Radio Optimization Engineer",
+"e": "Orange",
+"v": "",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBMNT8X76V693EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
 "orange.jobs|/fr/fr/job/oyvoczgbmntl43wy3r5externalfrfr": {
 "source": "Orange",
 "r": {
@@ -12587,7 +12719,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://orange.jobs/fr/fr/job/OYVOCZGBMNTL43WY3R5EXTERNALFRFR/",
@@ -12609,24 +12741,6 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://orange.jobs/fr/fr/job/OYVOCZGBMNT3W78874VEXTERNALFRFR/",
-"g": "f"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"orange.jobs|/fr/fr/job/oyvoczgbmnt8x76v693externalfrfr": {
-"source": "Orange",
-"r": {
-"t": "Radio Optimization Engineer",
-"e": "Orange",
-"v": "",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "c",
-"d": "2026-12-23",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBMNT8X76V693EXTERNALFRFR/",
 "g": "f"
 },
 "manque": 0,
@@ -12713,7 +12827,7 @@
 "c": [
 "et"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-11",
 "u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV396690ENGLOBALEXTERNAL/",
@@ -12767,7 +12881,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-18",
 "u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV396716ENGLOBALEXTERNAL/",
@@ -12785,7 +12899,7 @@
 "c": [
 "ao"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-21",
 "u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV398131ENGLOBALEXTERNAL/",
@@ -12803,7 +12917,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-18",
 "u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV397328ENGLOBALEXTERNAL/",
@@ -12983,7 +13097,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-01",
 "u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV352799ENGLOBALEXTERNAL/",
@@ -13271,7 +13385,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://jobsearch.alstom.com/job/Abidjan-System-Tests-Manager/1390313633/",
@@ -13325,7 +13439,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-19",
 "u": "https://jobsearch.alstom.com/job/Abidjan-Responsable-des-Mouvements-de-Trains/1459184433/",
@@ -13433,7 +13547,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-28",
 "u": "https://jobsearch.alstom.com/job/Abidjan-Responsable-Configuration-et-Gestion-des-anomalies/1453051633/",
@@ -13469,7 +13583,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://jobsearch.alstom.com/job/Cairo-Rail-Infrastructure-Team-Manager-WON/1468919833/",
@@ -13703,7 +13817,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-14",
 "u": "https://jobsearch.alstom.com/job/Nigel-Commodity-Specialist-Metallic-1-GP/1465892633/",
@@ -13721,7 +13835,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-15",
 "u": "https://jobsearch.alstom.com/job/Midrand-Project-Technical-Manager_SIG-GP/1466376933/",
@@ -13757,7 +13871,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-18",
 "u": "https://jobsearch.alstom.com/job/Midrand-Installation-Manager_SIG&COMS-%2B-_AFC-GP/1467576333/",
@@ -13829,7 +13943,7 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-27",
 "u": "https://careers.reckitt.com/job/Lagos-Mainland-Category-Manager-Lago-NA/1461502533/",
@@ -13865,7 +13979,7 @@
 "c": [
 "ao"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.bureauveritas.com/job/Africa-IND-Manager/220743-en_GB/",
@@ -13901,7 +14015,7 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-16",
 "u": "https://jobs.standardchartered.com/job/Senior-Premium-Executive/67567-en_GB/",
@@ -13955,7 +14069,7 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-11",
 "u": "https://jobs.standardchartered.com/job/Insurance-Specialist/67800-en_GB/",
@@ -14062,7 +14176,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-17",
 "u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7510",
@@ -14098,7 +14212,7 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-18",
 "u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8050",
@@ -14204,7 +14318,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-15",
 "u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8051"
@@ -14221,7 +14335,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-26",
 "u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7331",
@@ -14275,7 +14389,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-26",
 "u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7995",
@@ -14345,7 +14459,7 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-16",
 "u": "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/951",
@@ -14381,7 +14495,7 @@
 "c": [
 "ug"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-17",
 "u": "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/966",
@@ -14435,7 +14549,7 @@
 "c": [
 "tz"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-23",
 "u": "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/942",
@@ -14453,7 +14567,7 @@
 "c": [
 "tz"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-23",
 "u": "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/943"
@@ -14573,7 +14687,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-23",
 "u": "https://apply.workable.com/j/168B7A543B",
@@ -14627,7 +14741,7 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-09",
 "u": "https://apply.workable.com/j/E0FC7DD566",
@@ -14735,7 +14849,7 @@
 "c": [
 "zm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-16",
 "u": "https://apply.workable.com/j/E030FE257C",
@@ -14753,7 +14867,7 @@
 "c": [
 "zm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-16",
 "u": "https://apply.workable.com/j/7277F60A14",
@@ -14789,7 +14903,7 @@
 "c": [
 "zm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-16",
 "u": "https://apply.workable.com/j/38DD715005",
@@ -14861,7 +14975,7 @@
 "c": [
 "zm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-16",
 "u": "https://apply.workable.com/j/0E2DF8B228",
@@ -14933,7 +15047,7 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-10-19",
 "u": "https://djamo.breezy.hr/p/4da184dca31e-tech-lead-backend",
@@ -14969,7 +15083,7 @@
 "c": [
 "cg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-17",
 "u": "https://gozem.breezy.hr/p/c2bb08960011-chargee-administrative",
@@ -15041,7 +15155,7 @@
 "c": [
 "ga"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-11",
 "u": "https://gozem.breezy.hr/p/0bb7d91534b4-responsable-ville",
@@ -15171,7 +15285,7 @@
 "ng",
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-05",
 "u": "https://solevo-1695109387.teamtailor.com/jobs/8669835-business-manager-animal-feed",
@@ -15207,10 +15321,11 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://enkoeducation.applytojob.com/apply/2tFUDhSIK5/Project-Manager-Open-Applications",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -15225,10 +15340,11 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://enkoeducation.applytojob.com/apply/o3ZgFHwspe/Bibliothcaire-ECA-Lead",
+"i": 1,
 "l": "2027-03-01",
 "g": "f"
 },
@@ -15248,6 +15364,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://enkoeducation.applytojob.com/apply/Pe4GZwTxMw/Finance-Officer-FO",
+"i": 1,
 "l": "2027-01-17",
 "g": "f"
 },
@@ -15263,10 +15380,11 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://enkoeducation.applytojob.com/apply/D0PNt1wvFZ/Coordinateurrice-Primaire-Maternelle-Head-Of-Primary-Early-Years",
+"i": 1,
 "l": "2027-03-21",
 "g": "f"
 },
@@ -15282,10 +15400,11 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://enkoeducation.applytojob.com/apply/INRQJgjxv3/Responsable-De-La-Protection-De-Lenfance-Et-De-LOrientation-Universitaire",
+"i": 1,
 "l": "2027-03-14",
 "g": "f"
 },
@@ -15301,10 +15420,11 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://enkoeducation.applytojob.com/apply/ZANmaY9DKA/Head-Of-Campus",
+"i": 1,
 "l": "2027-03-07",
 "g": "f"
 },
@@ -15324,6 +15444,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://enkoeducation.applytojob.com/apply/CjMu8nhiYC/Operations-Lead",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -15338,10 +15459,11 @@
 "c": [
 "mz"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://enkoeducation.applytojob.com/apply/CEbOm84Jj3/Head-Of-School",
+"i": 1,
 "l": "2027-01-08",
 "g": "f"
 },
@@ -15357,10 +15479,11 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://enkoeducation.applytojob.com/apply/9xYEFSBBbj/Graphic-Designer-Community-Manager",
+"i": 1,
 "l": "2027-01-18",
 "g": "f"
 },
@@ -15376,10 +15499,11 @@
 "c": [
 "zm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://enkoeducation.applytojob.com/apply/q0imQkpNky/Extra-Curricula-Activities-Lead",
+"i": 1,
 "l": "2027-03-01",
 "g": "f"
 },
@@ -15399,6 +15523,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://lapaireglasses.applytojob.com/apply/an1QBuvUnw/Charg-De-StocksGuine",
+"i": 1,
 "l": "2027-03-15",
 "g": "f"
 },
@@ -15418,6 +15543,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://lapaireglasses.applytojob.com/apply/xiwcI1P9we/Responsable-DAgence-Conakry-Guine",
+"i": 1,
 "l": "2027-03-15",
 "g": "f"
 },
@@ -15437,6 +15563,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://lapaireglasses.applytojob.com/apply/MfNy9z7R3p/Responsable-DAgence-Parakou2-Bnin",
+"i": 1,
 "l": "2027-03-07",
 "g": "f"
 },
@@ -15456,6 +15583,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://lapaireglasses.applytojob.com/apply/GrowCCbcgC/Branch-Manager-Jinja",
+"i": 1,
 "l": "2027-03-02",
 "g": "e"
 },
@@ -15475,6 +15603,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://crossboundary.applytojob.com/apply/H5AR9vjMfA/Analyst-Senegal",
+"i": 1,
 "l": "2026-12-30",
 "g": "e"
 },
@@ -15490,10 +15619,11 @@
 "c": [
 "gm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://crossboundary.applytojob.com/apply/XwOeUO2FLt/Associate-The-Gambia",
+"i": 1,
 "l": "2026-12-30",
 "g": "e"
 },
@@ -15513,6 +15643,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://crossboundary.applytojob.com/apply/buiFmWuNJu/Business-Development-Services-BDS-Specialist-The-Gambia",
+"i": 1,
 "l": "2027-01-03",
 "g": "f"
 },
@@ -15528,10 +15659,11 @@
 "c": [
 "gm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://crossboundary.applytojob.com/apply/iZ0k5DHakz/Monitoring-And-Evaluations-Specialist-The-Gambia",
+"i": 1,
 "l": "2027-01-03",
 "g": "f"
 },
@@ -15551,6 +15683,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://crossboundary.applytojob.com/apply/YCjhNZNG30/Commercial-Operations-Coordinator",
+"i": 1,
 "l": "2027-03-02",
 "g": "e"
 },
@@ -15570,6 +15703,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://crossboundary.applytojob.com/apply/DmVLnkIGXq/Finance-Operations-Manager",
+"i": 1,
 "l": "2027-02-04",
 "g": "e"
 },
@@ -15585,10 +15719,11 @@
 "c": [
 "gn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://crossboundary.applytojob.com/apply/Li94xVMJsd/MBA-Summer-Associate-2027-West-Africa",
+"i": 1,
 "l": "2027-03-14",
 "g": "e"
 },
@@ -15604,10 +15739,11 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://crossboundary.applytojob.com/apply/Ha2mIKdhAN/Associate-Principal-Senegal",
+"i": 1,
 "l": "2026-12-30",
 "g": "e"
 },
@@ -15627,6 +15763,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://crossboundary.applytojob.com/apply/U9qViVRFDb/Business-Development-Services-BDS-Specialist-Senegal",
+"i": 1,
 "l": "2027-01-03",
 "g": "f"
 },
@@ -15642,10 +15779,11 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://crossboundary.applytojob.com/apply/rPELyKtO9a/Monitoring-And-Evaluations-Specialist-Senegal",
+"i": 1,
 "l": "2027-01-03",
 "g": "f"
 },
@@ -15665,6 +15803,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://crossboundary.applytojob.com/apply/HFvHU3UfRw/Investment-Professional-Anglophone-West-Africa-DFI",
+"i": 1,
 "l": "2027-02-01",
 "g": "e"
 },
@@ -15684,6 +15823,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://crossboundary.applytojob.com/apply/v9cdylWpvv/Associate-Senior-Associate-Investment-Advisory-Program-Delivery-Natural-Capital",
+"i": 1,
 "l": "2027-03-03",
 "g": "f"
 },
@@ -15699,10 +15839,11 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://crossboundary.applytojob.com/apply/wxY3z06VKv/MBA-Summer-Associate-2027-East-Africa",
+"i": 1,
 "l": "2027-03-14",
 "g": "e"
 },
@@ -15718,10 +15859,11 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://crossboundary.applytojob.com/apply/Afj3GbbrJC/Senior-Consultant-Country-Engagement-Lead-Natural-Capital",
+"i": 1,
 "l": "2027-02-04",
 "g": "f"
 },
@@ -15737,10 +15879,11 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://crossboundary.applytojob.com/apply/1bMcJmUHPG/Associate-Senior-Associate-Consultant-Natural-Capital",
+"i": 1,
 "l": "2027-02-04",
 "g": "e"
 },
@@ -15756,10 +15899,11 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://crossboundary.applytojob.com/apply/mSmsmrqC2X/Associate-Power-Infrastructure",
+"i": 1,
 "l": "2027-03-17",
 "g": "e"
 },
@@ -15775,7 +15919,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-18",
 "u": "https://pur.recruitee.com/o/project-manager-2027",
@@ -15793,7 +15937,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-18",
 "u": "https://pur.recruitee.com/o/field-coordinator-4",
@@ -15811,7 +15955,7 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-20",
 "u": "https://www.thunes.com/jobs/8204755003?gh_jid=8204755003",
@@ -15883,7 +16027,7 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-21",
 "u": "https://sociumjob.com/jobs/charge(e)-d'applications-metier-(sage-x3)-sandiara-laiterie-du-berger-sa-1797841496474",
@@ -15921,7 +16065,7 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-15",
 "u": "https://sociumjob.com/jobs/responsable-application-sage-x3-et-gestion-des-projets-applicatifs-auchan-senegal-1797338460493",
@@ -15940,7 +16084,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-15",
 "u": "https://sociumjob.com/jobs/chef-de-service-recouvrement-des-creances-douteuses-et-litigieuses-(cdl)-banque-nationale-d'investissement-(bni)-1797264181226",
@@ -15997,7 +16141,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-11",
 "u": "https://sociumjob.com/jobs/responsable-middle-office-(hf)-societe-ivoirienne-de-banque-1793296128926",
@@ -16035,7 +16179,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-07",
 "u": "https://sociumjob.com/jobs/responsable-gestionnaire-locatif-koffi-and-diabate-group-1796662116644",
@@ -16225,7 +16369,7 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-18",
 "u": "https://sociumjob.com/jobs/responsable-technique-et-design-ville-verte-1794998411982",
@@ -16460,7 +16604,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-27",
 "u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/WEF-Construction-Site-Manager-FTC-Sutherland-and-Matjiesfontein/86717",
@@ -16478,7 +16622,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-24",
 "u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/SBW-Construction-Site-Manager-FTC-Sutherland-and-Matjiesfontein/86533",
@@ -16532,7 +16676,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-10-14",
 "u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Asset-Manager-Renewables-Cape-Town/85202",
@@ -16577,25 +16721,6 @@
 "manque": 0,
 "depuis": "2026-12-23"
 },
-"un.org|290831": {
-"source": "ONU",
-"r": {
-"t": "Associate Humanitarian Affairs Officer, P2",
-"e": "ONU",
-"v": "Addis-Abeba",
-"c": [
-"et"
-],
-"f": "Opérations et logistique",
-"n": "j",
-"d": "2026-12-22",
-"u": "https://careers.un.org/jobSearchDescription/290831?language=en",
-"l": "2027-01-21",
-"g": "f"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
 "un.org|290887": {
 "source": "ONU",
 "r": {
@@ -16605,11 +16730,30 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-22",
 "u": "https://careers.un.org/jobSearchDescription/290887?language=en",
 "l": "2026-12-29",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"un.org|290831": {
+"source": "ONU",
+"r": {
+"t": "Associate Humanitarian Affairs Officer, P2",
+"e": "ONU",
+"v": "Addis-Abeba",
+"c": [
+"et"
+],
+"f": "Projets et expertise",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://careers.un.org/jobSearchDescription/290831?language=en",
+"l": "2027-01-21",
 "g": "f"
 },
 "manque": 0,
@@ -16624,30 +16768,11 @@
 "c": [
 "cd"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-21",
 "u": "https://careers.un.org/jobSearchDescription/290845?language=en",
 "l": "2026-12-28",
-"g": "f"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"un.org|290716": {
-"source": "ONU",
-"r": {
-"t": "Information systems officer, P3",
-"e": "ONU",
-"v": "Lusaka",
-"c": [
-"zm"
-],
-"f": "Données et produit",
-"n": "c",
-"d": "2026-12-18",
-"u": "https://careers.un.org/jobSearchDescription/290716?language=en",
-"l": "2026-12-25",
 "g": "f"
 },
 "manque": 0,
@@ -16667,6 +16792,25 @@
 "d": "2026-12-18",
 "u": "https://careers.un.org/jobSearchDescription/288163?language=en",
 "l": "2027-01-17",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"un.org|290716": {
+"source": "ONU",
+"r": {
+"t": "Information systems officer, P3",
+"e": "ONU",
+"v": "Lusaka",
+"c": [
+"zm"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://careers.un.org/jobSearchDescription/290716?language=en",
+"l": "2026-12-25",
 "g": "f"
 },
 "manque": 0,
@@ -16700,7 +16844,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-15",
 "u": "https://careers.un.org/jobSearchDescription/289134?language=en",
@@ -16738,7 +16882,7 @@
 "c": [
 "gm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-14",
 "u": "https://careers.un.org/jobSearchDescription/288935?language=en",
@@ -16786,25 +16930,6 @@
 "manque": 0,
 "depuis": "2026-12-23"
 },
-"un.org|290285": {
-"source": "ONU",
-"r": {
-"t": "Human rights officer, P3",
-"e": "ONU",
-"v": "Goma",
-"c": [
-"cd"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-11",
-"u": "https://careers.un.org/jobSearchDescription/290285?language=en",
-"l": "2026-12-26",
-"g": "f"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
 "un.org|289905": {
 "source": "ONU",
 "r": {
@@ -16819,6 +16944,25 @@
 "d": "2026-12-11",
 "u": "https://careers.un.org/jobSearchDescription/289905?language=en",
 "l": "2027-01-10",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"un.org|290285": {
+"source": "ONU",
+"r": {
+"t": "Human rights officer, P3",
+"e": "ONU",
+"v": "Goma",
+"c": [
+"cd"
+],
+"f": "Projets et expertise",
+"n": "c",
+"d": "2026-12-11",
+"u": "https://careers.un.org/jobSearchDescription/290285?language=en",
+"l": "2026-12-26",
 "g": "f"
 },
 "manque": 0,
@@ -16890,7 +17034,7 @@
 "c": [
 "et"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-02",
 "u": "https://careers.un.org/jobSearchDescription/289117?language=en",
@@ -16909,7 +17053,7 @@
 "c": [
 "et"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-24",
 "u": "https://careers.un.org/jobSearchDescription/288043?language=en",
@@ -16928,7 +17072,7 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-20",
 "u": "https://careers.un.org/jobSearchDescription/288039?language=en",
@@ -16947,7 +17091,7 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-10",
 "u": "https://careers.un.org/jobSearchDescription/286951?language=en",
@@ -16989,6 +17133,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.endeavourmining.com/careers/job-opportunities/group-senior-op-mine-engineer",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -17007,6 +17152,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.endeavourmining.com/careers/job-opportunities/process-operations-coordinator",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -17025,6 +17171,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.endeavourmining.com/careers/job-opportunities/underground-ventilation-engineer",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -17043,6 +17190,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.endeavourmining.com/careers/job-opportunities/underground-mine-planning-engineer",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -17061,6 +17209,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.endeavourmining.com/careers/job-opportunities/underground-drill-and-blast-engineer",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -17079,6 +17228,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.endeavourmining.com/careers/job-opportunities/electrical-and-instrumentation-coordinator",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -17097,6 +17247,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.endeavourmining.com/careers/job-opportunities/surintendant-mine-load-and-haul-mine-superintendent",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -17111,10 +17262,11 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.endeavourmining.com/careers/job-opportunities/senior-metallurgist",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -17133,6 +17285,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.endeavourmining.com/careers/job-opportunities/senior-data-analyst-mining-technical-services",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -17151,6 +17304,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.endeavourmining.com/careers/job-opportunities/senior-undergound-drill-and-blast-engineer",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -17165,10 +17319,11 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://www.endeavourmining.com/careers/job-opportunities/drill-and-blast-superintendent",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -17201,7 +17356,7 @@
 "c": [
 "lr"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-14",
 "u": "https://www.cauridor.com/job/collections-team-lead-lb/",
@@ -17258,7 +17413,7 @@
 "gn",
 "sl"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-21",
 "u": "https://www.cauridor.com/job/internal-control-associate/",
@@ -17350,7 +17505,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-11",
 "u": "https://www.moov-africa.ci/carriere/chef-de-service-planification-et-deploiement-ftth/",
@@ -17423,7 +17578,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-21",
 "u": "https://expertise-france.gestmax.fr/16975/1/consultant-cabinet-international-pour-la-realisation-de-l-etat-des-lieux-du-contrat-entre-etat-escom/fr_FR",
@@ -17461,7 +17616,7 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-21",
 "u": "https://expertise-france.gestmax.fr/16967/1/project-manager-sdba-west-africa-h-f/fr_FR",
@@ -17556,7 +17711,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-18",
 "u": "https://expertise-france.gestmax.fr/16943/1/charge-e-de-subventions-bilingue-projet-aeya-h-f/fr_FR",
@@ -17613,7 +17768,7 @@
 "c": [
 "cd"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-10",
 "u": "https://impactinitiatives.teamtailor.com/jobs/8869607-responsable-de-recherche-pour-la-republique-democratique-de-congo-base-e-a-goma-candidats-externes",
@@ -17631,7 +17786,7 @@
 "c": [
 "cd"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-10",
 "u": "https://impactinitiatives.teamtailor.com/jobs/8869594-responsable-de-recherche-pour-la-republique-democratique-de-congo-base-e-a-goma-candidats-internes",
@@ -17649,7 +17804,7 @@
 "c": [
 "ss"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-04",
 "u": "https://impactinitiatives.teamtailor.com/jobs/8843408-research-officer-needs-analysis-working-group-for-south-sudan-based-in-juba-external-applicants",
@@ -17667,7 +17822,7 @@
 "c": [
 "ss"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-04",
 "u": "https://impactinitiatives.teamtailor.com/jobs/8843348-research-officer-needs-analysis-working-group-for-south-sudan-based-in-juba-internal-applicants",
@@ -17685,7 +17840,7 @@
 "c": [
 "ss"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-20",
 "u": "https://impactinitiatives.teamtailor.com/jobs/8775504-senior-research-officer-fsl-for-south-sudan-based-in-juba-external-applicants",
@@ -17703,7 +17858,7 @@
 "c": [
 "ss"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-20",
 "u": "https://impactinitiatives.teamtailor.com/jobs/8775428-senior-research-officer-fsl-for-south-sudan-based-in-juba-internal-applicants",
@@ -17775,7 +17930,7 @@
 "c": [
 "so"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-03",
 "u": "https://impactinitiatives.teamtailor.com/jobs/8659743-research-manager-for-somalia-based-in-mogadishu-external-applicants",
@@ -17793,7 +17948,7 @@
 "c": [
 "so"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-03",
 "u": "https://impactinitiatives.teamtailor.com/jobs/8659641-research-manager-for-somalia-based-in-mogadishu-internal-applicants",
@@ -17811,7 +17966,7 @@
 "c": [
 "cd"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-03",
 "u": "https://impactinitiatives.teamtailor.com/jobs/8658250-responsable-de-recherche-associe-e-base-e-a-goma-pour-la-republique-democratique-de-congo-external",
@@ -17829,7 +17984,7 @@
 "c": [
 "cd"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-03",
 "u": "https://impactinitiatives.teamtailor.com/jobs/8658146-responsable-de-recherche-associe-e-pour-la-republique-democratique-de-congo-base-e-a-goma-internal",
@@ -17847,7 +18002,7 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-03",
 "u": "https://impactinitiatives.teamtailor.com/jobs/8657310-research-manager-for-nigeria-based-in-abuja-external-applicants",
@@ -17865,7 +18020,7 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-03",
 "u": "https://impactinitiatives.teamtailor.com/jobs/8657237-research-manager-for-nigeria-based-in-abuja-internal-applicants",
@@ -17901,7 +18056,7 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-09-28",
 "u": "https://impactinitiatives.teamtailor.com/jobs/8466974-senior-research-officer-for-nigeria-based-in-dakar-link-for-external-applicants",
@@ -17937,7 +18092,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-21",
 "u": "https://medecinssansfrontiereswaca.recruitee.com/o/responsable-des-activites-de-sante-mentale-pool-durgence",
@@ -17956,7 +18111,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-21",
 "u": "https://medecinssansfrontiereswaca.recruitee.com/o/responsable-de-la-pharmacie-projet",
@@ -17994,7 +18149,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-22",
 "u": "https://medecinssansfrontiereswaca.recruitee.com/o/lela-responsable-de-la-protection-des-personnes-et-de-linclusionre-ouverture",
@@ -18032,7 +18187,7 @@
 "c": [
 "cd"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-04",
 "u": "https://apply.workable.com/j/1A06163870",
@@ -18122,7 +18277,7 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-14",
 "u": "https://careers.olamagri.com/job/Workshop-Head/62337544/",
@@ -18176,7 +18331,7 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-26",
 "u": "https://careers.olamagri.com/job/MIS-Manager/61881044/",
@@ -18252,6 +18407,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://jobs.eramet.com/job/Diogo-Financial-Director-WM/1460982733/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -18266,7 +18422,7 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-10",
 "u": "https://careers.unesco.org/job/Dakar-Project-Liaison-Officer/1379814157/",
@@ -18284,7 +18440,7 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-08",
 "u": "https://careers.unesco.org/job/Dakar-Consultant/1366810157/",
@@ -18320,7 +18476,7 @@
 "c": [
 "sn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-14",
 "u": "https://careers.unesco.org/job/Dakar-Consultant-%28-Analyse-des-politiques-educatives%29/1380018857/",
@@ -18338,7 +18494,7 @@
 "c": [
 "et"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.unesco.org/job/Addis-Ababa-Science-Programme-Support-Associate/1380910857/",
@@ -18360,6 +18516,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.pilship.com/job/CDI-Finance-Manager-Bilingual-%28Abidjan%29/61243544/",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -18378,6 +18535,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.pilship.com/job/%28GH%29-Deputy-Regional-Finance-Controller%2C-WARO/62450244/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18396,6 +18554,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.pilship.com/job/Head-of-Entity-PIL-Logistics-Uganda/61410644/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18414,6 +18573,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.pilship.com/job/Head-of-Entity%2C-Logistics-%28Tanzania%29/50680744/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18428,10 +18588,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://jobs.plan-international.org/job/Abuja-Country-Safeguarding-and-PSHEA-Manager/1461220033/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18446,10 +18607,11 @@
 "c": [
 "tz"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://jobs.plan-international.org/job/Geita-Community-Program-Coordinator/1467217633/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18464,10 +18626,11 @@
 "c": [
 "et"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://jobs.plan-international.org/job/Zalanbesa-Nutrition-Officer/1468987133/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18482,10 +18645,11 @@
 "c": [
 "et"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://jobs.plan-international.org/job/Borena%2C-Yabello-Project-Coordinator/1468495433/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18504,6 +18668,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://jobs.plan-international.org/job/Different-Woreda-Senior-TSFP-Technical-Facilitator/1467973933/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18522,6 +18687,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://jobs.plan-international.org/job/Borena-and-Adjacent-Woreda-Senior-TSFP-Technical-Facilitator/1468244933/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18536,10 +18702,11 @@
 "c": [
 "et"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://jobs.plan-international.org/job/Addis-Ababa-MEAL-Specialist-for-HIBRET-Project/1467980633/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18554,10 +18721,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Lagos-Senior-Manager%2C-ITTS-Advisory/1377385533/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18572,10 +18740,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Lagos-Manager%2C-ITTS-Advisory/1377384633/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18590,10 +18759,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Lagos-Senior%2C-FAAS/1454633133/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18612,6 +18782,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/ACCRA-Financial-Services-Risk-Management-%28Risk-Consulting%29-Senior/1465836033/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18630,6 +18801,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/ACCRA-Internal-Audit-&-Controls-%28Risk-Consulting%29-Senior/1465843533/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18648,6 +18820,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Nairobi-Tax-Advisor-Indirect-Taxes-00100/1467084333/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18666,6 +18839,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Nairobi-Senior-Tax-Advisor-Indirect-Taxes-00100/1467096833/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18684,6 +18858,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Kigali-Tax-Manager-Rwanda/1465457333/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18702,6 +18877,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Kampala-Tax-Legal-Associate-Kampala-Uganda/1467567233/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18716,10 +18892,11 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Cairo-Turnaround-&-Restructuring-Strategy-ManagerSenior-Manager%2C-Cairo/1435961133/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18738,6 +18915,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Cairo-EY-Cairo-TAX-GCR-Senior-Consultant/1437159133/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18756,6 +18934,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Cairo-Strategy-&-Transactions-Financial-Services-Sector-EY-Parthenon-Manager-Senior-Manager-Cairo/1417718833/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18774,6 +18953,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Cairo-Automation-QA-Engineer-AI-Systems-%28Senior-Consultant%29-AI-Hub-Cairo/1391776933/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18788,10 +18968,11 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Cairo-Valuations-&-Modeling-Manager-%28Oil&Gas-Sector%29-EYP-Cairo-Amman-Beirut/1448939633/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18810,6 +18991,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Cairo-Associate-Payroll-Operations-People-Advisory-Services-Cairo/1466639433/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18824,10 +19006,11 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Cairo-EYP-Turnaround-&-Restructuring-Strategy-Senior%2C-Cairo/1461654633/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18846,6 +19029,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Cairo-Senior-External-Auditor-Cairo-%28CoE%29/1420751733/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18864,6 +19048,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Cairo-Indirect-Tax-Associate-Cairo%2C-Egypt/1468573733/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18878,10 +19063,11 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Cairo-EY-Parthenon-Strategy-Senior-Consultants%2C-Egypt/1446315433/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18900,6 +19086,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Cairo-DevOps-Engineer-Senior-Consultant-Cairo/1391708333/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18914,10 +19101,11 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Cairo-Valuations-&-Modeling-Senior-Manager-Director-%28Real-Estate-Sector%29-EYP-Cairo-Amman-Beirut/1448954133/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18936,6 +19124,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Cairo-Senior-Consultant-Risk-Consulting-Process-&-Control-Cairo/1465075833/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18954,6 +19143,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-AI-Solution-Engineer-GP-2146/1444840633/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18972,6 +19162,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Clients-&-Industries-Senior-Coordinator-Service-Line-Enablement-GP-2146/1458284133/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -18990,6 +19181,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Senior-Manager-Financial-Accounting-Advisory-Services-GP-2146/1288757401/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19004,10 +19196,11 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Senior-Manager-Resource-Geologist-GP-2146/1459114233/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19022,10 +19215,11 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Assistant-Manager-Valuations-&-Business-Modelling-GP-2146/1457868033/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19044,6 +19238,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Senior-Accounts-Coordinator-Solution-Enablement-GP-2146/1419529633/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19062,6 +19257,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Global-Markets-Audit-Manager-GP-2146/1451630033/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19080,6 +19276,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Supply-Chain-and-Operations-Manager-GP-2146/1432836133/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19098,6 +19295,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Non-Life-Actuarial-Assistant-Manager-GP-2146/1459216233/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19112,10 +19310,11 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Strategy-Execution-&-Strategic-Projects-Lead-GP-2146/1442824633/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19130,10 +19329,11 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Associate-Director-Infrastructure-Capital-Advisory-GP-2146/1447950533/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19148,10 +19348,11 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Senior-Manager-Transaction-Diligence-GP-2146/1446147133/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19166,10 +19367,11 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Analytics-Experts-Senior-Manager-%28Contract%29-GP-2146/1461772833/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19184,10 +19386,11 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Analytics-Experts-Manager-GP-2146/1461770333/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19206,6 +19409,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Financial-Services-Account-Project-Manager-GP-2146/1416434833/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19224,6 +19428,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Technology-Business-Engagement-Lead-%28Africa%29-GP-2146/1445614133/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19242,6 +19447,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Life-Actuarial-Senior-Manager-GP-2146/1444822733/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19260,6 +19466,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Manager-Finance-Operate-&-Transformation-GP-2146/1444169533/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19274,10 +19481,11 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Assistant-Manager-FSRM-GRC-GP-2146/1462652433/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19292,10 +19500,11 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Employee-Experience-Leader-GP-2146/1444202933/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19314,6 +19523,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-People-Consulting-Assistant-Manager-GP-2146/1431055333/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19332,6 +19542,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-People-Consulting-Assistant-Manager-GP-2146/1372538833/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19350,6 +19561,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-People-Consulting-Manager-OD%2C-Change%2C-Talent-GP-2146/1372535033/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19368,6 +19580,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Manager-International-Tax-and-Transactions-Services-GP-2146/1462980733/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19382,10 +19595,11 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Forensics-Senior-Manager-GP-2146/1463754733/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19404,6 +19618,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Data-Architect-Contract-GP-2146/1460175433/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19422,6 +19637,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Finance-Transformation-Manager-GP-2146/1451393833/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19440,6 +19656,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Solution-Architect-%28Cloud-&-Digital-Engineering%29-GP-2146/1412064833/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19458,6 +19675,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Infrastructure-Cloud-Architect-Contract-GP-2146/1460174933/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19472,10 +19690,11 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Senior-PMO-Governance-Contract-GP-2146/1460174533/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19494,6 +19713,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Applications-Integration-Architect-%28Contract%29-GP-2146/1460176233/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19512,6 +19732,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Senior-Enterprise-Architect-Architecture-Lead-Contract-GP-2146/1460176633/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19530,6 +19751,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-AI-Solution-Engineer-GP-2146/1460323733/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19548,6 +19770,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Data-Engineer-Modern-Data-Platforms-GP-2146/1460327733/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19566,6 +19789,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Cape-Town-Audit-Manager-Cape-Town-WC-8001/1462201833/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19584,6 +19808,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Durban-Payroll-Tax-Assistant-Manager-KwaZ-4051/1451432733/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19602,6 +19827,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Cape-Town-Finance-Business-Architect-WC-8001/1451394433/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19620,6 +19846,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Cape-Town-Internal-Audit-Senior-Associate-Cape-Town-WC-8001/1452821233/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19638,6 +19865,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-FS-Internal-Audit-Assistant-Manager-GP-2146/1447349633/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19652,10 +19880,11 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Assistant-Manager-Deal-Management-%28SSG%29-GP-2146/1445479933/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19674,6 +19903,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Cape-Town-Audit-Senior-Manager-Cape-Town-WC-8001/1462207333/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19688,10 +19918,11 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.ey.com/ey/job/Johannesburg-Programme-Assurance-Manager-GP-2146/1462438033/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -19760,7 +19991,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-10",
 "u": "https://jobs.nedbank.co.za/job/Johannesburg-Senior-Specialist-EXCON-Advisory/1464973733/",
@@ -19796,7 +20027,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-10",
 "u": "https://jobs.nedbank.co.za/job/Johannesburg-Specialist-EXCON-Advisory/1464974133/",
@@ -19832,7 +20063,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-04",
 "u": "https://jobs.nedbank.co.za/job/National-Relationship-Manager-SME-%28Pipeline%29/1463589633/",
@@ -19850,7 +20081,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-17",
 "u": "https://jobs.nedbank.co.za/job/Nelspruit-Segment-Manager/1467106733/",
@@ -19868,7 +20099,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-14",
 "u": "https://jobs.nedbank.co.za/job/Johannesburg-Project-Management-Specialist/1465801133/",
@@ -20102,7 +20333,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-18",
 "u": "https://jobs.nedbank.co.za/job/Polokwane-Relationship-Manager-SME/1467582033/",
@@ -20120,7 +20351,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-07",
 "u": "https://jobs.yara.com/job/Al-Mansurah-Shift-Leader/1415244733/",
@@ -20160,6 +20391,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://jobs.engie.com/job/Talent-&amp;-Acquisition-Specialist/72163-en_US/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -20178,6 +20410,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://jobs.engie.com/job/Market-Analyst-%28SEM%29/75654-en_US/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -20192,10 +20425,11 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://jobs.engie.com/job/Project-Manager/74762-en_US/",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -20227,7 +20461,7 @@
 "c": [
 "et"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-16",
 "u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38391"
@@ -20295,7 +20529,7 @@
 "c": [
 "mg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-08",
 "u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37902"
@@ -20385,7 +20619,7 @@
 "c": [
 "cf"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-22",
 "u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22272",
@@ -20403,7 +20637,7 @@
 "c": [
 "cf"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-22",
 "u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22316",
@@ -20493,7 +20727,7 @@
 "c": [
 "ss"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-16",
 "u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22294",
@@ -20547,7 +20781,7 @@
 "c": [
 "et"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-10",
 "u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22058",
@@ -20565,7 +20799,7 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-11",
 "u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22215",
@@ -20583,7 +20817,7 @@
 "c": [
 "cf"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-15",
 "u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22283",
@@ -20601,7 +20835,7 @@
 "c": [
 "cf"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-15",
 "u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22285",
@@ -20637,7 +20871,7 @@
 "c": [
 "so"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-01",
 "u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22057",
@@ -20655,7 +20889,7 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-02",
 "u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22184",
@@ -20673,7 +20907,7 @@
 "c": [
 "ss"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-02",
 "u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22210",
@@ -20691,7 +20925,7 @@
 "c": [
 "et"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-04",
 "u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22233",
@@ -20709,7 +20943,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17312",
@@ -20727,7 +20961,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17314",
@@ -20762,7 +20996,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18019",
@@ -20780,7 +21014,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18519",
@@ -20816,7 +21050,7 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-17",
 "u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18465",
@@ -20870,7 +21104,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-09",
 "u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17938",
@@ -20906,7 +21140,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-15",
 "u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18438",
@@ -20924,7 +21158,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-15",
 "u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18439",
@@ -20942,7 +21176,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-15",
 "u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18440",
@@ -20960,7 +21194,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-15",
 "u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18441",
@@ -20996,7 +21230,7 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-08",
 "u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18356",
@@ -21014,7 +21248,7 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-21",
 "u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003198",
@@ -21032,7 +21266,7 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-21",
 "u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003200",
@@ -21050,7 +21284,7 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-21",
 "u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003202",
@@ -21140,7 +21374,7 @@
 "c": [
 "gh"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-16",
 "u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003201",
@@ -21212,7 +21446,7 @@
 "c": [
 "gn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-11",
 "u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003175",
@@ -21230,7 +21464,7 @@
 "c": [
 "gn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-11",
 "u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003176",
@@ -21248,7 +21482,7 @@
 "c": [
 "gn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-11",
 "u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003177",
@@ -21284,7 +21518,7 @@
 "c": [
 "gn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-11",
 "u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003179",
@@ -21302,7 +21536,7 @@
 "c": [
 "gn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-11",
 "u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003180",
@@ -21338,7 +21572,7 @@
 "c": [
 "gn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-11",
 "u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003182",
@@ -21356,7 +21590,7 @@
 "c": [
 "gn"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-11",
 "u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003165",
@@ -21392,7 +21626,7 @@
 "c": [
 "zm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243698",
@@ -21410,7 +21644,7 @@
 "c": [
 "zm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243699",
@@ -21482,7 +21716,7 @@
 "c": [
 "zm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-18",
 "u": "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243634",
@@ -21500,7 +21734,7 @@
 "c": [
 "zm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-19",
 "u": "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243679",
@@ -21554,7 +21788,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-08",
 "u": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/93878",
@@ -21590,7 +21824,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-10-13",
 "u": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95293",
@@ -21680,7 +21914,7 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-18",
 "u": "https://egjd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1599",
@@ -21716,7 +21950,7 @@
 "c": [
 "gh"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-16",
 "u": "https://ekjd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/83",
@@ -21968,7 +22202,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-13",
 "u": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235150",
@@ -22094,7 +22328,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-13",
 "u": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/231405",
@@ -22147,7 +22381,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-11-25",
 "u": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/232926",
@@ -22183,7 +22417,7 @@
 "c": [
 "gh"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-02",
 "u": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/233685",
@@ -22273,7 +22507,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-22",
 "u": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163938",
@@ -22291,7 +22525,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-22",
 "u": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/164013",
@@ -22363,7 +22597,7 @@
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-04",
 "u": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158465",
@@ -22475,6 +22709,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/d8ec5ec6-7f02-4a92-be99-461fe1353b74",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22493,6 +22728,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/3d41b52e-e63b-4227-b097-6f08d78419d6",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22511,6 +22747,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/39c9f212-7c78-4637-a6c1-6312637bb8a7",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22529,6 +22766,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/df4c272f-1b40-431c-99c5-aaeff62c5b51",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -22547,6 +22785,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/7617b1b1-3746-4b2c-8a0e-7d66a05e4639",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22565,6 +22804,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/3a745873-47c7-4d90-abdb-ba9473febbeb",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22583,6 +22823,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/86c26f62-2ef3-44e6-8f3c-30d46f61be4e",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22601,6 +22842,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/1b008845-c1fc-4be8-a187-dbdf13e267e3",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22619,6 +22861,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/a73ccab5-1755-497b-af72-558391624667",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22633,10 +22876,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/95511678-3341-49fc-9737-ad87d701cd0b",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22651,10 +22895,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/f90df52a-d392-4667-b951-4428c807eaf9",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22673,6 +22918,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/cf8c476b-586e-41c6-8583-32284286b47f",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22687,10 +22933,11 @@
 "c": [
 "zm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/70f8e14b-6c94-4e45-93cd-d46d61d6e787",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22709,6 +22956,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/3779a9ff-3e67-4db5-93aa-aba205ee0ec1",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22723,10 +22971,11 @@
 "c": [
 "zm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/27df64ec-632c-49f2-b8e5-132926fc864d",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22741,10 +22990,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/7db9bb78-cc39-4b5b-84eb-f38664538be3",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22763,6 +23013,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/5d89f580-3ec0-4df4-a435-dc2906c9de6c",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22777,10 +23028,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/809b5748-45a8-44f9-8446-e8949ffeaccc",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22799,6 +23051,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/969ad859-2c9b-4100-af27-b1dbe74772f0",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22817,6 +23070,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/3752220c-3735-4e1e-896e-b124705b3cb4",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22835,6 +23089,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/6342e027-4028-43b6-9058-f03520a31901",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22853,6 +23108,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/f35b7231-15ae-40b1-ac64-9fd6986dbbb6",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22867,10 +23123,11 @@
 "c": [
 "et"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/0138971b-cca6-4d8c-9d23-9e4b6360217a",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22885,10 +23142,11 @@
 "c": [
 "bj"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/2c093f52-ce20-42bf-9b6b-30195fdc81d4",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22903,10 +23161,11 @@
 "c": [
 "tz"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/c6d1306f-11c6-4f55-8ba8-0652ec31f46b",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22925,6 +23184,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/ad52949a-2159-4926-a970-add4708d2431",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22943,6 +23203,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/389002ad-1153-475e-b86e-19b7fedaeeb5",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22957,10 +23218,11 @@
 "c": [
 "tg"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/3b297e5d-0614-414f-bb4c-b647d567020a",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -22979,6 +23241,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/d6f4723c-8de6-40dd-9635-7fb95047199e",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -22997,6 +23260,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/2346e4f7-d543-44c6-b68d-4a351e52af5a",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23015,6 +23279,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/283dacbb-d19d-450e-860a-37967aa8cbe8",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -23029,10 +23294,11 @@
 "c": [
 "tz"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/0234917d-7752-4549-9ff2-037eaa94b52d",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23051,6 +23317,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/41130359-3011-4704-ba07-745e23fa2850",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23069,6 +23336,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/a637c9d2-dc9b-41c9-8c04-ae2e4f8ff4e4",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23083,10 +23351,11 @@
 "c": [
 "mw"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/90c06238-187c-435d-a271-898f61c59995",
+"i": 1,
 "l": "2026-12-31",
 "g": "e"
 },
@@ -23106,6 +23375,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/63120760-3f13-436c-ab8d-c4e6716a8e0e",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -23124,6 +23394,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/4c02314e-98b9-4dce-9c71-7bc876f2a1d2",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23138,10 +23409,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/265ffc11-d7b8-4fb5-a3ad-6c8af32fc6fc",
+"i": 1,
 "g": "f"
 },
 "manque": 0,
@@ -23160,6 +23432,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/c6efee09-3b52-410e-8dae-f0bd3eddf18d",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23178,6 +23451,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/115252fd-010a-4fe1-81ba-47b68651a440",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23192,10 +23466,11 @@
 "c": [
 "ug"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/418d690b-ed14-47d5-9578-72a5dd49ed30",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23210,10 +23485,11 @@
 "c": [
 "ug"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/4a31dff1-183b-45dd-ab1f-9c56c59a5986",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23232,6 +23508,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/bbbf10d4-8ba0-4365-a336-d7ce39b0ff6d",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23250,6 +23527,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/f9437a0f-7833-4f88-a8ae-5159dac301d7",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23268,6 +23546,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/29e1b169-d61b-420c-b343-0d0a6972f2fe",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23282,10 +23561,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/b8bdbc40-243d-4170-82c4-18697cbfe637",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23300,10 +23580,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/02597800-e1a4-48c7-a3d3-5a2681e1607d",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23318,10 +23599,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/c1a4be27-8cf5-496a-a32c-882d47796565",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23336,10 +23618,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/edb9ed8f-4f24-428b-9f28-9732ee82f5c7",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23354,10 +23637,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/611cdc74-fa9b-4624-9d6d-898db56b05fa",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23372,10 +23656,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/d08c3f7e-3f6f-4fe5-a3fd-a12950c28da3",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23390,10 +23675,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/d2a33c8a-b50c-4b61-a8b2-f72b8871092f",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23408,10 +23694,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/c8b9f182-8b29-4500-83fd-81947ca02d83",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23426,10 +23713,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/98a5e065-d7cc-4bfe-8590-078fa0fbd5eb",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23448,6 +23736,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/f92d413a-eb85-4400-9f46-6212daeb34ea",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23466,6 +23755,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/9dbc4caf-2445-43b9-8e63-de782bede54f",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23484,6 +23774,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/b71cfcef-3044-45fb-aa66-784ddfba2879",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23502,6 +23793,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/6ebe0d07-8839-414b-b33d-02e04f7602a2",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23520,6 +23812,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/ce7583c6-688f-4343-b0a4-5b7b96503099",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23538,6 +23831,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/1d0708ce-ccd8-435a-b21e-42027f1e6bee",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23556,6 +23850,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/4aa68e2a-40a5-4d30-86a0-82e0095ad4ef",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23574,6 +23869,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/b1723753-86a7-43c8-8a96-6e32ba4c3765",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23592,6 +23888,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/0525c6bf-f0ab-4931-b18a-b9bf15e7b787",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23606,10 +23903,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/c211eba5-faaa-4f58-b162-8beb1787fca9",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23624,10 +23922,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/61abb5a5-af16-488a-8666-097d6c3a6a9f",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23642,10 +23941,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/a0cdacfe-c1fc-448c-baf2-72dd4ec35d2f",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23664,6 +23964,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/2879f808-f0c0-40f6-b05a-c23810548297",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23682,6 +23983,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/7ee9d23a-a4cd-4924-a4a9-f77149f4f198",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23700,6 +24002,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/027133f2-8dc3-4bcd-a56d-9b62c0d5fa94",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23714,10 +24017,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/0085c524-1b80-4b4c-a8f4-5def50f63a89",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23732,10 +24036,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/55d6b850-6906-4f1b-a25e-bfb8e0545d36",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23750,10 +24055,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/d6deb9db-020c-4971-a6c9-fe1310ecd4b9",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23768,10 +24074,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/989c3ab2-4900-406b-b142-2bed620e82e0",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23786,10 +24093,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/4f116c41-2ea4-40ba-9ed2-b21af92caa2a",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23804,10 +24112,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/83cb3dc5-d072-40b8-a2b4-be8a5d4c21a9",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23822,10 +24131,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/b6043682-1ad5-4303-bdd6-1b095fa366d9",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23840,10 +24150,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/9ae8fd5f-6d10-42d2-b6a5-2c0d0b671212",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23858,10 +24169,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/43a92037-6151-4c84-824b-fb89082e55c9",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23876,10 +24188,11 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/aa718c70-147b-4584-a3d4-e828072c2f68",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23898,6 +24211,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/b8554d4b-588e-498c-bb38-710e2a21747b",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23912,10 +24226,11 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/04a15bb5-139e-4ecc-98f5-dd7056238a1a",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23934,6 +24249,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/730d0e00-b29b-4f6b-ac38-1a66860ee573",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23952,6 +24268,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/cdc9c6a9-283c-49f6-9d62-580a7293c430",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23966,10 +24283,11 @@
 "c": [
 "zm"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://sunking.pinpointhq.com/en/postings/b6e53d92-5a3b-4fb6-85a3-a75512492e55",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -23984,10 +24302,11 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://globeleq.pinpointhq.com/en/postings/8bb1b20e-89bb-4c32-b0f9-75e2c69ec907",
+"i": 1,
 "l": "2026-12-24",
 "g": "e"
 },
@@ -24007,6 +24326,7 @@
 "n": "j",
 "d": "2026-12-23",
 "u": "https://globeleq.pinpointhq.com/en/postings/14fe5b42-15f1-478e-8614-b255f6b070c4",
+"i": 1,
 "l": "2027-01-10",
 "g": "e"
 },
@@ -24022,7 +24342,7 @@
 "c": [
 "ng"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-10-21",
 "u": "https://flutterwavego.bamboohr.com/careers/1387",
@@ -24112,7 +24432,7 @@
 "c": [
 "gh"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-18",
 "u": "https://genserenergy.bamboohr.com/careers/219",
@@ -24220,7 +24540,7 @@
 "c": [
 "gh"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "j",
 "d": "2026-12-21",
 "u": "https://genserenergy.bamboohr.com/careers/225",
@@ -24256,7 +24576,7 @@
 "c": [
 "za"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-24",
 "u": "https://africapractice.bamboohr.com/careers/79",
@@ -24278,6 +24598,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://umba.applytojob.com/apply/lCnlNfLfLw/Asset-Finance-Manager-Logbook-And-Asset-Financing",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -24292,10 +24613,11 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://umba.applytojob.com/apply/fjqYR7YOHh/Deposit-Mobilization-Relationship-Manager",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -24310,10 +24632,11 @@
 "c": [
 "ke"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-12-23",
 "u": "https://umba.applytojob.com/apply/bbcNm6kKCR/Head-Of-Payments",
+"i": 1,
 "l": "2027-03-07",
 "g": "e"
 },
@@ -24333,6 +24656,7 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://umba.applytojob.com/apply/2xd8XbYRID/Senior-Backend-Engineer-AINative-Remote",
+"i": 1,
 "g": "e"
 },
 "manque": 0,
@@ -24388,193 +24712,6 @@
 "d": "2026-12-11",
 "u": "https://jobs.ashbyhq.com/ria-money-transfer/8ada08b0-db58-470c-9261-e77acbb2eb4b",
 "g": "e"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/cairo/lead-project---tender-sourcing-specialist_r5053760-2": {
-"source": "GE Vernova",
-"r": {
-"t": "Lead Project & Tender Sourcing Specialist",
-"e": "GE Vernova",
-"v": "Le Caire",
-"c": [
-"eg"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-23",
-"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Lead-Project---Tender-Sourcing-Specialist_R5053760-2"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/senegal/field-service-engineer_r5044976-2": {
-"source": "GE Vernova",
-"r": {
-"t": "Field Service Engineer",
-"e": "GE Vernova",
-"v": "",
-"c": [
-"sn"
-],
-"f": "Ingénierie et technique",
-"n": "j",
-"d": "2026-12-22",
-"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Senegal/Field-Service-Engineer_R5044976-2"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/cairo/indirect-tax-specialist_r5061435-1": {
-"source": "GE Vernova",
-"r": {
-"t": "Indirect Tax Specialist",
-"e": "GE Vernova",
-"v": "Le Caire",
-"c": [
-"eg"
-],
-"f": "Finance et risque",
-"n": "j",
-"d": "2026-12-22",
-"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Indirect-Tax-Specialist_R5061435-1"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/cairo/commercial-counsel---ge-vernova-legal-center-of-efficiency_r5062527-1": {
-"source": "GE Vernova",
-"r": {
-"t": "Commercial Counsel — GE Vernova Legal Center of Efficiency",
-"e": "GE Vernova",
-"v": "Le Caire",
-"c": [
-"eg"
-],
-"f": "Juridique et conformité",
-"n": "j",
-"d": "2026-12-21",
-"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Commercial-Counsel---GE-Vernova-Legal-Center-of-Efficiency_R5062527-1"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/cairo/project-manager_r5061500-2": {
-"source": "GE Vernova",
-"r": {
-"t": "Project Manager",
-"e": "GE Vernova",
-"v": "Le Caire",
-"c": [
-"eg"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-20",
-"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Project-Manager_R5061500-2"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/cairo/abac-compliance-lead-specialist---mena_r5060636-2": {
-"source": "GE Vernova",
-"r": {
-"t": "ABAC Compliance Lead Specialist – MENA",
-"e": "GE Vernova",
-"v": "Le Caire",
-"c": [
-"eg"
-],
-"f": "Juridique et conformité",
-"n": "c",
-"d": "2026-12-10",
-"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/ABAC-Compliance-Lead-Specialist---MENA_R5060636-2"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/cairo/senior-ito-contract-manager_r5056565-2": {
-"source": "GE Vernova",
-"r": {
-"t": "Senior ITO Contract Manager",
-"e": "GE Vernova",
-"v": "Le Caire",
-"c": [
-"eg"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-06",
-"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Senior-ITO-Contract-Manager_R5056565-2"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/cairo/commissioning-specialist_r5059398-2": {
-"source": "GE Vernova",
-"r": {
-"t": "Commissioning Specialist",
-"e": "GE Vernova",
-"v": "Le Caire",
-"c": [
-"eg"
-],
-"f": "Opérations et logistique",
-"n": "j",
-"d": "2026-11-30",
-"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Commissioning-Specialist_R5059398-2"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/johannesburg/outage-manager_r5059683-2": {
-"source": "GE Vernova",
-"r": {
-"t": "Outage Manager",
-"e": "GE Vernova",
-"v": "Johannesburg",
-"c": [
-"za"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-11-30",
-"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Johannesburg/Outage-Manager_R5059683-2"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/johannesburg/senior-psa-engineer_r5058553-2": {
-"source": "GE Vernova",
-"r": {
-"t": "Senior Power Systems Application Engineer",
-"e": "GE Vernova",
-"v": "Johannesburg",
-"c": [
-"za"
-],
-"f": "Ingénierie et technique",
-"n": "c",
-"d": "2026-11-24",
-"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Johannesburg/Senior-PSA-Engineer_R5058553-2"
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
-"gevernova.wd5.myworkdayjobs.com|/vernova_externalsite/job/cairo/lead-primary-engineer_r5047341-1": {
-"source": "GE Vernova",
-"r": {
-"t": "Lead Primary Engineer",
-"e": "GE Vernova",
-"v": "Le Caire",
-"c": [
-"eg"
-],
-"f": "Ingénierie et technique",
-"n": "c",
-"d": "2026-11-08",
-"u": "https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Lead-Primary-Engineer_R5047341-1"
 },
 "manque": 0,
 "depuis": "2026-12-23"
@@ -24736,7 +24873,7 @@
 "c": [
 "et"
 ],
-"f": "Opérations et logistique",
+"f": "Projets et expertise",
 "n": "c",
 "d": "2026-11-18",
 "u": "https://msh.wd503.myworkdayjobs.com/External/job/Ethiopia-Amhara-Bahir-Dar/Zonal-TB-Program-Coordinator_R5262",
@@ -25074,7 +25211,7 @@
 },
 "Nala": {
 "nb": 3,
-"echecs": 1,
+"echecs": 0,
 "gel": 0
 },
 "Olam Agri": {
@@ -25103,7 +25240,7 @@
 "gel": 0
 },
 "EY": {
-"nb": 276,
+"nb": 277,
 "echecs": 0,
 "gel": 0
 },
@@ -25123,7 +25260,7 @@
 "gel": 0
 },
 "Engie": {
-"nb": 608,
+"nb": 607,
 "echecs": 0,
 "gel": 0
 },
@@ -25158,7 +25295,7 @@
 "gel": 0
 },
 "WSP": {
-"nb": 4429,
+"nb": 4428,
 "echecs": 0,
 "gel": 0
 },
@@ -25259,49 +25396,49 @@
 },
 "Coca-Cola": {
 "nb": 0,
-"echecs": 2,
+"echecs": 1,
 "gel": 0
 },
 "Visa": {
 "nb": 0,
-"echecs": 2,
+"echecs": 1,
 "gel": 0
 },
 "GE Vernova": {
-"nb": 12,
+"nb": 0,
 "echecs": 1,
 "gel": 0
 },
 "Fondation Gates": {
 "nb": 0,
-"echecs": 2,
+"echecs": 1,
 "gel": 0
 },
 "FHI 360": {
 "nb": 0,
-"echecs": 2,
+"echecs": 1,
 "gel": 0
 },
 "PATH": {
 "nb": 0,
-"echecs": 2,
+"echecs": 1,
 "gel": 0
 },
 "Abbott": {
 "nb": 0,
-"echecs": 2,
+"echecs": 1,
 "gel": 0
 },
 "Management Sciences for Health": {
 "nb": 15,
-"echecs": 1,
+"echecs": 0,
 "gel": 0
 },
 "Procter & Gamble": {
 "nb": 0,
-"echecs": 2,
+"echecs": 1,
 "gel": 0
 }
 },
-"total": 636
+"total": 626
 }

@@ -8,11 +8,11 @@ permissions:
   issues: write
 concurrency: offres
 env:
-  MODE: essai              # passer à « publier » pour mettre la page à jour
+  MODE: publier            # « essai » : rapport seulement, la page ne change pas
 jobs:
   robot:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -24,7 +24,7 @@ jobs:
         run: |
           git config user.name "Robot Dara Jobs"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add robot/etat.json robot/essai jobs/jobs.json
+          git add robot/etat.json robot/essai jobs/jobs.json jobs/employeurs.json jobs/logos
           git diff --cached --quiet || git commit -m "Offres du $(date +%F) ($MODE)"
           git pull --rebase && git push
       - name: Prévenir en cas d'anomalie

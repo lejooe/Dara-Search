@@ -344,7 +344,7 @@ def socium(s):
         res.update({k['id']: k for k in page(n)['results']})
     if len(res) < un['total'] * .95:
         raise ValueError(f"liste incomplète ({len(res)}/{un['total']})")
-    return [dict(titre=k['title'], employeur=brut((k.get('companyDetails') or {}).get('name')), lieu=f"{k.get('city') or ''}, {(k.get('jobCountry') or {}).get('code') or ''}",
+    return [dict(titre=k['title'], employeur=brut((k.get('companyDetails') or {}).get('name')), logo=(k.get('companyDetails') or {}).get('logo') or '', lieu=f"{k.get('city') or ''}, {(k.get('jobCountry') or {}).get('code') or ''}",
                  url=f"https://sociumjob.com/jobs/{k['slug']}", publie=jour(k.get('publicationDate')), limite=jour(k.get('applicationDeadline') or k.get('closeDate')),
                  texte=brut((k.get('description') or '') + ' ' + (k.get('bestCandidateProfil') or '')) + f" . Expérience : {k.get('experienceLevel') or ''} d'expérience") for k in res.values()
             if not k.get('archive') and not k.get('isSpontaneous')]
