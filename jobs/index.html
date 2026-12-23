@@ -85,6 +85,7 @@ main{padding-block:clamp(28px,4vw,48px)}
 .row .de{color:var(--gris);font-size:15px;margin-top:4px}.row h3 a{text-decoration:none}.row h3 a:hover{text-decoration:underline}
 .new{background:var(--olive);color:#fff}.tag+.tag{margin-left:6px}
 #since{margin:-6px 0 14px;color:var(--olive);font-weight:600}
+#wa{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;margin-bottom:18px;color:var(--gris);font-size:15px}#wa[hidden]{display:none}
 #tog{display:none}
 #fiche{max-width:820px;margin:auto}#fiche h1{font-weight:300;font-size:clamp(30px,4.4vw,46px);line-height:1.1;letter-spacing:-.02em;color:var(--brun);margin-top:14px;overflow-wrap:break-word}
 #fiche>.co{font-size:20px;font-weight:600;margin-top:10px}#fiche>.de{font-size:17px;margin-top:6px;color:var(--gris)}
@@ -110,6 +111,7 @@ main{padding-block:clamp(28px,4vw,48px)}
  </div></div>
  <div class="bar"><h2 id="count" aria-live="polite">Chargement des offres…</h2><button class="link" id="reset" hidden>Effacer les filtres</button></div>
  <p id="since" hidden></p>
+ <div id="wa" hidden><a class="btn" target="_blank" rel="noopener">Envoyer ma liste sur WhatsApp</a><span>Choisissez votre propre conversation pour la garder, ou un proche pour la partager.</span></div>
  <div id="l1"></div>
  <div id="l2"></div>
  <div class="more"><button class="btn" id="more" hidden>Voir plus d'offres</button></div>
@@ -171,6 +173,8 @@ function draw(){
  $('l1').innerHTML=r.length?r.slice(0,5).map(row).join(''):mine&&!kept?'<div class="none">Vous n\'avez encore rien sauvegardé. Cliquez sur le cœur d\'une offre pour la retrouver ici.</div>':'<div class="none">Aucune offre pour le moment. Élargissez les filtres ou effacez-les.</div>';
  $('l2').innerHTML=r.slice(5,n).map(row).join('');
  $('more').hidden=r.length<=n;
+ $('wa').hidden=!(mine&&r.length);
+ if(mine&&r.length)$('wa').firstChild.href='https://wa.me/?text='+encodeURIComponent('Ma liste Dara Jobs\n\n'+r.slice(0,20).map(j=>`${j.t}, ${j.e} (${place(j)})${j.l?`, avant le ${nice(j.l)}`:''}\n${HOME}#${j.id}`).join('\n\n')+(r.length>20?`\n\net ${r.length-20} autres sur ${HOME}`:''));
  for(const b of $('quick').children)b.setAttribute('aria-pressed',b.dataset.z===zone);
  $('pays').value=[...$('pays').options].some(o=>o.value===zone)?zone:'';
 }
