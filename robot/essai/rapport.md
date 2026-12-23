@@ -1,12 +1,12 @@
 # Robot Dara Jobs, 2026-12-23 (essai)
 
-**178 offres, dont 92 en Afrique francophone.** Ajoutées : 0. Retirées : 0. À trancher : 18.
+**350 offres, dont 197 en Afrique francophone.** Ajoutées : 4. Retirées : 0. À trancher : 154.
 
 ## Alertes
 Aucune.
 
 ## Sources
-- AXIAN Group : 277 lues, 252 dans la zone, 97 retenues, 72 au-delà du plafond
+- AXIAN Group : 278 lues, 253 dans la zone, 98 retenues, 73 au-delà du plafond
 - Wave : 72 lues, 65 dans la zone, 28 retenues, 8 au-delà du plafond
 - Ecobank : 14 lues, 14 dans la zone, 9 retenues
 - Nestlé : 24 lues, 16 dans la zone, 5 retenues
@@ -14,23 +14,51 @@ Aucune.
 - ofi : 13 lues, 5 dans la zone, 2 retenues
 - BERD : 1 lues, 1 dans la zone, 0 retenues
 - Banque mondiale : 99 lues, 13 dans la zone, 9 retenues
-- CMA CGM : 920 lues, 14 dans la zone, 3 retenues
+- CMA CGM : 920 lues, 11 dans la zone, 3 retenues
 - Jumia : 25 lues, 23 dans la zone, 18 retenues, 8 au-delà du plafond
 - One Acre Fund : 54 lues, 43 dans la zone, 3 retenues
 - Zipline : 252 lues, 29 dans la zone, 9 retenues
-- Accor : 5347 lues, 143 dans la zone, 27 retenues, 17 au-delà du plafond
+- Accor : 5348 lues, 143 dans la zone, 27 retenues, 17 au-delà du plafond
 - M-KOPA : 48 lues, 29 dans la zone, 17 retenues, 7 au-delà du plafond
 - Moniepoint : 55 lues, 38 dans la zone, 11 retenues, 1 au-delà du plafond
-- Louis Dreyfus Company : 362 lues, 3 dans la zone, 2 retenues
+- Louis Dreyfus Company : 370 lues, 3 dans la zone, 2 retenues
 - Lesaffre : 185 lues, 21 dans la zone, 3 retenues
 - SGS : 3230 lues, 92 dans la zone, 3 retenues
 - GiveDirectly : 25 lues, 8 dans la zone, 3 retenues
 - Luno : 8 lues, 5 dans la zone, 4 retenues
 - Ozow : 14 lues, 14 dans la zone, 7 retenues
 - Dangote : 180 lues, 124 dans la zone, 49 retenues, 39 au-delà du plafond
+- AGL : 626 lues, 589 dans la zone, 100 retenues, 75 au-delà du plafond
+- CFAO : 339 lues, 261 dans la zone, 34 retenues, 19 au-delà du plafond
+- Perenco : 14 lues, 5 dans la zone, 0 retenues
+- Orange : 95 lues, 95 dans la zone, 28 retenues, 13 au-delà du plafond
+- DHL : 59 lues, 59 dans la zone, 20 retenues, 10 au-delà du plafond
+- VINCI : 5803 lues, 17 dans la zone, 9 retenues
+- Alstom : 32 lues, 32 dans la zone, 18 retenues, 8 au-delà du plafond
+- Reckitt : 7 lues, 5 dans la zone, 4 retenues
+- Bureau Veritas : 599 lues, 2 dans la zone, 0 retenues
+- Kuehne+Nagel : 40 lues, 3 dans la zone, 0 retenues
+- Standard Chartered : 1086 lues, 6 dans la zone, 6 retenues
+- MTN : 21 lues, 21 dans la zone, 14 retenues, 4 au-delà du plafond
+- Airtel Africa : 11 lues, 11 dans la zone, 10 retenues
+- Coris Bank : 8 lues, 8 dans la zone, 4 retenues
+- Vivo Energy : 26 lues, 21 dans la zone, 4 retenues
+- IITA : 34 lues, 34 dans la zone, 13 retenues, 3 au-delà du plafond
+- Djamo : 4 lues, 4 dans la zone, 2 retenues
+- Gozem : 19 lues, 19 dans la zone, 7 retenues
+- Solevo : 12 lues, 11 dans la zone, 5 retenues
+- Enko Education : 36 lues, 26 dans la zone, 9 retenues
+- Lapaire : 26 lues, 25 dans la zone, 4 retenues
+- CrossBoundary : 28 lues, 16 dans la zone, 14 retenues, 4 au-delà du plafond
+- PUR : 7 lues, 3 dans la zone, 1 retenues
+- Thunes : 39 lues, 2 dans la zone, 2 retenues
+- Alan : 117 lues, 3 dans la zone, 0 retenues
 
 ## Ajoutées
-Aucune.
+- AP Creditors Controller (x2) (Fixed Term Contract), **Vivo Energy** (Le Cap, za) [lien](https://apply.workable.com/j/EC4C432E3A)
+- Loyalty Change Lead (12-Month Contract), **Vivo Energy** (Le Cap, za) [lien](https://apply.workable.com/j/168B7A543B)
+- Planning Budgeting & Forecasting Manager, **Vivo Energy** (Le Cap, za) [lien](https://apply.workable.com/j/A322FC43CF)
+- Treasurer & Credit Controller, **Vivo Energy** (Maputo, mz) [lien](https://apply.workable.com/j/6C8FE0A203)
 
 ## Retirées
 Aucune.
@@ -54,8 +82,144 @@ Aucune.
 - AGM, Power Plant, **Dangote** (Mtwara Plant Tanzania, Mtwara Plant Tanz) : intitulé ambigu [lien](https://careers.dangote.com/job/Mtwara-Plant-Tanzania-AGM%2C-Power-Plant-Mtwa/1378743657/)
 - AGM, Mechanical, **Dangote** (Mtwara Plant Tanzania, Mtwara Plant Tanz) : intitulé ambigu [lien](https://careers.dangote.com/job/Mtwara-Plant-Tanzania-AGM%2C-Mechanical-Mtwa/1378743557/)
 - AGM, Instrumentation, **Dangote** (Mtwara Plant Tanzania, Mtwara Plant Tanz) : intitulé ambigu [lien](https://careers.dangote.com/job/Mtwara-Plant-Tanzania-AGM%2C-Instrumentation-Mtwa/1378743457/)
+- Learning Designer, **AGL** (- Rwanda) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-learning-designer-_10805.aspx)
+- Conducteur de chargeuse sur pneus, **AGL** (- Cameroun) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-conducteur-de-chargeuse-sur-pneus-h-f_10790.aspx)
+- OTHER, **AGL** (- Kenya) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-other-m-f_10785.aspx)
+- Electrotechnicien, **AGL** (- Sénégal) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-electrotechnicien_9132.aspx)
+- Insight Sales-Customer Service, **AGL** (- Sénégal) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-insight-sales-customer-service_10766.aspx)
+- Direction travaux maritimes & terrestres, **AGL** (- Guinée) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-direction-travaux-maritimes-terrestres_8105.aspx)
+- Interns - declarants, **AGL** (STAGE ; - Ouganda) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-interns-declarants-m-f_10763.aspx)
+- Cargo Drawer, **AGL** (- Afrique du sud) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-cargo-drawer-m-f_10757.aspx)
+- Assistente administrativo das oficinas, **AGL** (- Mozambique) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-assistente-administrativo-das-oficinas-m-f_10755.aspx)
+- Business development leads, **AGL** (- Ouganda) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-business-development-leads-m-f_10754.aspx)
+- Key account managers, **AGL** (- Ouganda) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-key-account-managers-m-f_10752.aspx)
+- Conducteur reachteaker, **AGL** (- Gabon) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-conducteur-reachteaker-h-f_10747.aspx)
+- Cloud Architect, **AGL** (- Rwanda) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-cloud-architect-m-f_10740.aspx)
+- Expert solution (solex), **AGL** (- Côte d'Ivoire) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-expert-solution-solex-h-f_10732.aspx)
+- Controlador de frota, **AGL** (- Mozambique) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-controlador-de-frota-m-f_10704.aspx)
+- Coordenador técnico de transportes, **AGL** (- Mozambique) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-coordenador-tecnico-de-transportes-m-f_10703.aspx)
+- Operador de Máquinas, **AGL** (- Mozambique) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-operador-de-maquinas-m-f_10687.aspx)
+- Técnico de despachos aduaneiros, **AGL** (- Mozambique) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-tecnico-de-despachos-aduaneiros-m-f_10686.aspx)
+- Electromecanicien, **AGL** (- Guinée) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-electromecanicien-h-f_10683.aspx)
+- Auto Electricians, **AGL** (- Zambie) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-auto-electricians-m-f_10669.aspx)
+- Control Room Operators, **AGL** (- Zambie) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-control-room-operators-m-f_10668.aspx)
+- Tyre Fitters, **AGL** (- Zambie) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-tyre-fitters-m-f_10665.aspx)
+- Oficial Júnior de Vendas, **AGL** (- Mozambique) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-oficial-junior-de-vendas-m-f_10663.aspx)
+- Assistente de Navegação (Back-to-Back), **AGL** (- Mozambique) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-assistente-de-navegacao-back-to-back-m-f_10660.aspx)
+- Agente de Abastecimento de Água, **AGL** (- Mozambique) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-agente-de-abastecimento-de-agua-m-f_10657.aspx)
+- Video Editor, **AGL** (- Rwanda) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-video-editor-m-f_10649.aspx)
+- Superintendant Technique – Réparation navale & MCO, **AGL** (PRESTATAIRE ; - Gabon) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-superintendant-technique-reparation-navale-mco-m-f_10628.aspx)
+- Electromécanicien, **AGL** (KRIBI -) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-electromecanicien-h-f_10621.aspx)
+- Conducteurs Reach Stacker et Empty Handler, **AGL** (- Guinée) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-conducteurs-reach-stacker-et-empty-handler-h-f_10606.aspx)
+- Tresorerie, **AGL** (STAGE ; - Guinée) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-tresorerie-h-f_10570.aspx)
+- Developpeur IT / powerplatform, **AGL** (- Cameroun) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-developpeur-it-powerplatform-h-f_10001.aspx)
+- Control tower commodites export, **AGL** (- Cameroun) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-control-tower-commodites-export-h-f_10549.aspx)
+- Fiscaliste junior, **AGL** (- Cameroun) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-fiscaliste-junior-h-f_10547.aspx)
+- Change relay - drive 2030, **AGL** (- Zambie) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-change-relay-drive-2030-m-f_10534.aspx)
+- Change relay drive 2030, **AGL** (- Sénégal) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-change-relay-drive-2030_10497.aspx)
+- Key user / drive 2030, **AGL** (- Sénégal) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-key-user-drive-2030_10500.aspx)
+- Deployment officers, **AGL** (- Ouganda) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-deployment-officers-m-f_10496.aspx)
+- Crane operators, **AGL** (- Ouganda) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-crane-operators-m-f_10485.aspx)
+- Business development leads, **AGL** (- Ouganda) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-business-development-leads-m-f_10484.aspx)
+- Client operations managers, **AGL** (- Ouganda) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-client-operations-managers-m-f_10483.aspx)
+- Préparateur & analyse, **AGL** (- Gabon) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-preparateur-analyse-h-f_10468.aspx)
+- Alternance administration & facturation clients, **AGL** (ALTERNANCE ; - Gabon) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-alternance-administration-facturation-clients-h-f_10465.aspx)
+- Alternance Contrôle de Gestion, **AGL** (ALTERNANCE ; - Gabon) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-alternance-controle-de-gestion-h-f_10463.aspx)
+- Alternance Comptabilité, **AGL** (ALTERNANCE ; - Gabon) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-alternance-comptabilite-h-f_10462.aspx)
+- Alternant(e) ressources humaines, **AGL** (ALTERNANCE ; - Gabon) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-alternant-e-ressources-humaines-_10461.aspx)
+- Alternant QHSE – Qualité & Amélioration Continue, **AGL** (ALTERNANCE ; - Gabon) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-alternant-qhse-qualite-amelioration-continue-h-f_10460.aspx)
+- Customer service officers, **AGL** (- Ouganda) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-customer-service-officers-m-f_10410.aspx)
+- Declarant-ant, **AGL** (- Kenya) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-declarant-ant-m-f_10409.aspx)
+- Électromécaniciens, **AGL** (Abidjan - Côte d'Ivoire) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-electromecaniciens_10377.aspx)
+- ELECTROMECANICIENS Stagiaires, **AGL** (STAGE ; KRIBI -) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-electromecaniciens-stagiaires-h-f_10278.aspx)
+- Comptabilité, **CFAO** (Pailles, Mauritius) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-comptabilite-h-f_2623.aspx)
+- Caissiere, **CFAO** (Abidjan) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-caissiere-h-f_4450.aspx)
+- Commercial vehicule neuf, **CFAO** (Antananarivo) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-commercial-vehicule-neuf-h-f_4442.aspx)
+- Corporate Planning Co-ordinator, **CFAO** (Lusaka) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-corporate-planning-co-ordinator-m-f_4421.aspx)
+- Product Support, **CFAO** ( ; Réf. : CFAO EQUIPMENT SOUTH AFRICA PR) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-product-support-m-f_4418.aspx)
+- 3X Technicians, **CFAO** (11 Gross Street Tunney Industrial Estate) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-3x-technicians-m-f_4415.aspx)
+- Commercial vehicule neuf equipement, **CFAO** (Antananarivo) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-commercial-vehicule-neuf-equipement-h-f_4405.aspx)
+- Attache (e) commercial (e), **CFAO** (Lomé) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-attache-e-commercial-e-h-f_4399.aspx)
+- Attache commercial - pharmacien, **CFAO** (Lomé) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-attache-commercial-pharmacien-h-f_4400.aspx)
+- Commercial byd, **CFAO** (Abidjan) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-commercial-byd-h-f_3489.aspx)
+- Parts Storeman, **CFAO** (Gqeberha ; Réf. : CFAO EQUIPMENT SOUTH A) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-parts-storeman-m-f_4347.aspx)
+- Parts Counterhand, **CFAO** (KuGompo City ; Réf. : CFAO EQUIPMENT SOU) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-parts-counterhand-m-f_4345.aspx)
+- Parts Picker, **CFAO** (Lusaka) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-parts-picker-m-f_4331.aspx)
+- Business developper motul, **CFAO** (Abidjan) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-business-developper-motul-h-f_4330.aspx)
+- Parts Picker, **CFAO** (Livingstone ; Réf. : CFAO MOBILITY ZAMBI) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-parts-picker-m-f_4328.aspx)
+- Assembler, **CFAO** (Lusaka) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-assembler-m-f_4323.aspx)
+- Offres de recrutement hyper & supermarches, **CFAO** (Autre ; Abidjan) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-offres-de-recrutement-hyper-supermarches-h-f_3720.aspx)
+- Commercial otr, **CFAO** (Abidjan) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-commercial-otr-h-f_4229.aspx)
+- Boucher, **CFAO** (Abidjan) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-boucher-h-f_3187.aspx)
+- Cloud DevOps Solution Expert, **Orange** (HELIOPOLIS, EGYPT) : intitulé ambigu [lien](https://orange.jobs/fr/fr/job/OYVOCZGBICM589129EXTERNALFRFR/)
+- Security & SDWAN Expert, **Orange** (HELIOPOLIS, EGYPT) : intitulé ambigu [lien](https://orange.jobs/fr/fr/job/OYVOCZGBICM588150EXTERNALFRFR/)
+- Identity & Access Management Team, **Orange** (HELIOPOLIS, EGYPT) : intitulé ambigu [lien](https://orange.jobs/fr/fr/job/OYVOCZGBICM589479EXTERNALFRFR/)
+- Cloud Avenue L3 Engineering - Sr, **Orange** (HELIOPOLIS, EGYPT) : intitulé ambigu [lien](https://orange.jobs/fr/fr/job/OYVOCZGBICM589221EXTERNALFRFR/)
+- AIOps Presales Design Support Architect, **Orange** (HELIOPOLIS, EGYPT) : intitulé ambigu [lien](https://orange.jobs/fr/fr/job/OYVOCZGBICM588791EXTERNALFRFR/)
+- UC L3 Tech Expert (Cisco), **Orange** (HELIOPOLIS, EGYPT) : intitulé ambigu [lien](https://orange.jobs/fr/fr/job/OYVOCZGBICM589692EXTERNALFRFR/)
+- IT and Service Architect - Sr, **Orange** (HELIOPOLIS, EGYPT) : intitulé ambigu [lien](https://orange.jobs/fr/fr/job/OYVOCZGBICM585212EXTERNALFRFR/)
+- IT and Service Architect, **Orange** (HELIOPOLIS, EGYPT) : intitulé ambigu [lien](https://orange.jobs/fr/fr/job/OYVOCZGBICM584644EXTERNALFRFR/)
+- UC L3 Tech Expert (Cisco), **Orange** (HELIOPOLIS, EGYPT) : intitulé ambigu [lien](https://orange.jobs/fr/fr/job/OYVOCZGBICM589691EXTERNALFRFR/)
+- Cloud Avenue L3 Engineering - Sr, **Orange** (HELIOPOLIS, EGYPT) : intitulé ambigu [lien](https://orange.jobs/fr/fr/job/OYVOCZGBICM589222EXTERNALFRFR/)
+- Architecte sécurité, **Orange** (ABIDJAN, CÔTE D'IVOIRE) : intitulé ambigu [lien](https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656114EXTERNALFRFR/)
+- Entry Business Support Import/Export, **DHL** (Luanda, Angola) : intitulé ambigu [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV393680ENGLOBALEXTERNAL/)
+- China-Angola Business Development, **DHL** (Luanda, Angola) : intitulé ambigu [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV352816ENGLOBALEXTERNAL/)
+- Learner: Yes4Youth - Kimberly Clark Vulcania X3, **DHL** (Brakpan, South Africa) : intitulé ambigu [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV396126ENGLOBALEXTERNAL/)
+- AR Credit Collector, **DHL** (Addis Ababa, Ethiopia) : intitulé ambigu [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV393833ENGLOBALEXTERNAL/)
+- CFO DGF Angola, **DHL** (Luanda, Angola) : intitulé ambigu [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV398131ENGLOBALEXTERNAL/)
+- Delivery Courier, **DHL** (Cairo, Egypt) : intitulé ambigu [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV393938ENGLOBALEXTERNAL/)
+- Yes 4 Youth Learner - Clairwood, **DHL** (Durban, South Africa) : intitulé ambigu [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV398415ENGLOBALEXTERNAL/)
+- Administração de Vendas, **DHL** (Maputo, Mozambique) : intitulé ambigu [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV366900ENGLOBALEXTERNAL/)
+- Checker: Plumbago Tiger brands, **DHL** (Kempton Park, South Africa) : intitulé ambigu [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV392452ENGLOBALEXTERNAL/)
+- Gerente de Desenvolvimento de Negócios, **DHL** (Luanda, Angola) : intitulé ambigu [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV393690ENGLOBALEXTERNAL/)
+- Learner: Yes4Youth X5, **DHL** (Kempton Park, South Africa) : intitulé ambigu [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV396131ENGLOBALEXTERNAL/)
+- Customer Service Gateway - Backline, **DHL** (Cairo, Egypt) : intitulé ambigu [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV391784ENGLOBALEXTERNAL/)
+- Project Technical Manager_SIG, **Alstom** (Midrand, GP, ZA) : intitulé ambigu [lien](https://jobsearch.alstom.com/job/Midrand-Project-Technical-Manager_SIG-GP/1466376933/)
+- Installation Manager_SIG&COMS + _AFC, **Alstom** (Midrand, GP, ZA) : intitulé ambigu [lien](https://jobsearch.alstom.com/job/Midrand-Installation-Manager_SIG&COMS-%2B-_AFC-GP/1467576333/)
+- SAP Superuser WM/EWM, **Reckitt** (Johannesburg, Gauteng, ZA, N/A) : intitulé ambigu [lien](https://careers.reckitt.com/job/Johannesburg-SAP-Superuser-WMEWM-Gaut-NA/1465361033/)
+- Architect - System and Solution, **MTN** (Cotonou, Littoral (Cotonou), Benin, BJ) : intitulé ambigu [lien](https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8040)
+- New Product Implementation Executive - Smartcash PSB, **Airtel Africa** (Nigeria, NG) : intitulé ambigu [lien](https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/963)
+- Caissiers, **Coris Bank** (Burkina Faso, BF) : intitulé ambigu [lien](https://ekhw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397)
+- Dispatcher, **Vivo Energy** (Antananarivo, MG) : intitulé ambigu [lien](https://apply.workable.com/j/6EA254D8D8)
+- Young Talent Program, **Vivo Energy** (Kigali, RW) : intitulé ambigu [lien](https://apply.workable.com/j/AAD436AD67)
+- 6 Call in Drivers, **IITA** (Kampala, UG) : intitulé ambigu [lien](https://apply.workable.com/j/DE485CFB35)
+- Call for Expression of Interest (EOI) - Consulting Firm for Youth Agribusiness, **IITA** (Kibuye, RW) : intitulé ambigu [lien](https://apply.workable.com/j/9A8AE42B3A)
+- Candidature spontanée, **Gozem** (Lomé, TG ; Cotonou, BJ ; Douala, CM ; Li) : intitulé ambigu [lien](https://gozem.breezy.hr/p/d8fbe0000b50-candidature-spontanee)
+- Grade 10 - 12 English and Life Orientation, **Enko Education** (Randburg, Johannesburg, South Africa) : intitulé ambigu [lien](https://enkoeducation.applytojob.com/apply/cUZpyGlw6l/Grade-10-12-English-And-Life-Orientation)
+- Grade 10 - 12 History Teacher, **Enko Education** (Randburg, Johannesburg, South Africa) : intitulé ambigu [lien](https://enkoeducation.applytojob.com/apply/fFdpq5h5kX/Grade-10-12-History-Teacher)
+- Grade 10 - 12 Mathematical Literacy Teacher, **Enko Education** (Randburg, Johannesburg, South Africa) : intitulé ambigu [lien](https://enkoeducation.applytojob.com/apply/xLv9aX6yLR/Grade-10-12-Mathematical-Literacy-Teacher)
+- Grade 10 - 12 Physics Teacher, **Enko Education** (Randburg, Johannesburg, South Africa) : intitulé ambigu [lien](https://enkoeducation.applytojob.com/apply/hWTVR2F6y3/Grade-10-12-Physics-Teacher)
+- Afrikaans Teacher - Grade 8 - 10 - Maternity Cover, **Enko Education** (Randburg, Johannesburg, South Africa) : intitulé ambigu [lien](https://enkoeducation.applytojob.com/apply/4VBx1GDsnw/Afrikaans-Teacher-Grade-8-10-Maternity-Cover)
+- Freelance Cambridge Speaking Examiner, **Enko Education** (Lomé, Togo) : intitulé ambigu [lien](https://enkoeducation.applytojob.com/apply/xJIOlDtAut/Freelance-Cambridge-Speaking-Examiner)
+- Bibliothécaire- Enko Ouaga, **Enko Education** (Ouagadougou, Ouagadougou, Burkina Faso) : intitulé ambigu [lien](https://enkoeducation.applytojob.com/apply/7KcuZTNPYU/Bibliothcaire-Enko-Ouaga)
+- Enseignant bilingue Primaire - Enko Ouaga, **Enko Education** (Ouagadougou, Ouagadougou, Burkina Faso) : intitulé ambigu [lien](https://enkoeducation.applytojob.com/apply/FVUr5DvI6t/Enseignant-Bilingue-Primaire-Enko-Ouaga)
+- Enseignant d'Économie – Programme du Diplôme de l'IB, **Enko Education** (Ouagadougou, Burkina Faso) : intitulé ambigu [lien](https://enkoeducation.applytojob.com/apply/L9SQcVSIvM/Enseignant-Dconomie-Programme-Du-Diplme-De-LIB)
+- Enseignant(e) en Systèmes Environnementaux et Sociétés - ESS, **Enko Education** (Zogona, Kadiogo, Burkina Faso) : intitulé ambigu [lien](https://enkoeducation.applytojob.com/apply/tZsd1NoMTw/Enseignante-En-Systmes-Environnementaux-Et-Socits-ESS)
+- Computer Science & Technology Teacher, **Enko Education** (Ouagadougou, Burkina Faso) : intitulé ambigu [lien](https://enkoeducation.applytojob.com/apply/jHVuXg2JWE/Computer-Science-Technology-Teacher)
+- Admissions Telemarketer, **Enko Education** (Lusaka, Lusaka, Zambia) : intitulé ambigu [lien](https://enkoeducation.applytojob.com/apply/HpoBky1Rkw/Admissions-Telemarketer)
+- Upper Primary School Teacher, **Enko Education** (Lusaka, Lusaka, Zambia) : intitulé ambigu [lien](https://enkoeducation.applytojob.com/apply/QPT3r6z6ba/Upper-Primary-School-Teacher)
+- Commercial (e) - Badalabougou (Bamako)-MALI, **Lapaire** (Bamako, Badalabougou, Mali) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/Eqqe1csq5f/Commercial-e--Badalabougou-BamakoMALI)
+- Commercial (e) - Sebenikro (Bamako)-MALI, **Lapaire** (Bamako, Sebenikro, Mali) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/r3yxSHo029/Commercial-e--Sebenikro-BamakoMALI)
+- Commercial (e) Externe - Agnibilékro (Côte d'Ivoire), **Lapaire** (Agnibilékro, Agnibilékro, Côte d'Ivoire) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/fgVVF0Iuw0/Commercial-e-Externe-Agnibilkro-Cte-DIvoire)
+- Commercial (e) - Parakou, Bénin, **Lapaire** (Parakou, Parakou, Benin) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/ybYg4y3EO6/Commercial-e--Parakou-Bnin)
+- Commercial (e) - Totsi(Lomé), Togo, **Lapaire** (Lomé, Totsi, Togo) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/4UM5TTGbto/Commercial-e--TotsiLom-Togo)
+- Commercial (e) Externe - Treichville Arras, Abidjan, **Lapaire** (Abidjan, Treichville Arras, Côte d'Ivoir) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/ui1gz3gvIv/Commercial-e-Externe-Treichville-Arras-Abidjan)
+- Opticien(ne) - Bamako, Mali, **Lapaire** (Bamako, Bamako, Mali) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/diPq6uO4b5/Opticienne-Bamako-Mali)
+- Commercial (e) Externe - Abobo Samaké, Abidjan, **Lapaire** (Abobo Samaké, Abobo Samaké, Côte d'Ivoir) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/D3doF9WXu4/Commercial-e-Externe-Abobo-Samak-Abidjan)
+- Commercial (e) Externe - Divo (Côte d'Ivoire), **Lapaire** (Divo, Divo, Côte d'Ivoire) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/vxrU3H9GXH/Commercial-e-Externe-Divo-Cte-DIvoire)
+- Livreur - Abidjan, Côte d'Ivoire, **Lapaire** (Abidjan, Abidjan, Côte d'Ivoire) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/bkv82GG171/Livreur-Abidjan-Cte-DIvoire)
+- Commercial(e) - Kinshasa, RD Congo, **Lapaire** (Kinshasa, RDC, Kinshasa, Congo, The Demo) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/p799oUTSom/Commerciale-Kinshasa-RD-Congo)
+- Optometrist or Ophthalmic Clinical Office, **Lapaire** (Kampala, Uganda) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/yyJGaLESIU/Optometrist-Or-Ophthalmic-Clinical-Office)
+- Opticien(ne) - Cote d'Ivoire, **Lapaire** (Abidjan, Côte d'Ivoire) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/dLUQlsa1SI/Opticienne-Cote-DIvoire)
+- Opticien(ne) -Conakry, Guinée, **Lapaire** (conakry, Conakry, Mali) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/C1dZQ6300C/Opticienne-Conakry-Guine)
+- Opticien(ne) -Conakry, Guinée, **Lapaire** (Conakry, Conakry, Guinea) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/Zd2XlneM0m/Opticienne-Conakry-Guine)
+- Opticien(ne) - Kinshasa, Congo RDC, **Lapaire** (Brazzaville, Brazzaville, Congo) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/vcE8vWKq0j/Opticienne-Kinshasa-Congo-RDC)
+- Opticien(ne) - Douala, Cameroun, **Lapaire** (Douala, Douala, Cameroon) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/ISKYb13EhH/Opticienne-Douala-Cameroun)
+- Investment Professional - Anglophone West Africa - DFI, **CrossBoundary** (Lagos, Nigeria) : intitulé ambigu [lien](https://crossboundary.applytojob.com/apply/HFvHU3UfRw/Investment-Professional-Anglophone-West-Africa-DFI)
+- Account Executive 🇸🇳 / 🇨🇮, **Alan** (Abidjan, Ivory Coast) : intitulé ambigu [lien](https://jobs.ashbyhq.com/alan/187b69ce-0e31-4eac-90b4-3a68a27d4b5e)
+- Operations Expert 🇨🇮, **Alan** (Abidjan, Ivory Coast) : intitulé ambigu [lien](https://jobs.ashbyhq.com/alan/041044c0-225c-4a6a-a34a-c8b362071aa5)
 
 ## Écartées
-- poste hors cible : 366
-- trop ancienne : 231
+- trop ancienne : 735
+- poste hors cible : 696
 - réservée aux nationaux : 18

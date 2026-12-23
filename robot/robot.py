@@ -10,21 +10,21 @@ PLAFOND, AGE_MAX, AGE_MANUEL, SEUIL_CHUTE, JOURS_GEL = 10, 90, 45, .30, 3
 
 PAYS = {  # code : (ISO3, motif de noms et villes)
  'ci': ('CIV', "ivoire|ivory coast|abidjan|yamoussoukro|bouak[eé]|san[- ]p[eé]dro"), 'sn': ('SEN', 's[eé]n[eé]gal|dakar|thi[eè]s|diogo'), 'bj': ('BEN', r'b[eé]nin(?! city)|cotonou|parakou'),
- 'cm': ('CMR', 'camero(?:on|un)|cameroun|douala|yaound'), 'tg': ('TGO', r'\btogo\b|lom[eé]\b'), 'ml': ('MLI', r'\bmali\b|bamako'), 'bf': ('BFA', 'burkina|ouagadougou'),
+ 'cm': ('CMR', 'camero(?:on|un)|cameroun|douala|yaound|kribi'), 'tg': ('TGO', r'\btogo\b|lom[eé]\b'), 'ml': ('MLI', r'\bmali\b|bamako'), 'bf': ('BFA', 'burkina|ouagadougou'),
  'ne': ('NER', r'\bniger\b|niamey'), 'gn': ('GIN', r'(?<!papua new )(?<!equatorial )guin[eé]e?a?\b(?![- ]bissau)|conakry'), 'ga': ('GAB', r'\bgabon\b|libreville|port-gentil'),
- 'cd': ('COD', r'\brdc\b|\bdrc\b|d[eé]mocratique du congo|democratic republic|dr congo|kinshasa|lubumbashi|kolwezi|goma'), 'cg': ('COG', r'(?<!du )(?<!dr )(?<!the )\bcongo\b(?!,? (?:the )?democratic)|brazzaville|pointe[- ]noire'),
- 'mg': ('MDG', 'madagascar|antananarivo|tamatave|toamasina'), 'km': ('COM', r'\bcomor(?:es|os)\b|moroni'), 'dj': ('DJI', 'djibouti'), 'td': ('TCD', r'\btchad\b|\bchad\b|ndjamena'), 'cf': ('CAF', 'centrafrique|central african'),
+ 'cd': ('COD', r'\brdc\b|\bdrc\b|d[eé]mocratique du congo|democratic republic|dr congo|kinshasa|lubumbashi|kolwezi|\bgoma\b'), 'cg': ('COG', r'(?<!mocratique )(?<!mocratique du )r[eé]publique du congo|(?<!du )(?<!dr )(?<!the )\bcongo\b(?!,? (?:the )?democratic)|brazzaville|pointe[- ]noire'),
+ 'mg': ('MDG', 'madagascar|antananarivo|tamatave|toamasina'), 'km': ('COM', r'\bcomor(?:es|os)\b|moroni'), 'dj': ('DJI', 'djibouti'), 'td': ('TCD', r'\btchad\b|\bchad\b|n.?djam[eé]na'), 'cf': ('CAF', 'centrafrique|central african'),
  'bi': ('BDI', 'burundi|bujumbura|muramvya'), 'rw': ('RWA', 'rwanda|kigali'), 'ng': ('NGA', r'nigeria|\blagos\b|abuja|port harcourt|obajana'), 'gh': ('GHA', r'\bghana\b|accra|kumasi'),
- 'ke': ('KEN', r'\bkenya\b|nairobi|mombasa'), 'ug': ('UGA', 'uganda|kampala|jinja'), 'tz': ('TZA', 'tanzania|dar es salaam|zanzibar'), 'et': ('ETH', 'ethiopia|addis'),
- 'eg': ('EGY', r'\begypt\b|\bcairo\b|giza|alexandria, eg'), 'za': ('ZAF', 'south africa|johannesburg|cape town|durban|pretoria'), 'mz': ('MOZ', 'mozambique|maputo'), 'zm': ('ZMB', 'zambia|lusaka'),
- 'mw': ('MWI', 'malawi|lilongwe'), 'zw': ('ZWE', 'zimbabwe|harare'), 'ao': ('AGO', r'\bangola\b|luanda'), 'bw': ('BWA', 'botswana|gaborone'), 'na': ('NAM', 'namibia|windhoek'),
- 'sl': ('SLE', 'sierra leone|freetown'), 'lr': ('LBR', 'liberia|monrovia'), 'gm': ('GMB', r'gambia\b|banjul'), 'mu': ('MUS', 'mauritius|maurice|ebene'), 'ss': ('SSD', 'south sudan|juba'), 'so': ('SOM', 'somalia|mogadishu'), 'cv': ('CPV', 'cabo verde|cap-vert')}
+ 'ke': ('KEN', r'\bkenya\b|nairobi|mombasa'), 'ug': ('UGA', 'uganda|ouganda|kampala|jinja'), 'tz': ('TZA', 'tanzani[ae]|dar es salaam|zanzibar'), 'et': ('ETH', '[eé]thiopi[ae]|addis'),
+ 'eg': ('EGY', r'\b[eé]gypt[e]?\b|\bcairo\b|giza|alexandria, eg'), 'za': ('ZAF', 'south africa|afrique du sud|johannesburg|cape town|durban|pretoria'), 'mz': ('MOZ', 'mozambique|maputo'), 'zm': ('ZMB', 'zambi[ae]|lusaka'),
+ 'mw': ('MWI', 'malawi|lilongwe'), 'zw': ('ZWE', 'zimbabwe|harare'), 'ao': ('AGO', r'\bangola\b|luanda'), 'bw': ('BWA', 'botswana|gaborone'), 'na': ('NAM', 'namibi[ae]|windhoek'),
+ 'sl': ('SLE', 'sierra leone|freetown'), 'lr': ('LBR', 'liberia|monrovia'), 'gm': ('GMB', r'gambia\b|banjul'), 'mu': ('MUS', r'mauritius|(?<!saint[- ])\bmaurice\b|ebene'), 'ss': ('SSD', 'south sudan|juba'), 'so': ('SOM', 'somalia|mogadishu'), 'cv': ('CPV', 'cabo verde|cap-vert')}
 MOTIF = {k: re.compile(v[1], re.I) for k, v in PAYS.items()}; ISO3 = {v[0]: k for k, v in PAYS.items()}
 FRANCO = set('ci sn bj cm tg ml bf ne gn ga cd cg mg km dj td cf bi'.split())
 
 NON = re.compile(r"\b(?:stock (?:controller|clerk)|field (?:officer|sales|operations?|agent|force)|oficial de campo|officier de terrain|team leader|technicien(?:ne)?|technician|operator|op[eé]rateur|operatrice|driver|chauffeur|cashier|caissi|cleaner|waiter|waitress|serveu|commis|chef de (?:partie|rang)|barista|receptionist|r[eé]ceptionnist|attendant|guest|housekeep|steward|security (?:guard|officer|agent)|guard|gardien|vigile|nurse|infirmi|sales (?:agent|rep|executive|associate)|direct sales|agent|commerciaux? terrain|t[eé]l[eé]vend|telesales|customer (?:service|support|care|experience) (?:agent|rep|associate|officer)|assistante?|clerk|inspector|sampler|cook|cuisini|chef|bartender|barman|plumb|plomb|electric(?:ian|al)|[eé]lectricien|mechanic|m[eé]canicien|spa|therapist|intern|internship|stage|stagiaire|alternan|trainee|coordinat(?:or|eur|rice)|demi|front (?:desk|office)|reservations?|laborator|laboratory|laborantin|welder|soudeur|fitter|supervis(?:or|eur)|warehouse|magasinier|laundry|bellm|porter|butcher|engineer|ing[eé]nieur|developer|d[eé]veloppeu|software|night|kitchen|banquet|volunteer|b[eé]n[eé]vole|enqu[eê]teu|enumerator|animat(?:eur|rice)|superviseuse|housekeeping|artisan|apprenti\w*|runner|server|butler|sommelier|painter|commi|housekeeper|th[eé]rapeute|motorista|millwright|hygienist|formateur|r[eé]alisateur|recruiter|paralegal|representative|administrators?|admin|client support|(?:restaurant|duty|retail|site|store|shift|bar|outlet) manager|administrative officer|administration control officer|(?:cash|inventory|licen[cs]e|service support|relationship|safety|control) officer|field auditor|nest lead|fulfil\w*|maintenance|automation|technical support|talent community|express interest|agronomist|mineralogist|forwarder|storekeeper|cost? control(?:ler)?|secr[eé]taire|secretary)\b", re.I)
 OUI = re.compile(r"\b(?:manager|director|directeur|directrice|head|lead|leader|chief|principal|senior|associate|associ[eé]e?|analyste?|specialist|sp[eé]cialiste|counsel|legal|juri\w+|finance|financ\w+|strateg\w+|strat[eé]gi\w+|product owner|partner|officer|consultante?|responsable|charg[eé]e?|auditor|auditeur|auditrice|accountant|comptable|controller|contr[oô]leu\w+|compliance|conformit[eé]|risk|risque|marketing|graduate|dipl[oô]m[eé]s|economist|[eé]conomiste|advisor|conseiller|gestionnaire|planner|business developer|chef de (?:projet|produit|mission|service|d[eé]partement)|daf|drh|dsi|banker)\b", re.I)
-LOCAL = re.compile(r"only open to (?:citizens|nationals)|(?:nationals?|citizens?) only|open to (?:\w+ ){1,3}nationals only|r[eé]serv[eé]e? aux (?:nationaux|ressortissants)|nationalit[eé] \w+ (?:exig|requis|obligatoire)|must be an? (?:\w+ ){1,2}(?:national|citizen)\b", re.I)
+LOCAL = re.compile(r"only open to (?:citizens|nationals)|(?:nationals?|citizens?) only|open to (?:\w+ ){1,3}nationals only|r[eé]serv[eé]e? aux (?:nationaux|ressortissants)|nationalit[eé] \w+ (?:exig|requis|obligatoire)|[eê]tre de nationalit[eé] \w+|must be an? (?:\w+ ){1,2}(?:national|citizen)\b", re.I)
 DOUTE = re.compile(r"local (?:recruitment|hire|appointment)|recrutement local|currently based in|must (?:already )?(?:be based|reside) in|r[eé]sider d[eé]j[aà]", re.I)
 METIERS = [('Direction générale', r'^general manager|country (?:director|manager)|directeur g[eé]n[eé]ral|directeur pays|director of country|managing director|program director|chief of staff|hotel manager'),
  ('Commercial et marketing', r'account manager|key account'), ('Ressources humaines', r'\bhr\b|\brh\b|drh|human|humaines|people|talent|recrut|recruit|compensation|p&c|formation'),
@@ -37,6 +37,7 @@ METIERS = [('Direction générale', r'^general manager|country (?:director|manag
 
 def cle(u):
     p = urllib.parse.urlsplit(u); gh = re.search(r'gh_jid=(\d+)', p.query)
+    if re.search(r'(?:breezy\.hr|workable\.com|applytojob\.com|recruitee\.com)$', p.netloc): return p.netloc + '|' + p.path.rstrip('/').lower()  # identifiants non numériques
     n = [gh[1]] if gh else re.findall(r'[0-9a-f]{8}-[0-9a-f-]{27}|\d{3,}', p.path)
     return '.'.join(p.netloc.split('.')[-2:]) + '|' + (n[-1] if n else p.path.rstrip('/').lower())
 
@@ -65,19 +66,35 @@ def ville(lieu, codes):
         return ''
     connue = re.search(GRANDES, lieu, re.I)
     if connue: return VILLES.get(connue[0].title(), connue[0].title())
-    v = re.split(r'[,;(]', lieu)[0].strip()
+    v = re.split(r'[,;(]', lieu)[0].strip(' -')
+    if v.isupper(): v = v.title()
     if not v or re.search(r'\d|remote|flexible|multiple|head office|\bhq\b|plant', v, re.I) or len(v) > 28 or re.fullmatch(r'[A-Z]{2,3}', v):
         return ''
-    if re.search(r'^(?:c[oô]te|ivory|s[eé]n|b[eé]nin$|camero|togo$|mali$|burkina|niger|ghana|kenya|rwanda|uganda|tanzania|ethiopia|egypt|south afr|gabon$|madag|democratic|drc|rdc|malawi$|mozamb|zambi[ae])', v, re.I):
+    if re.search(r'^(?:c[oô]te|ivory|s[eé]n|b[eé]nin$|camero|togo$|mali$|burkina|niger|ghana|kenya|rwanda|uganda|tanzania|ethiopia|egypt|south afr|gabon$|madag|tchad$|chad$|guin|congo|angola$|namib|burundi$|democratic|drc|rdc|malawi$|mozamb|zambi[ae])', v, re.I):
         return ''
     return VILLES.get(v, v)
 
 
+# intitulés tout en majuscules, souvent sans accents
+FRANCAIS = re.compile(r"\b(?:de|des|du|et|la|le|charg|responsable|contr[oô]leur|directeur|delegue|comptable|adjoint)", re.I)
+ACCENTS = [(r'(?i:charge)(?=(?:\(e\))? (?:d|s|p|c|g|m|hse|o))', 'chargé'), ('developpement', 'développement'), ('deploiement', 'déploiement'), ('(?i:controleur)', 'contrôleur'),
+ ('(?i:delegue)', 'délégué'), ('conformite', 'conformité'), ('ethique', 'éthique'), ('qualite', 'qualité'), ('securite', 'sécurité'), ('surete', 'sûreté'), ('operation', 'opération'), ('aerien', 'aérien'),
+ ('pieces', 'pièces'), ('strategi', 'stratégi'), ('general', 'général'), ('regional', 'régional'), ('tresorerie', 'trésorerie'), ('impl[ée]mantation', 'implémentation'), ('donnees', 'données')]
+
+
 def titre(t):
     t = re.sub(r"\s*[-–]?\s*Jumia\s*[-–]?\s*\(?\s*Full Time\s*\)?|\s*\(?(?:Fixed-Term|full[- ]time|H/F|F/H|M/F|H/F/X)\)?|\s*[-–]\s*Full Time", '', t, flags=re.I)
+    t = re.sub(r'^\w+\s*\(\d+\)\s*', '', t); t = re.sub(r'(?:\s*\(?\b[FH]/[FH]\b\)?)+$', '', t)
     t = re.sub(r'^[\d/-]+/?\s*GD-\w+/\s*|^SN - ', '', t); t = re.sub(r'\(e\)', '(e)', t)
     t = re.sub(r'\s+', ' ', t).strip(' -–')
-    return t.capitalize() if t.isupper() and len(t) > 6 else t
+    t = re.sub(r'(?i)(charg[eé]) \(e\)', r'\1(e)', t)
+    t = re.sub(r'(?<=[a-z])\.[A-Z][\w &-]+$', '', t)  # service répété après un point
+    if not re.sub(r'\(e\)', '', t).isupper() or len(t) <= 6: return t
+    t = t.capitalize()
+    if FRANCAIS.search(t):
+        for sans, avec in ACCENTS: t = re.sub(rf'\b{sans}', avec, t)
+        t = t[0].upper() + t[1:]
+    return re.sub(r'\b(?:ia|rh|it|hse|ai|kyc|aml|vip|bi|erp|b2b|qhse|pme)\b', lambda m: m[0].upper(), t)
 
 
 def annees(txt):
@@ -109,7 +126,10 @@ def juge(o, auj):
 
 def lire_source(s):
     try:
-        return s, L.LECTEURS[s['type']](s), ''
+        l = L.LECTEURS[s['type']](s)
+        for o in l:  # filiale nommée d'après son pays, quand le lieu ne suffit pas
+            if o.get('entite') and not pays(o['lieu']) and pays(o['entite']): o['lieu'] += ' ; ' + o['entite']
+        return s, l, ''
     except Exception as e:
         return s, None, f'{type(e).__name__} : {str(e)[:90]}'
 
@@ -118,10 +138,14 @@ def lire_detail(o):
     if o['texte'] or not o.get('detail'): return o
     try:
         t = L.lire(o['detail'], essais=2)
-        if t.lstrip().startswith('<'):
+        fj = L.fiche_json(t)
+        if fj.get('description'): t = fj['description']
+        elif t.lstrip().startswith('<'):
             t = re.sub(r'(?s)<(script|style)[^>]*>.*?</\1>', ' ', t); i = max(t.find('class="jobdescription'), t.find('itemprop="description'))
             t = t[i:i + 40000] if i > 0 else t
-        o['texte'] = L.brut(t)
+        t = L.brut(t); i = t.find('Description du poste') if 'talent-soft' in o['detail'] else -1
+        o['texte'] = t[i:] if i > 0 else t
+        if not o['limite'] and fj.get('validThrough'): o['limite'] = L.jour(fj['validThrough'])
     except Exception:
         pass
     return o

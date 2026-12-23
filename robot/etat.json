@@ -3115,7 +3115,7 @@
 "u": "https://jobs.cmacgm-group.com/job/Detention-and-Demurrage-Specialist-Region-Africa/593561-en_GB/",
 "g": "e"
 },
-"manque": 1,
+"manque": 0,
 "depuis": "2026-12-23"
 },
 "cmacgm-group.com|595802": {
@@ -5979,11 +5979,5589 @@
 },
 "manque": 0,
 "depuis": "2026-12-23"
+},
+"csod.com|6088": {
+"source": "AXIAN Group",
+"r": {
+"t": "Internal Audit Manager",
+"e": "AXIAN Group",
+"v": "",
+"c": [
+"tz"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6088?c=axian-group",
+"l": "2026-12-29"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10804": {
+"source": "AGL",
+"r": {
+"t": "Corridor Accounts Payable Controller",
+"e": "AGL",
+"v": "Afrique du sud",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-corridor-accounts-payable-controller-m-f_10804.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10801": {
+"source": "AGL",
+"r": {
+"t": "Payroll Officer - SAREG",
+"e": "AGL",
+"v": "Afrique du sud",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-payroll-officer-sareg-m-f_10801.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10797": {
+"source": "AGL",
+"r": {
+"t": "Responsable IA",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-ia_10797.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10796": {
+"source": "AGL",
+"r": {
+"t": "Human Resource Officer",
+"e": "AGL",
+"v": "",
+"c": [
+"na"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-human-resource-officer-m-f_10796.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10791": {
+"source": "AGL",
+"r": {
+"t": "Responsable commercial aérien – import, export & express",
+"e": "AGL",
+"v": "",
+"c": [
+"cm"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-commercial-aerien-import-export-express-h-f_10791.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10788": {
+"source": "AGL",
+"r": {
+"t": "Border Controller",
+"e": "AGL",
+"v": "",
+"c": [
+"na"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-border-controller-m-f_10788.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10778": {
+"source": "AGL",
+"r": {
+"t": "Chargé(e) de développement produit IA",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-e-de-developpement-produit-ia_10778.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10779": {
+"source": "AGL",
+"r": {
+"t": "Chargé(e) d'implémentation data / control room",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-e-d-implemantation-data-control-room_10779.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10777": {
+"source": "AGL",
+"r": {
+"t": "Chargé de déploiement/ support data & IA",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-de-deploiement-support-data-ia_10777.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10783": {
+"source": "AGL",
+"r": {
+"t": "Dispatch Controller",
+"e": "AGL",
+"v": "",
+"c": [
+"na"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-dispatch-controller-m-f_10783.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10770": {
+"source": "AGL",
+"r": {
+"t": "Legal Counsel - Namibia",
+"e": "AGL",
+"v": "",
+"c": [
+"na"
+],
+"f": "Juridique et conformité",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-legal-counsel-namibia-m-f_10770.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10768": {
+"source": "AGL",
+"r": {
+"t": "Corporate Affairs & National Content Manager",
+"e": "AGL",
+"v": "",
+"c": [
+"na"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-corporate-affairs-national-content-manager-m-f_10768.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10764": {
+"source": "AGL",
+"r": {
+"t": "Credit Controller",
+"e": "AGL",
+"v": "Éthiopie",
+"c": [
+"et"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-11",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-credit-controller-m-f_10764.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10761": {
+"source": "AGL",
+"r": {
+"t": "Chargé de communication",
+"e": "AGL",
+"v": "",
+"c": [
+"ga"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-12-10",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-de-communication-h-f_10761.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10760": {
+"source": "AGL",
+"r": {
+"t": "Délégué conformité",
+"e": "AGL",
+"v": "",
+"c": [
+"ga"
+],
+"f": "Juridique et conformité",
+"n": "j",
+"d": "2026-12-10",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-delegue-conformite-h-f_10760.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|9537": {
+"source": "AGL",
+"r": {
+"t": "Responsable opérations transit opérationnel",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-10",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-operations-transit-operationnel_9537.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10758": {
+"source": "AGL",
+"r": {
+"t": "Declaration officer - oil & gas",
+"e": "AGL",
+"v": "Ouganda",
+"c": [
+"ug"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-10",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-declaration-officer-oil-gas-m-f_10758.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10751": {
+"source": "AGL",
+"r": {
+"t": "Solutions Design Analyst",
+"e": "AGL",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-10",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-solutions-design-analyst-m-f_10751.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10741": {
+"source": "AGL",
+"r": {
+"t": "Training Project Manager",
+"e": "AGL",
+"v": "",
+"c": [
+"rw"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-07",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-training-project-manager-_10741.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10739": {
+"source": "AGL",
+"r": {
+"t": "Client operations manager - export",
+"e": "AGL",
+"v": "Tanzanie",
+"c": [
+"tz"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-07",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-client-operations-manager-export-m-f_10739.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|9257": {
+"source": "AGL",
+"r": {
+"t": "Manager Solutions Logistiques",
+"e": "AGL",
+"v": "",
+"c": [
+"gn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-04",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-manager-solutions-logistiques-h-f_9257.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|9828": {
+"source": "AGL",
+"r": {
+"t": "Customer Operations Manager - Maritime",
+"e": "AGL",
+"v": "",
+"c": [
+"gn"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-04",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-customer-operations-manager-maritime-h-f_9828.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10734": {
+"source": "AGL",
+"r": {
+"t": "Chargé de support applicatif",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-04",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-de-support-applicatif-h-f_10734.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10733": {
+"source": "AGL",
+"r": {
+"t": "Billing/invoicing officer",
+"e": "AGL",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-04",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-billing-invoicing-officer-m-f_10733.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10723": {
+"source": "AGL",
+"r": {
+"t": "Chargé(e) de Développement RH",
+"e": "AGL",
+"v": "",
+"c": [
+"td"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-12-16",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-e-de-developpement-rh-h-f_10723.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10727": {
+"source": "AGL",
+"r": {
+"t": "Responsable des opérations et gestion projets sûreté",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-08",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-des-operations-et-gestion-projets-surete_10727.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10730": {
+"source": "AGL",
+"r": {
+"t": "Contrôleur de gestion",
+"e": "AGL",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-03",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi--controleur-de-gestion-h-f_10730.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10728": {
+"source": "AGL",
+"r": {
+"t": "P2P Support Officer",
+"e": "AGL",
+"v": "",
+"c": [
+"rw"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-03",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-p2p-support-officer-m-f_10728.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10724": {
+"source": "AGL",
+"r": {
+"t": "Chargé pricing aérien",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-03",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-pricing-aerien_10724.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10722": {
+"source": "AGL",
+"r": {
+"t": "Responsable Service Clients",
+"e": "AGL",
+"v": "",
+"c": [
+"ga"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-03",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-service-clients-h-f_10722.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10652": {
+"source": "AGL",
+"r": {
+"t": "Comptable Trésorerie",
+"e": "AGL",
+"v": "",
+"c": [
+"sn"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-comptable-tresorerie_10652.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10717": {
+"source": "AGL",
+"r": {
+"t": "OBE On-truck Controller",
+"e": "AGL",
+"v": "Afrique du sud",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-02",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-obe-on-truck-controller-m-f_10717.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10716": {
+"source": "AGL",
+"r": {
+"t": "Junior financial controller",
+"e": "AGL",
+"v": "Afrique du sud",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-01",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-junior-financial-controller-m-f_10716.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10709": {
+"source": "AGL",
+"r": {
+"t": "Responsable change & développement des talents",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-12-03",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-change-developpement-des-talents_10709.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10708": {
+"source": "AGL",
+"r": {
+"t": "Chargé(e) de Support NEOFI / Connectivité Bancaire",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-27",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-e-de-support-neofi-connectivite-bancaire-h-f-h-f_10708.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10701": {
+"source": "AGL",
+"r": {
+"t": "Chargé HSE oil &gas",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-08",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-hse-oil-gas_10701.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10705": {
+"source": "AGL",
+"r": {
+"t": "Oficial de saúde, segurança, higiene e ambiente (QHSE officer)",
+"e": "AGL",
+"v": "",
+"c": [
+"mz"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-11-27",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-oficial-de-saude-seguranca-higiene-e-ambiente-qhse-officer-m-f_10705.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10692": {
+"source": "AGL",
+"r": {
+"t": "Senior Business Development Manager",
+"e": "AGL",
+"v": "Acra - Ghana",
+"c": [
+"gh"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-senior-business-development-manager-h-f_10692.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10691": {
+"source": "AGL",
+"r": {
+"t": "Chargé(e) des opérations",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-03",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-e-des-operations-_10691.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10690": {
+"source": "AGL",
+"r": {
+"t": "Regional vertical manager (rvm) aid & & relief healthcare - west & central africa",
+"e": "AGL",
+"v": "",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-25",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-regional-vertical-manager-rvm-aid-relief-healthcare-west-central-africa_10690.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10688": {
+"source": "AGL",
+"r": {
+"t": "Délégué conformité / éthique pays",
+"e": "AGL",
+"v": "",
+"c": [
+"ga"
+],
+"f": "Juridique et conformité",
+"n": "j",
+"d": "2026-12-01",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-delegue-conformite-ethique-pays-h-f_10688.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10678": {
+"source": "AGL",
+"r": {
+"t": "Head of accounts payables-nbo",
+"e": "AGL",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-11-24",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-head-of-accounts-payables-nbo-m-f_10678.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10677": {
+"source": "AGL",
+"r": {
+"t": "Materials Manager",
+"e": "AGL",
+"v": "",
+"c": [
+"zm"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-23",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-materials-manager-m-f_10677.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10659": {
+"source": "AGL",
+"r": {
+"t": "Design solutions analyst",
+"e": "AGL",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-15",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-design-solutions-analyst-m-f_10659.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|9497": {
+"source": "AGL",
+"r": {
+"t": "Contrôleur de Gestion",
+"e": "AGL",
+"v": "",
+"c": [
+"sn"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-11-19",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-controleur-de-gestion_9497.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10653": {
+"source": "AGL",
+"r": {
+"t": "Gestionnaire Marrins",
+"e": "AGL",
+"v": "",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-19",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-gestionnaire-marrins_10653.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10651": {
+"source": "AGL",
+"r": {
+"t": "Juriste contrat senior",
+"e": "AGL",
+"v": "",
+"c": [
+"cm"
+],
+"f": "Juridique et conformité",
+"n": "j",
+"d": "2026-11-19",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-juriste-contrat-senior-h-f_10651.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10648": {
+"source": "AGL",
+"r": {
+"t": "Implementation Project Leader",
+"e": "AGL",
+"v": "Afrique du sud",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-11-19",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-implementation-project-leader_10648.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10647": {
+"source": "AGL",
+"r": {
+"t": "Implementation Project Leader",
+"e": "AGL",
+"v": "Afrique du sud",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-11-19",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-implementation-project-leader-m-f_10647.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10598": {
+"source": "AGL",
+"r": {
+"t": "Industries Projects Manager - Mining",
+"e": "AGL",
+"v": "Liberia",
+"c": [
+"lr"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-11",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-industries-projects-manager-mining-h-f_10598.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10645": {
+"source": "AGL",
+"r": {
+"t": "DRIVE Deployment Project Leader",
+"e": "AGL",
+"v": "",
+"c": [
+"rw"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-03",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-drive-deployment-project-leader-m-f_10645.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10644": {
+"source": "AGL",
+"r": {
+"t": "Legal officer – insurance claims",
+"e": "AGL",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Juridique et conformité",
+"n": "j",
+"d": "2026-11-17",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-legal-officer-insurance-claims-m-f_10644.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10639": {
+"source": "AGL",
+"r": {
+"t": "Contrôleur de gestion confirme",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-11-16",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-controleur-de-gestion-confirme_10639.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10631": {
+"source": "AGL",
+"r": {
+"t": "Gestionnaire Paie - Projet CORI",
+"e": "AGL",
+"v": "",
+"c": [
+"ga"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-13",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-gestionnaire-paie-projet-cori-h-f_10631.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10629": {
+"source": "AGL",
+"r": {
+"t": "Chargé(e) d'Affaires – Réparation navale",
+"e": "AGL",
+"v": "",
+"c": [
+"ga"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-13",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-e-d-affaires-reparation-navale-m-f_10629.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10625": {
+"source": "AGL",
+"r": {
+"t": "Community manager",
+"e": "AGL",
+"v": "",
+"c": [
+"ga"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-13",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-community-manager-h-f_10625.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10624": {
+"source": "AGL",
+"r": {
+"t": "Comptable général - projet streamline",
+"e": "AGL",
+"v": "",
+"c": [
+"ga"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-11-13",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-comptable-general-projet-streamline-h-f_10624.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10611": {
+"source": "AGL",
+"r": {
+"t": "Administration & wms officer",
+"e": "AGL",
+"v": "Tanzanie",
+"c": [
+"tz"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-11-11",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-administration-wms-officer-m-f_10611.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10599": {
+"source": "AGL",
+"r": {
+"t": "Business analyst - projets de développement et projets stratégiques",
+"e": "AGL",
+"v": "",
+"c": [
+"cm"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-11-09",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-business-analyst-projets-de-developpement-et-projets-strategiques-h-f_10599.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10575": {
+"source": "AGL",
+"r": {
+"t": "Contrôleur guerite",
+"e": "AGL",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-11-03",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-controleur-guerite-h-f_10575.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10572": {
+"source": "AGL",
+"r": {
+"t": "Manager - tax and audit",
+"e": "AGL",
+"v": "Ouganda",
+"c": [
+"ug"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-11-02",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-manager-tax-and-audit-m-f_10572.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10569": {
+"source": "AGL",
+"r": {
+"t": "Chargé(e) gestion des contrats",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-03",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-e-gestion-des-contrats_10569.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10562": {
+"source": "AGL",
+"r": {
+"t": "Chargé de facturation et recouvrement",
+"e": "AGL",
+"v": "",
+"c": [
+"cm"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-10-28",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-de-facturation-et-recouvrement-h-f_10562.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10561": {
+"source": "AGL",
+"r": {
+"t": "Customer care / operations & pricing manager",
+"e": "AGL",
+"v": "",
+"c": [
+"cm"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-10-28",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-customer-care-operations-pricing-manager-h-f_10561.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10111": {
+"source": "AGL",
+"r": {
+"t": "Responsable Achats",
+"e": "AGL",
+"v": "",
+"c": [
+"ga"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-10-28",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-achats-h-f_10111.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10555": {
+"source": "AGL",
+"r": {
+"t": "Mis manager",
+"e": "AGL",
+"v": "Tanzanie",
+"c": [
+"tz"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-10-27",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-mis-manager-m-f_10555.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10085": {
+"source": "AGL",
+"r": {
+"t": "Financial controller",
+"e": "AGL",
+"v": "Zimbabwe",
+"c": [
+"zw"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-10-26",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-financial-controller_10085.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10552": {
+"source": "AGL",
+"r": {
+"t": "Sales & Market Analyst",
+"e": "AGL",
+"v": "Zimbabwe",
+"c": [
+"zw"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-11-01",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-sales-market-analyst_10552.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|9979": {
+"source": "AGL",
+"r": {
+"t": "Responsable des interventions informatiques",
+"e": "AGL",
+"v": "",
+"c": [
+"cm"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-10-23",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-des-interventions-informatiques-h-f_9979.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10510": {
+"source": "AGL",
+"r": {
+"t": "Manager, transit and consolidation operations",
+"e": "AGL",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-10-16",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-manager-transit-and-consolidation-operations-m-f_10510.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10505": {
+"source": "AGL",
+"r": {
+"t": "SAP S4/HANA FI/CO Support Officer",
+"e": "AGL",
+"v": "",
+"c": [
+"rw"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-07",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-sap-s4-hana-fi-co-support-officer_10505.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10498": {
+"source": "AGL",
+"r": {
+"t": "Deployment leader drive 2030",
+"e": "AGL",
+"v": "",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-10-13",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-deployment-leader-drive-2030-_10498.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10499": {
+"source": "AGL",
+"r": {
+"t": "Hr data & digital transformation analyst",
+"e": "AGL",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Ressources humaines",
+"n": "j",
+"d": "2026-10-13",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-hr-data-digital-transformation-analyst-m-f_10499.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10482": {
+"source": "AGL",
+"r": {
+"t": "Outbound Corridor Control Tower Controller",
+"e": "AGL",
+"v": "Afrique du sud",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-10-12",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-outbound-corridor-control-tower-controller-m-f_10482.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10475": {
+"source": "AGL",
+"r": {
+"t": "Inventory controller",
+"e": "AGL",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-10-09",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-inventory-controller-m-f_10475.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10469": {
+"source": "AGL",
+"r": {
+"t": "Responsable Administration, Paie et Relation Industrielle",
+"e": "AGL",
+"v": "",
+"c": [
+"ga"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-10-09",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-administration-paie-et-relation-industrielle-h-f_10469.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10455": {
+"source": "AGL",
+"r": {
+"t": "Business Development Manager - Mining",
+"e": "AGL",
+"v": "",
+"c": [
+"zm"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-10-07",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-business-development-manager-mining-m-f_10455.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10446": {
+"source": "AGL",
+"r": {
+"t": "Gestionnaire RH - gestion des carrieres",
+"e": "AGL",
+"v": "",
+"c": [
+"ga"
+],
+"f": "Ressources humaines",
+"n": "j",
+"d": "2026-10-05",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-gestionnaire-rh-gestion-des-carrieres-h-f_10446.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10444": {
+"source": "AGL",
+"r": {
+"t": "Operations controller",
+"e": "AGL",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-10-05",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-operations-controller-m-f_10444.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10443": {
+"source": "AGL",
+"r": {
+"t": "Transport & fleet manager",
+"e": "AGL",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-10-05",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-transport-fleet-manager-m-f_10443.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10430": {
+"source": "AGL",
+"r": {
+"t": "Microsoft Dynamics 365 & Power Platform Technical Lead",
+"e": "AGL",
+"v": "",
+"c": [
+"rw"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-10-02",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-microsoft-dynamics-365-power-platform-technical-lead-_10430.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10429": {
+"source": "AGL",
+"r": {
+"t": "Operational excellence manager",
+"e": "AGL",
+"v": "Tanzanie",
+"c": [
+"tz"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-10-27",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-operational-excellence-manager-m-f_10429.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10104": {
+"source": "AGL",
+"r": {
+"t": "Fleet Planner",
+"e": "AGL",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-10-01",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-fleet-planner-m-f_10104.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10234": {
+"source": "AGL",
+"r": {
+"t": "Fleet & Administration Manager",
+"e": "AGL",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-10-01",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-fleet-administration-manager-m-f_10234.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10217": {
+"source": "AGL",
+"r": {
+"t": "Operations Controller",
+"e": "AGL",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-10-01",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-operations-controller-m-f_10217.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10416": {
+"source": "AGL",
+"r": {
+"t": "Transport manager",
+"e": "AGL",
+"v": "Ouganda",
+"c": [
+"ug"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-09-30",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-transport-manager-m-f_10416.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10411": {
+"source": "AGL",
+"r": {
+"t": "Client operations manager",
+"e": "AGL",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-09-29",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-client-operations-manager-m-f_10411.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|9880": {
+"source": "AGL",
+"r": {
+"t": "Third Party Compliance Analyst",
+"e": "AGL",
+"v": "",
+"c": [
+"rw"
+],
+"f": "Juridique et conformité",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-third-party-compliance-analyst-_9880.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10406": {
+"source": "AGL",
+"r": {
+"t": "Business development manager - chinese account",
+"e": "AGL",
+"v": "",
+"c": [
+"ga"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-09-28",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-business-development-manager-chinese-account-h-f_10406.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|9792": {
+"source": "AGL",
+"r": {
+"t": "Head of HRIS Service Center KSSC",
+"e": "AGL",
+"v": "",
+"c": [
+"rw"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-09-29",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-head-of-hris-service-center-kssc_9792.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10370": {
+"source": "AGL",
+"r": {
+"t": "Responsable développement offre PME",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-03",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-developpement-offre-pme-_10370.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10338": {
+"source": "AGL",
+"r": {
+"t": "Director - Strategic Projects and Infrastructure",
+"e": "AGL",
+"v": "",
+"c": [
+"cd"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-10-22",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-director-strategic-projects-and-infrastructure-h-f_10338.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10257": {
+"source": "AGL",
+"r": {
+"t": "Chargé d'Affaires Achats UNICAF bilingue",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-11-03",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-d-affaires-achats-unicaf-bilingue-h-f-_10257.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10206": {
+"source": "AGL",
+"r": {
+"t": "Responsable Project Management",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-04",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-project-management-h-f_10206.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10198": {
+"source": "AGL",
+"r": {
+"t": "Responsable Electricité",
+"e": "AGL",
+"v": "",
+"c": [
+"gn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-10-01",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-electricite-h-f_10198.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10159": {
+"source": "AGL",
+"r": {
+"t": "Chargé(e) Paie",
+"e": "AGL",
+"v": "",
+"c": [
+"gn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-04",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-e-paie-h-f_10159.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|10016": {
+"source": "AGL",
+"r": {
+"t": "Responsable QHSE",
+"e": "AGL",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-06",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-qhse-h-f_10016.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|9983": {
+"source": "AGL",
+"r": {
+"t": "Contrôleur Etudes et Travaux",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-04",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-controleur-etudes-et-travaux-h-f_9983.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|9793": {
+"source": "AGL",
+"r": {
+"t": "HRIS Helpdesk Specialist KSSC",
+"e": "AGL",
+"v": "",
+"c": [
+"rw"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-10",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-hris-helpdesk-specialist-kssc_9793.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|9834": {
+"source": "AGL",
+"r": {
+"t": "Chargé(e) de Communication Digitale, Contenu & Événementielle",
+"e": "AGL",
+"v": "",
+"c": [
+"gn"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-11-24",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-e-de-communication-digitale-contenu-evenementielle-h-f_9834.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4480": {
+"source": "CFAO",
+"r": {
+"t": "Parts Manager",
+"e": "CFAO",
+"v": "",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-22",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-parts-manager-m-f_4480.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4082": {
+"source": "CFAO",
+"r": {
+"t": "Responsable Métier Printing",
+"e": "CFAO",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-20",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-responsable-metier-printing_4082.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4475": {
+"source": "CFAO",
+"r": {
+"t": "Technical & Services - Director / Head of Technical / Production",
+"e": "CFAO",
+"v": "Maputo",
+"c": [
+"mz"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-technical-services-director-head-of-technical-production-m-f_4475.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4341": {
+"source": "CFAO",
+"r": {
+"t": "Purchasing, Sales & Marketing - Director / Head of Sales",
+"e": "CFAO",
+"v": "Dar es Salaam",
+"c": [
+"tz"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-purchasing-sales-marketing-director-head-of-sales-m-f_4341.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4414": {
+"source": "CFAO",
+"r": {
+"t": "Responsable Transit & Appro",
+"e": "CFAO",
+"v": "N'Djaména",
+"c": [
+"td"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-responsable-transit-appro-h-f_4414.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4470": {
+"source": "CFAO",
+"r": {
+"t": "Marketing Manager",
+"e": "CFAO",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-16",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-marketing-manager-_4470.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4467": {
+"source": "CFAO",
+"r": {
+"t": "HR Digital Transformation Head",
+"e": "CFAO",
+"v": "Sandton South Africa",
+"c": [
+"za"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-12-15",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-hr-digital-transformation-head-m-f_4467.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4214": {
+"source": "CFAO",
+"r": {
+"t": "Responsable Ressources Humaines",
+"e": "CFAO",
+"v": "Douala",
+"c": [
+"cm"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-12-14",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-responsable-ressources-humaines_4214.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4358": {
+"source": "CFAO",
+"r": {
+"t": "Adjoint au responsable comptable",
+"e": "CFAO",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-13",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-adjoint-au-responsable-comptable-h-f_4358.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4353": {
+"source": "CFAO",
+"r": {
+"t": "Comptable",
+"e": "CFAO",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-12",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-comptable-h-f_4353.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4455": {
+"source": "CFAO",
+"r": {
+"t": "Customer Relations Officer",
+"e": "CFAO",
+"v": "Lusaka",
+"c": [
+"zm"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-12-10",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-customer-relations-officer-m-f_4455.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4449": {
+"source": "CFAO",
+"r": {
+"t": "Responsable pièces de rechange",
+"e": "CFAO",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-09",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-responsable-pieces-de-rechange-h-f_4449.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4448": {
+"source": "CFAO",
+"r": {
+"t": "It support specialist",
+"e": "CFAO",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-09",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-it-support-specialist-h-f_4448.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4318": {
+"source": "CFAO",
+"r": {
+"t": "Responsable des Ressources Humaines",
+"e": "CFAO",
+"v": "Cotonou",
+"c": [
+"bj"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-12-06",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-responsable-des-ressources-humaines-h-f_4318.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4436": {
+"source": "CFAO",
+"r": {
+"t": "Aftermarket Controller",
+"e": "CFAO",
+"v": "",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-04",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-aftermarket-controller-m-f_4436.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4013": {
+"source": "CFAO",
+"r": {
+"t": "Contrôleur qualité carrosserie-peinture",
+"e": "CFAO",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-01",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-controleur-qualite-carrosserie-peinture-h-f_4013.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4287": {
+"source": "CFAO",
+"r": {
+"t": "Directeur commercial",
+"e": "CFAO",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-11-27",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-directeur-commercial-h-f_4287.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4406": {
+"source": "CFAO",
+"r": {
+"t": "Key Controller - Car Rental",
+"e": "CFAO",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-11-24",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-key-controller-car-rental_4406.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4392": {
+"source": "CFAO",
+"r": {
+"t": "Quality controller x4 -jetpark (hertz sa)",
+"e": "CFAO",
+"v": "Jetpark - Gauteng",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-11-23",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-quality-controller-x4-jetpark-hertz-sa-m-f_4392.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4385": {
+"source": "CFAO",
+"r": {
+"t": "Sales and Marketing Manager",
+"e": "CFAO",
+"v": "Dar es Salaam",
+"c": [
+"tz"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-11-20",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-sales-and-marketing-manager-m-f_4385.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4374": {
+"source": "CFAO",
+"r": {
+"t": "Comptable Fournisseurs Locaux Marchandises",
+"e": "CFAO",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-11-18",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-comptable-fournisseurs-locaux-marchandises-h-f_4374.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4369": {
+"source": "CFAO",
+"r": {
+"t": "Customer Relations Officer",
+"e": "CFAO",
+"v": "Gqeberha",
+"c": [
+"za"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-11-16",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-customer-relations-officer-m-f_4369.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4155": {
+"source": "CFAO",
+"r": {
+"t": "Senior Accountant",
+"e": "CFAO",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-11-14",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-senior-accountant-m-f_4155.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4216": {
+"source": "CFAO",
+"r": {
+"t": "Responsable Ressources Humaines",
+"e": "CFAO",
+"v": "Ouagadougou",
+"c": [
+"bf"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-11-13",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-responsable-ressources-humaines-h-f_4216.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4217": {
+"source": "CFAO",
+"r": {
+"t": "Treasury Officer",
+"e": "CFAO",
+"v": "Port-Louis",
+"c": [
+"mu"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-11-12",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-treasury-officer-m-f_4217.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4321": {
+"source": "CFAO",
+"r": {
+"t": "Quality Controller",
+"e": "CFAO",
+"v": "Kabwe & Kitwe",
+"c": [
+"zm"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-11-06",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-quality-controller-m-f_4321.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4165": {
+"source": "CFAO",
+"r": {
+"t": "Science Head ZA / Responsible Pharmacist",
+"e": "CFAO",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-06",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-science-head-za-responsible-pharmacist-m-f_4165.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4303": {
+"source": "CFAO",
+"r": {
+"t": "HR Manager",
+"e": "CFAO",
+"v": "Durban",
+"c": [
+"za"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-10-29",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-hr-manager-m-f_4303.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4274": {
+"source": "CFAO",
+"r": {
+"t": "Sales Manager",
+"e": "CFAO",
+"v": "Durban",
+"c": [
+"za"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-10-22",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-sales-manager-m-f_4274.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4238": {
+"source": "CFAO",
+"r": {
+"t": "Pharmacien responsable",
+"e": "CFAO",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-10-15",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-pharmacien-responsable-h-f_4238.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|3891": {
+"source": "CFAO",
+"r": {
+"t": "Responsable de magasin",
+"e": "CFAO",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-10-12",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-responsable-de-magasin-h-f_3891.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4000": {
+"source": "CFAO",
+"r": {
+"t": "Technical Training Specialist",
+"e": "CFAO",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-10-01",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-technical-training-specialist-m-f_4000.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4047": {
+"source": "CFAO",
+"r": {
+"t": "Treasury Officer",
+"e": "CFAO",
+"v": "Port-Louis",
+"c": [
+"mu"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-10-01",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-treasury-officer-m-f_4047.aspx",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"talent-soft.com|4168": {
+"source": "CFAO",
+"r": {
+"t": "Credit controller ( hertz sa)",
+"e": "CFAO",
+"v": "Le Cap",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-09-30",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-credit-controller-hertz-sa-m-f_4168.aspx",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589630": {
+"source": "Orange",
+"r": {
+"t": "Credit Control Specialist",
+"e": "Orange",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-03",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589630EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|588804": {
+"source": "Orange",
+"r": {
+"t": "Sr Security Consultant",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588804EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589627": {
+"source": "Orange",
+"r": {
+"t": "Security Analyst & Auditor",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589627EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|588792": {
+"source": "Orange",
+"r": {
+"t": "Senior Security & Compliance Presales Consultant",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Juridique et conformité",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588792EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|588806": {
+"source": "Orange",
+"r": {
+"t": "Sr Security Consultant",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588806EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589515": {
+"source": "Orange",
+"r": {
+"t": "Talent Acquisition Specialist",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Ressources humaines",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589515EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589465": {
+"source": "Orange",
+"r": {
+"t": "SOC Manager - SOC EG",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589465EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589284": {
+"source": "Orange",
+"r": {
+"t": "Head of Customer Service Management",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589284EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589697": {
+"source": "Orange",
+"r": {
+"t": "SD WAN Product Manager- Senior",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589697EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589836": {
+"source": "Orange",
+"r": {
+"t": "Senior Security Project Manager",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589836EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589789": {
+"source": "Orange",
+"r": {
+"t": "Security Incident Manager",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589789EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589708": {
+"source": "Orange",
+"r": {
+"t": "Security Manager",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589708EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589776": {
+"source": "Orange",
+"r": {
+"t": "Pro Practice & Bus Sup Analyst",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589776EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|588528": {
+"source": "Orange",
+"r": {
+"t": "Solution integrator - Lead",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588528EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589035": {
+"source": "Orange",
+"r": {
+"t": "QOS & UX business analyst",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589035EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|589684": {
+"source": "Orange",
+"r": {
+"t": "Associate Security Project Manager",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589684EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|588664": {
+"source": "Orange",
+"r": {
+"t": "QOS & UX business analyst",
+"e": "Orange",
+"v": "Heliopolis",
+"c": [
+"eg"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588664EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|202655924": {
+"source": "Orange",
+"r": {
+"t": "Responsable d'Unité d'Intervention Régionale",
+"e": "Orange",
+"v": "Toliary",
+"c": [
+"mg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202655924EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|202656113": {
+"source": "Orange",
+"r": {
+"t": "Manager Security Fundamentals",
+"e": "Orange",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656113EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|202656043": {
+"source": "Orange",
+"r": {
+"t": "Contrôleur Interne Sénior",
+"e": "Orange",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656043EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|202654106": {
+"source": "Orange",
+"r": {
+"t": "Auditeur Sécurité",
+"e": "Orange",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202654106EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|202656102": {
+"source": "Orange",
+"r": {
+"t": "Lead Expert Sécurité Cloud & Data-IA",
+"e": "Orange",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656102EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|202656347": {
+"source": "Orange",
+"r": {
+"t": "Analyste Sécurité L2",
+"e": "Orange",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656347EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|7816728": {
+"source": "Orange",
+"r": {
+"t": "Security Manager",
+"e": "Orange",
+"v": "Pretoria",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBTMT7816728EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|202656103": {
+"source": "Orange",
+"r": {
+"t": "Manager Sécurité des Réseaux Telco",
+"e": "Orange",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656103EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|202655930": {
+"source": "Orange",
+"r": {
+"t": "Gestionnaire Santé, Sécurité, Qualité de Vie au Travail (SSQVCT)",
+"e": "Orange",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202655930EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|202656349": {
+"source": "Orange",
+"r": {
+"t": "Support Specialist Applicatif",
+"e": "Orange",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656349EXTERNALFRFR/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"orange.jobs|/fr/fr/job/oyvoczgbmntl43wy3r5externalfrfr": {
+"source": "Orange",
+"r": {
+"t": "Sr. Specialist, First Class Call Center",
+"e": "Orange",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBMNTL43WY3R5EXTERNALFRFR/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|393593": {
+"source": "DHL",
+"r": {
+"t": "Air Freight Sales Specialist",
+"e": "DHL",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-11-24",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV393593ENGLOBALEXTERNAL/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|393555": {
+"source": "DHL",
+"r": {
+"t": "IT/BPO Manager",
+"e": "DHL",
+"v": "Port-Gentil",
+"c": [
+"ga"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-02",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV393555ENGLOBALEXTERNAL/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|385026": {
+"source": "DHL",
+"r": {
+"t": "Head of Air Freight",
+"e": "DHL",
+"v": "Lagos",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-02",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV385026ENGLOBALEXTERNAL/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|396690": {
+"source": "DHL",
+"r": {
+"t": "Administration Specialist",
+"e": "DHL",
+"v": "Addis-Abeba",
+"c": [
+"et"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-11",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV396690ENGLOBALEXTERNAL/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|396974": {
+"source": "DHL",
+"r": {
+"t": "Sales Territory Manager - West Cairo",
+"e": "DHL",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-14",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV396974ENGLOBALEXTERNAL/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|397340": {
+"source": "DHL",
+"r": {
+"t": "Customs & Trade Compliance Manager",
+"e": "DHL",
+"v": "Port-Gentil",
+"c": [
+"ga"
+],
+"f": "Juridique et conformité",
+"n": "c",
+"d": "2026-12-16",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV397340ENGLOBALEXTERNAL/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|396716": {
+"source": "DHL",
+"r": {
+"t": "GTW Backline Advisor",
+"e": "DHL",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV396716ENGLOBALEXTERNAL/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|397328": {
+"source": "DHL",
+"r": {
+"t": "Business Unit Director",
+"e": "DHL",
+"v": "Kempton Park",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV397328ENGLOBALEXTERNAL/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|392210": {
+"source": "DHL",
+"r": {
+"t": "Head of HR - West Central Africa",
+"e": "DHL",
+"v": "Douala",
+"c": [
+"cm"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-11-17",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV392210ENGLOBALEXTERNAL/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|394209": {
+"source": "DHL",
+"r": {
+"t": "Customs Specialist",
+"e": "DHL",
+"v": "Douala",
+"c": [
+"cm"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-11-30",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV394209ENGLOBALEXTERNAL/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|395851": {
+"source": "DHL",
+"r": {
+"t": "Senior HR Business Partner: Vital",
+"e": "DHL",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-12-08",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV395851ENGLOBALEXTERNAL/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|393945": {
+"source": "DHL",
+"r": {
+"t": "Commercial Controller: Functions",
+"e": "DHL",
+"v": "Kempton Park",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV393945ENGLOBALEXTERNAL/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|388136": {
+"source": "DHL",
+"r": {
+"t": "Air Freight Sales Manager",
+"e": "DHL",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-10-26",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV388136ENGLOBALEXTERNAL/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|383401": {
+"source": "DHL",
+"r": {
+"t": "Customer Care Advisor",
+"e": "DHL",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-10-06",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV383401ENGLOBALEXTERNAL/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|359905": {
+"source": "DHL",
+"r": {
+"t": "HR Specialist",
+"e": "DHL",
+"v": "Luanda",
+"c": [
+"ao"
+],
+"f": "Ressources humaines",
+"n": "j",
+"d": "2026-11-24",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV359905ENGLOBALEXTERNAL/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|378415": {
+"source": "DHL",
+"r": {
+"t": "Business Development Specialist (Chinese)",
+"e": "DHL",
+"v": "Addis-Abeba",
+"c": [
+"et"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-12-01",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV378415ENGLOBALEXTERNAL/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|396434": {
+"source": "DHL",
+"r": {
+"t": "Airfreight Imports Specialist",
+"e": "DHL",
+"v": "Port Elizabeth",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-10",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV396434ENGLOBALEXTERNAL/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|352799": {
+"source": "DHL",
+"r": {
+"t": "Tracing Advisor",
+"e": "DHL",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-01",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV352799ENGLOBALEXTERNAL/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|354980": {
+"source": "DHL",
+"r": {
+"t": "National Customer Manager",
+"e": "DHL",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV354980ENGLOBALEXTERNAL/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"dhl.com|393457": {
+"source": "DHL",
+"r": {
+"t": "Operational Key Account Manager",
+"e": "DHL",
+"v": "Port-Gentil",
+"c": [
+"ga"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV393457ENGLOBALEXTERNAL/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"vinci.com|47999924416": {
+"source": "VINCI",
+"r": {
+"t": "Responsable QHSE Régional",
+"e": "VINCI",
+"v": "Kampala",
+"c": [
+"ug"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-22",
+"u": "https://jobs.vinci.com/en/job/kampala/responsable-qhse-regional-f-h/1440/47999924416",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"vinci.com|41244080448": {
+"source": "VINCI",
+"r": {
+"t": "Tunnel Manager - Afrique",
+"e": "VINCI",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-10-28",
+"u": "https://jobs.vinci.com/en/job/abidjan/tunnel-manager-afrique-f-h-f-h/1440/41244080448",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"vinci.com|45193431680": {
+"source": "VINCI",
+"r": {
+"t": "Responsable QHSE",
+"e": "VINCI",
+"v": "Brazzaville",
+"c": [
+"cg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-10-25",
+"u": "https://jobs.vinci.com/en/job/brazzaville/responsable-qhse-f-h/1440/45193431680",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"vinci.com|45193431616": {
+"source": "VINCI",
+"r": {
+"t": "Contract Manager",
+"e": "VINCI",
+"v": "Cotonou",
+"c": [
+"bj"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-10-25",
+"u": "https://jobs.vinci.com/en/job/cotonou/contract-manager-f-h/1440/45193431616",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"vinci.com|45357500032": {
+"source": "VINCI",
+"r": {
+"t": "Contrôleur / Contrôleuse de gestion expérimenté.e",
+"e": "VINCI",
+"v": "N'Djamena",
+"c": [
+"td"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-10-23",
+"u": "https://jobs.vinci.com/en/job/n-djamena/controleur-controleuse-de-gestion-experimente-e-f-h/1440/45357500032",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"vinci.com|45357499712": {
+"source": "VINCI",
+"r": {
+"t": "Contrôleur de gestion",
+"e": "VINCI",
+"v": "Conakry",
+"c": [
+"gn"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-10-23",
+"u": "https://jobs.vinci.com/en/job/conakry/controleur-de-gestion-f-h/1440/45357499712",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"vinci.com|45394604032": {
+"source": "VINCI",
+"r": {
+"t": "Responsable administratif et comptable",
+"e": "VINCI",
+"v": "N'Djamena",
+"c": [
+"td"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-10-23",
+"u": "https://jobs.vinci.com/en/job/n-djamena/responsable-administratif-et-comptable-f-h/1440/45394604032",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"vinci.com|45433913344": {
+"source": "VINCI",
+"r": {
+"t": "Directeur/Directrice de travaux Génie Civil",
+"e": "VINCI",
+"v": "Bujumbura",
+"c": [
+"bi"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-10-23",
+"u": "https://jobs.vinci.com/en/job/bujumbura/directeur-directrice-de-travaux-genie-civil-f-h/1440/45433913344",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"vinci.com|38073946368": {
+"source": "VINCI",
+"r": {
+"t": "deputy security manager",
+"e": "VINCI",
+"v": "",
+"c": [
+"mz"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://jobs.vinci.com/en/job/mozambique/deputy-security-manager/1440/38073946368"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"alstom.com|1399508033": {
+"source": "Alstom",
+"r": {
+"t": "Contrôleur qualité équipement dépôt",
+"e": "Alstom",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://jobsearch.alstom.com/job/Abidjan-Contr%C3%B4leur-qualit%C3%A9-%C3%A9quipement-d%C3%A9p%C3%B4t/1399508033/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"alstom.com|1390313633": {
+"source": "Alstom",
+"r": {
+"t": "System Tests Manager",
+"e": "Alstom",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://jobsearch.alstom.com/job/Abidjan-System-Tests-Manager/1390313633/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"alstom.com|1410684133": {
+"source": "Alstom",
+"r": {
+"t": "Responsable Qualité Site (Chantier) Activités SIG & COM 1",
+"e": "Alstom",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://jobsearch.alstom.com/job/Abidjan-Responsable-Qualit%C3%A9-Site-%28Chantier%29-Activit%C3%A9s-SIG-&-COM-1/1410684133/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"alstom.com|1459184533": {
+"source": "Alstom",
+"r": {
+"t": "Temporary Operation Office Manager 1",
+"e": "Alstom",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-19",
+"u": "https://jobsearch.alstom.com/job/Abidjan-Temporary-Operation-Office-Manager-1/1459184533/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"alstom.com|1459184433": {
+"source": "Alstom",
+"r": {
+"t": "Responsable des Mouvements de Trains",
+"e": "Alstom",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-19",
+"u": "https://jobsearch.alstom.com/job/Abidjan-Responsable-des-Mouvements-de-Trains/1459184433/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"alstom.com|1453051633": {
+"source": "Alstom",
+"r": {
+"t": "Responsable Configuration et Gestion des anomalies",
+"e": "Alstom",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-28",
+"u": "https://jobsearch.alstom.com/job/Abidjan-Responsable-Configuration-et-Gestion-des-anomalies/1453051633/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"alstom.com|1468832833": {
+"source": "Alstom",
+"r": {
+"t": "AMECA Future Track - Quality Engineering Graduate",
+"e": "Alstom",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://jobsearch.alstom.com/job/Cairo-AMECA-Future-Track-Quality-Engineering-Graduate/1468832833/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"alstom.com|1468833033": {
+"source": "Alstom",
+"r": {
+"t": "AMECA Future Track - PMO Engineering Graduate",
+"e": "Alstom",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://jobsearch.alstom.com/job/Cairo-AMECA-Future-Track-PMO-Engineering-Graduate/1468833033/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"alstom.com|1468832433": {
+"source": "Alstom",
+"r": {
+"t": "AMECA Future Track - Operations Control Center Engineering Graduate",
+"e": "Alstom",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://jobsearch.alstom.com/job/Cairo-AMECA-Future-Track-Operations-Control-Center-Engineering-Graduate/1468832433/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"alstom.com|1468832733": {
+"source": "Alstom",
+"r": {
+"t": "AMECA Future Track - Test & Commissioning Engineering Graduate",
+"e": "Alstom",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://jobsearch.alstom.com/job/Cairo-AMECA-Future-Track-Test-&-Commissioning-Engineering-Graduate/1468832733/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"alstom.com|1468919833": {
+"source": "Alstom",
+"r": {
+"t": "Rail Infrastructure Team Manager - WON",
+"e": "Alstom",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://jobsearch.alstom.com/job/Cairo-Rail-Infrastructure-Team-Manager-WON/1468919833/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"alstom.com|1461672933": {
+"source": "Alstom",
+"r": {
+"t": "Fleet Intervention Team Manager",
+"e": "Alstom",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-30",
+"u": "https://jobsearch.alstom.com/job/Cairo-Fleet-Intervention-Team-Manager/1461672933/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"alstom.com|1465422433": {
+"source": "Alstom",
+"r": {
+"t": "Legal Director - Egypt",
+"e": "Alstom",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Juridique et conformité",
+"n": "c",
+"d": "2026-12-11",
+"u": "https://jobsearch.alstom.com/job/Cairo-Legal-Director-Egypt/1465422433/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"alstom.com|1448534833": {
+"source": "Alstom",
+"r": {
+"t": "Project Engineering Manager (PrEM) Turnkey",
+"e": "Alstom",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://jobsearch.alstom.com/job/Johannesburg-Project-Engineering-Manager-%28PrEM%29-Turnkey-GP/1448534833/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"alstom.com|1464622333": {
+"source": "Alstom",
+"r": {
+"t": "Finance Project Manager_Gautrain",
+"e": "Alstom",
+"v": "Nigel",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-09",
+"u": "https://jobsearch.alstom.com/job/Nigel-Finance-Project-Manager_Gautrain-GP/1464622333/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"alstom.com|1444503733": {
+"source": "Alstom",
+"r": {
+"t": "Chief of Operations (Gautrain)",
+"e": "Alstom",
+"v": "Nigel",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-02",
+"u": "https://jobsearch.alstom.com/job/Nigel-Chief-of-Operations-%28Gautrain%29-GP/1444503733/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"alstom.com|1465892633": {
+"source": "Alstom",
+"r": {
+"t": "Commodity Specialist-Metallic 1",
+"e": "Alstom",
+"v": "Nigel",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-14",
+"u": "https://jobsearch.alstom.com/job/Nigel-Commodity-Specialist-Metallic-1-GP/1465892633/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"alstom.com|1422810733": {
+"source": "Alstom",
+"r": {
+"t": "Project Engineering Manager (PrEM)",
+"e": "Alstom",
+"v": "Nigel",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://jobsearch.alstom.com/job/Nigel-Project-Engineering-Manager-%28PrEM%29-GP/1422810733/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"reckitt.com|1456455933": {
+"source": "Reckitt",
+"r": {
+"t": "SSA Regional Security Manager",
+"e": "Reckitt",
+"v": "Lagos",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-10",
+"u": "https://careers.reckitt.com/job/Lagos-Mainland-SSA-Regional-Security-Manager-Lago-NA/1456455933/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"reckitt.com|1461612133": {
+"source": "Reckitt",
+"r": {
+"t": "FP&A Manager",
+"e": "Reckitt",
+"v": "Lagos",
+"c": [
+"ng"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-11-30",
+"u": "https://careers.reckitt.com/job/Lagos-Mainland-FP&A-Manager-Lago-NA/1461612133/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"reckitt.com|1461502533": {
+"source": "Reckitt",
+"r": {
+"t": "Category Manager",
+"e": "Reckitt",
+"v": "Lagos",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-27",
+"u": "https://careers.reckitt.com/job/Lagos-Mainland-Category-Manager-Lago-NA/1461502533/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"reckitt.com|1463876533": {
+"source": "Reckitt",
+"r": {
+"t": "Business Development Manager - Kampala",
+"e": "Reckitt",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-07",
+"u": "https://careers.reckitt.com/job/Nairobi-Business-Development-Manager-Kampala-Nair-NA/1463876533/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"standardchartered.com|68366": {
+"source": "Standard Chartered",
+"r": {
+"t": "Head, Fraud Risk and Operational, Technology and Cyber Risk(OTCR), Egypt",
+"e": "Standard Chartered",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Juridique et conformité",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://jobs.standardchartered.com/job/Head%2C-Fraud-Risk-and-Operational%2C-Technology-and-Cyber-Risk%28OTCR%29%2C-Egypt/68366-en_GB/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"standardchartered.com|67567": {
+"source": "Standard Chartered",
+"r": {
+"t": "Senior Premium Executive",
+"e": "Standard Chartered",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-16",
+"u": "https://jobs.standardchartered.com/job/Senior-Premium-Executive/67567-en_GB/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"standardchartered.com|63921": {
+"source": "Standard Chartered",
+"r": {
+"t": "Transaction Banking Sales Manager",
+"e": "Standard Chartered",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-16",
+"u": "https://jobs.standardchartered.com/job/Transaction-Banking-Sales-Manager/63921-en_GB/",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"standardchartered.com|67957": {
+"source": "Standard Chartered",
+"r": {
+"t": "Chief Financial Officer - Uganda",
+"e": "Standard Chartered",
+"v": "Kampala",
+"c": [
+"ug"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-11",
+"u": "https://jobs.standardchartered.com/job/Chief-Financial-Officer-Uganda/67957-en_GB/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"standardchartered.com|67800": {
+"source": "Standard Chartered",
+"r": {
+"t": "Insurance Specialist",
+"e": "Standard Chartered",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-11",
+"u": "https://jobs.standardchartered.com/job/Insurance-Specialist/67800-en_GB/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"standardchartered.com|67386": {
+"source": "Standard Chartered",
+"r": {
+"t": "Principal, Digital Channel Solutions",
+"e": "Standard Chartered",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-09",
+"u": "https://jobs.standardchartered.com/job/Principal%2C-Digital-Channel-Solutions/67386-en_GB/",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|7897": {
+"source": "MTN",
+"r": {
+"t": "Specialist - Branded Retail Channel",
+"e": "MTN",
+"v": "Le Cap",
+"c": [
+"za"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7897"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|8061": {
+"source": "MTN",
+"r": {
+"t": "Treasury Operations Analyst",
+"e": "MTN",
+"v": "Victoria Island",
+"c": [
+"ng"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8061",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|8062": {
+"source": "MTN",
+"r": {
+"t": "Reward & HR Operations Analyst",
+"e": "MTN",
+"v": "Victoria Island",
+"c": [
+"ng"
+],
+"f": "Ressources humaines",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8062",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|7265": {
+"source": "MTN",
+"r": {
+"t": "General Manager - Digital Technology and Operations",
+"e": "MTN",
+"v": "Roodepoort",
+"c": [
+"za"
+],
+"f": "Direction générale",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7265",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|7510": {
+"source": "MTN",
+"r": {
+"t": "Senior Manager - Public Policy and Research",
+"e": "MTN",
+"v": "Roodepoort",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7510",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|8056": {
+"source": "MTN",
+"r": {
+"t": "Manager - Technology Operations",
+"e": "MTN",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8056",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|8010": {
+"source": "MTN",
+"r": {
+"t": "Account Manager - Large Enterprise",
+"e": "MTN",
+"v": "Gqeberha",
+"c": [
+"za"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-10",
+"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8010"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|8043": {
+"source": "MTN",
+"r": {
+"t": "Account Manager - Account Manager",
+"e": "MTN",
+"v": "Bloemfontein",
+"c": [
+"za"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-14",
+"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8043"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|8046": {
+"source": "MTN",
+"r": {
+"t": "General Manager - Data and Insight",
+"e": "MTN",
+"v": "Roodepoort",
+"c": [
+"za"
+],
+"f": "Direction générale",
+"n": "c",
+"d": "2026-12-15",
+"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8046",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|8051": {
+"source": "MTN",
+"r": {
+"t": "Specialist - Regional Channel Employee Connect",
+"e": "MTN",
+"v": "Bloemfontein",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-15",
+"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8051"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|7331": {
+"source": "MTN",
+"r": {
+"t": "Specialist - Interconnect and International Roaming",
+"e": "MTN",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-11-26",
+"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7331",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|7993": {
+"source": "MTN",
+"r": {
+"t": "General Manager - Human Resources",
+"e": "MTN",
+"v": "",
+"c": [
+"bj"
+],
+"f": "Direction générale",
+"n": "c",
+"d": "2026-11-25",
+"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7993",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|7995": {
+"source": "MTN",
+"r": {
+"t": "Manager Carrier Services Interconnect",
+"e": "MTN",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-26",
+"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7995",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|7997": {
+"source": "MTN",
+"r": {
+"t": "Specialist - Procurement Support",
+"e": "MTN",
+"v": "Roodepoort",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-11-27",
+"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7997",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|940": {
+"source": "Airtel Africa",
+"r": {
+"t": "Account Manager",
+"e": "Airtel Africa",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-22",
+"u": "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/940"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|956": {
+"source": "Airtel Africa",
+"r": {
+"t": "Zonal Sales Manager",
+"e": "Airtel Africa",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-22",
+"u": "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/956"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|951": {
+"source": "Airtel Africa",
+"r": {
+"t": "Home Broadband Manager - Lagos Boundary",
+"e": "Airtel Africa",
+"v": "",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-16",
+"u": "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/951",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|965": {
+"source": "Airtel Africa",
+"r": {
+"t": "Director - Marketing",
+"e": "Airtel Africa",
+"v": "",
+"c": [
+"ug"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/965",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|966": {
+"source": "Airtel Africa",
+"r": {
+"t": "Lead Ecosystem Build",
+"e": "Airtel Africa",
+"v": "",
+"c": [
+"ug"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/966",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|957": {
+"source": "Airtel Africa",
+"r": {
+"t": "Head - HBB Sales",
+"e": "Airtel Africa",
+"v": "",
+"c": [
+"ug"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-10",
+"u": "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/957",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|958": {
+"source": "Airtel Africa",
+"r": {
+"t": "Regional Key Account Manager>Uganda-Jinja",
+"e": "Airtel Africa",
+"v": "",
+"c": [
+"ug"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-10",
+"u": "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/958",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|942": {
+"source": "Airtel Africa",
+"r": {
+"t": "Lead Smartphone Program Manager",
+"e": "Airtel Africa",
+"v": "",
+"c": [
+"tz"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-23",
+"u": "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/942",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|943": {
+"source": "Airtel Africa",
+"r": {
+"t": "Lead Asset Extraction",
+"e": "Airtel Africa",
+"v": "",
+"c": [
+"tz"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-23",
+"u": "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/943"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|944": {
+"source": "Airtel Africa",
+"r": {
+"t": "Lead Mass Market Program Manager",
+"e": "Airtel Africa",
+"v": "",
+"c": [
+"tz"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-11-23",
+"u": "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/944"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|395": {
+"source": "Coris Bank",
+"r": {
+"t": "Chargé fraudes monétiques",
+"e": "Coris Bank",
+"v": "",
+"c": [
+"bf"
+],
+"f": "Juridique et conformité",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://ekhw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/395"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|396": {
+"source": "Coris Bank",
+"r": {
+"t": "Chargé des affaires Juridiques",
+"e": "Coris Bank",
+"v": "",
+"c": [
+"bf"
+],
+"f": "Juridique et conformité",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://ekhw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|390": {
+"source": "Coris Bank",
+"r": {
+"t": "Comptable",
+"e": "Coris Bank",
+"v": "",
+"c": [
+"bf"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-16",
+"u": "https://ekhw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"oraclecloud.com|385": {
+"source": "Coris Bank",
+"r": {
+"t": "Chargé marketing et communication",
+"e": "Coris Bank",
+"v": "",
+"c": [
+"tg"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-12-15",
+"u": "https://ekhw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/385"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"apply.workable.com|/j/e0fc7dd566": {
+"source": "IITA",
+"r": {
+"t": "Agribusiness & Entrepreneurship Development Officer - Adamawa (REAP)",
+"e": "IITA",
+"v": "Adamawa",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-09",
+"u": "https://apply.workable.com/j/E0FC7DD566",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"apply.workable.com|/j/78d3ece83c": {
+"source": "IITA",
+"r": {
+"t": "Field Business Development Officer (2 Positions)",
+"e": "IITA",
+"v": "Lusaka",
+"c": [
+"zm"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-12-16",
+"u": "https://apply.workable.com/j/78D3ECE83C",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"apply.workable.com|/j/1b8d5bd147": {
+"source": "IITA",
+"r": {
+"t": "Field Gender Equality and Social Inclusion (GESI) Officer",
+"e": "IITA",
+"v": "Lusaka",
+"c": [
+"zm"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-16",
+"u": "https://apply.workable.com/j/1B8D5BD147",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"apply.workable.com|/j/69024f4d00": {
+"source": "IITA",
+"r": {
+"t": "Finance manager - west and central africa",
+"e": "IITA",
+"v": "Cotonou",
+"c": [
+"bj"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-11-25",
+"u": "https://apply.workable.com/j/69024F4D00",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"apply.workable.com|/j/613ed47646": {
+"source": "IITA",
+"r": {
+"t": "REAP Communication Manager",
+"e": "IITA",
+"v": "Lusaka",
+"c": [
+"zm"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-15",
+"u": "https://apply.workable.com/j/613ED47646",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"apply.workable.com|/j/5a32cb99a4": {
+"source": "IITA",
+"r": {
+"t": "REAP Field Digital Innovation Officer",
+"e": "IITA",
+"v": "Lusaka",
+"c": [
+"zm"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-16",
+"u": "https://apply.workable.com/j/5A32CB99A4",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"apply.workable.com|/j/e030fe257c": {
+"source": "IITA",
+"r": {
+"t": "REAP Field Monitoring and Evaluation (M&E) Officer",
+"e": "IITA",
+"v": "Lusaka",
+"c": [
+"zm"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-16",
+"u": "https://apply.workable.com/j/E030FE257C",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"apply.workable.com|/j/7277f60a14": {
+"source": "IITA",
+"r": {
+"t": "REAP Field Training and Skills Development Officer",
+"e": "IITA",
+"v": "Lusaka",
+"c": [
+"zm"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-16",
+"u": "https://apply.workable.com/j/7277F60A14",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"apply.workable.com|/j/91d1cfad6c": {
+"source": "IITA",
+"r": {
+"t": "REAP Project Accountant and Finance Manager",
+"e": "IITA",
+"v": "Lusaka",
+"c": [
+"zm"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-15",
+"u": "https://apply.workable.com/j/91D1CFAD6C",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"apply.workable.com|/j/aac34cb05f": {
+"source": "IITA",
+"r": {
+"t": "Station Accountant",
+"e": "IITA",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-11-23",
+"u": "https://apply.workable.com/j/AAC34CB05F",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"apply.workable.com|/j/30049f628f": {
+"source": "IITA",
+"r": {
+"t": "TAAT Clearinghouse Program Management and Business Development Officer",
+"e": "IITA",
+"v": "Cotonou",
+"c": [
+"bj"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://apply.workable.com/j/30049F628F",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"apply.workable.com|/j/560a1154c2": {
+"source": "IITA",
+"r": {
+"t": "Technical Operations Manager",
+"e": "IITA",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-26",
+"u": "https://apply.workable.com/j/560A1154C2",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"apply.workable.com|/j/0e2df8b228": {
+"source": "IITA",
+"r": {
+"t": "YAFEN and Country Liaison Officer",
+"e": "IITA",
+"v": "Lusaka",
+"c": [
+"zm"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-16",
+"u": "https://apply.workable.com/j/0E2DF8B228",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"djamo.breezy.hr|/p/173896e93b32-fraud-operations-lead": {
+"source": "Djamo",
+"r": {
+"t": "Fraud Operations Lead",
+"e": "Djamo",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Juridique et conformité",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://djamo.breezy.hr/p/173896e93b32-fraud-operations-lead",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"djamo.breezy.hr|/p/4da184dca31e-tech-lead-backend": {
+"source": "Djamo",
+"r": {
+"t": "Tech Lead (Backend)",
+"e": "Djamo",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-10-19",
+"u": "https://djamo.breezy.hr/p/4da184dca31e-tech-lead-backend",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gozem.breezy.hr|/p/c2bb08960011-chargee-administrative": {
+"source": "Gozem",
+"r": {
+"t": "Chargée Administrative",
+"e": "Gozem",
+"v": "Brazzaville",
+"c": [
+"cg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-11-17",
+"u": "https://gozem.breezy.hr/p/c2bb08960011-chargee-administrative",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gozem.breezy.hr|/p/96a4f26ccf44-city-manager": {
+"source": "Gozem",
+"r": {
+"t": "City Manager",
+"e": "Gozem",
+"v": "Lomé",
+"c": [
+"tg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-10-20",
+"u": "https://gozem.breezy.hr/p/96a4f26ccf44-city-manager",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gozem.breezy.hr|/p/e4a6760eaf52-comptable-experimente": {
+"source": "Gozem",
+"r": {
+"t": "Comptable Expérimenté",
+"e": "Gozem",
+"v": "Libreville",
+"c": [
+"ga"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-10-28",
+"u": "https://gozem.breezy.hr/p/e4a6760eaf52-comptable-experimente",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gozem.breezy.hr|/p/422bc97a068d-cybersecurity-manager": {
+"source": "Gozem",
+"r": {
+"t": "Cybersecurity Manager",
+"e": "Gozem",
+"v": "Lomé",
+"c": [
+"tg"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-07",
+"u": "https://gozem.breezy.hr/p/422bc97a068d-cybersecurity-manager",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gozem.breezy.hr|/p/0bb7d91534b4-responsable-ville": {
+"source": "Gozem",
+"r": {
+"t": "Responsable Ville",
+"e": "Gozem",
+"v": "",
+"c": [
+"ga"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-11-11",
+"u": "https://gozem.breezy.hr/p/0bb7d91534b4-responsable-ville",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gozem.breezy.hr|/p/31a4280fbeaf-sales-manager": {
+"source": "Gozem",
+"r": {
+"t": "Sales Manager",
+"e": "Gozem",
+"v": "Lomé",
+"c": [
+"tg"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-11-25",
+"u": "https://gozem.breezy.hr/p/31a4280fbeaf-sales-manager",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"gozem.breezy.hr|/p/0cdf578bd7f7-senior-growth-analyst": {
+"source": "Gozem",
+"r": {
+"t": "Senior Growth Analyst",
+"e": "Gozem",
+"v": "",
+"c": [
+"tg",
+"cm",
+"bj",
+"ga"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-10-12",
+"u": "https://gozem.breezy.hr/p/0cdf578bd7f7-senior-growth-analyst",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"teamtailor.com|8885932": {
+"source": "Solevo",
+"r": {
+"t": "Credit Controller",
+"e": "Solevo",
+"v": "Le Cap",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-15",
+"u": "https://solevo-1695109387.teamtailor.com/jobs/8885932-credit-controller",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"teamtailor.com|8854310": {
+"source": "Solevo",
+"r": {
+"t": "Group Risk Officer",
+"e": "Solevo",
+"v": "Germiston",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-08",
+"u": "https://solevo-1695109387.teamtailor.com/jobs/8854310-group-risk-officer",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"teamtailor.com|8854097": {
+"source": "Solevo",
+"r": {
+"t": "Product Manager Industrial Applications · Energy (OIL & GAS)",
+"e": "Solevo",
+"v": "Lagos",
+"c": [
+"ng"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-08",
+"u": "https://solevo-1695109387.teamtailor.com/jobs/8854097-product-manager-industrial-applications-energy-oil-gas",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"teamtailor.com|8669835": {
+"source": "Solevo",
+"r": {
+"t": "Business manager – animal feed",
+"e": "Solevo",
+"v": "",
+"c": [
+"ng",
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-05",
+"u": "https://solevo-1695109387.teamtailor.com/jobs/8669835-business-manager-animal-feed",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"teamtailor.com|8630372": {
+"source": "Solevo",
+"r": {
+"t": "Sales Account Manager- Home & personal Care",
+"e": "Solevo",
+"v": "Sheraton Al Matar",
+"c": [
+"eg"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-10-28",
+"u": "https://solevo-1695109387.teamtailor.com/jobs/8630372-sales-account-manager-home-personal-care",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"enkoeducation.applytojob.com|/apply/2tfudhsik5/project-manager-open-applications": {
+"source": "Enko Education",
+"r": {
+"t": "Project Manager - Open Applications",
+"e": "Enko Education",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://enkoeducation.applytojob.com/apply/2tFUDhSIK5/Project-Manager-Open-Applications",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"enkoeducation.applytojob.com|/apply/o3zgfhwspe/bibliothcaire-eca-lead": {
+"source": "Enko Education",
+"r": {
+"t": "Bibliothécaire / ECA lead",
+"e": "Enko Education",
+"v": "Ngaparou",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://enkoeducation.applytojob.com/apply/o3ZgFHwspe/Bibliothcaire-ECA-Lead",
+"l": "2027-03-01",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"enkoeducation.applytojob.com|/apply/pe4gzwtxmw/finance-officer-fo": {
+"source": "Enko Education",
+"r": {
+"t": "Finance Officer (FO)",
+"e": "Enko Education",
+"v": "Mbour",
+"c": [
+"sn"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://enkoeducation.applytojob.com/apply/Pe4GZwTxMw/Finance-Officer-FO",
+"l": "2027-01-17",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"enkoeducation.applytojob.com|/apply/inrqjgjxv3/responsable-de-la-protection-de-lenfance-et-de-lorientation-universitaire": {
+"source": "Enko Education",
+"r": {
+"t": "Responsable de la Protection de l’enfance et de l’Orientation universitaire",
+"e": "Enko Education",
+"v": "Ngaparou",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://enkoeducation.applytojob.com/apply/INRQJgjxv3/Responsable-De-La-Protection-De-Lenfance-Et-De-LOrientation-Universitaire",
+"l": "2027-03-14",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"enkoeducation.applytojob.com|/apply/zanmay9dka/head-of-campus": {
+"source": "Enko Education",
+"r": {
+"t": "Head of Campus",
+"e": "Enko Education",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://enkoeducation.applytojob.com/apply/ZANmaY9DKA/Head-Of-Campus",
+"l": "2027-03-07",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"enkoeducation.applytojob.com|/apply/cjmu8nhiyc/operations-lead": {
+"source": "Enko Education",
+"r": {
+"t": "Operations Lead",
+"e": "Enko Education",
+"v": "Douala",
+"c": [
+"cm"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://enkoeducation.applytojob.com/apply/CjMu8nhiYC/Operations-Lead",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"enkoeducation.applytojob.com|/apply/cebom84jj3/head-of-school": {
+"source": "Enko Education",
+"r": {
+"t": "Head of School",
+"e": "Enko Education",
+"v": "Maputo",
+"c": [
+"mz"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://enkoeducation.applytojob.com/apply/CEbOm84Jj3/Head-Of-School",
+"l": "2027-01-08",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"enkoeducation.applytojob.com|/apply/9xyefsbbbj/graphic-designer-community-manager": {
+"source": "Enko Education",
+"r": {
+"t": "Graphic Designer & Community Manager",
+"e": "Enko Education",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://enkoeducation.applytojob.com/apply/9xYEFSBBbj/Graphic-Designer-Community-Manager",
+"l": "2027-01-18",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"enkoeducation.applytojob.com|/apply/q0imqkpnky/extra-curricula-activities-lead": {
+"source": "Enko Education",
+"r": {
+"t": "Extra curricula Activities Lead",
+"e": "Enko Education",
+"v": "Lusaka",
+"c": [
+"zm"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://enkoeducation.applytojob.com/apply/q0imQkpNky/Extra-Curricula-Activities-Lead",
+"l": "2027-03-01",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"lapaireglasses.applytojob.com|/apply/an1qbuvunw/charg-de-stocksguine": {
+"source": "Lapaire",
+"r": {
+"t": "Chargé de Stocks-Guinée",
+"e": "Lapaire",
+"v": "Conakry",
+"c": [
+"gn"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://lapaireglasses.applytojob.com/apply/an1QBuvUnw/Charg-De-StocksGuine",
+"l": "2027-03-15",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"lapaireglasses.applytojob.com|/apply/xiwci1p9we/responsable-dagence-conakry-guine": {
+"source": "Lapaire",
+"r": {
+"t": "Responsable d'Agence - Conakry, Guinée",
+"e": "Lapaire",
+"v": "Conakry",
+"c": [
+"gn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://lapaireglasses.applytojob.com/apply/xiwcI1P9we/Responsable-DAgence-Conakry-Guine",
+"l": "2027-03-15",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"lapaireglasses.applytojob.com|/apply/mfny9z7r3p/responsable-dagence-parakou2-bnin": {
+"source": "Lapaire",
+"r": {
+"t": "Responsable d'Agence - Parakou2, Bénin",
+"e": "Lapaire",
+"v": "Parakou",
+"c": [
+"bj"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://lapaireglasses.applytojob.com/apply/MfNy9z7R3p/Responsable-DAgence-Parakou2-Bnin",
+"l": "2027-03-07",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"lapaireglasses.applytojob.com|/apply/growccbcgc/branch-manager-jinja": {
+"source": "Lapaire",
+"r": {
+"t": "Branch Manager - Jinja",
+"e": "Lapaire",
+"v": "Kampala",
+"c": [
+"ug"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://lapaireglasses.applytojob.com/apply/GrowCCbcgC/Branch-Manager-Jinja",
+"l": "2027-03-02",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"crossboundary.applytojob.com|/apply/h5ar9vjmfa/analyst-senegal": {
+"source": "CrossBoundary",
+"r": {
+"t": "Analyst - Senegal",
+"e": "CrossBoundary",
+"v": "",
+"c": [
+"sn"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://crossboundary.applytojob.com/apply/H5AR9vjMfA/Analyst-Senegal",
+"l": "2026-12-30",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"crossboundary.applytojob.com|/apply/xwoeuo2flt/associate-the-gambia": {
+"source": "CrossBoundary",
+"r": {
+"t": "Associate - The Gambia",
+"e": "CrossBoundary",
+"v": "Gambia",
+"c": [
+"gm"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://crossboundary.applytojob.com/apply/XwOeUO2FLt/Associate-The-Gambia",
+"l": "2026-12-30",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"crossboundary.applytojob.com|/apply/buifmwunju/business-development-services-bds-specialist-the-gambia": {
+"source": "CrossBoundary",
+"r": {
+"t": "Business Development Services (BDS) Specialist - The Gambia",
+"e": "CrossBoundary",
+"v": "Banjul",
+"c": [
+"gm"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://crossboundary.applytojob.com/apply/buiFmWuNJu/Business-Development-Services-BDS-Specialist-The-Gambia",
+"l": "2027-01-03",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"crossboundary.applytojob.com|/apply/iz0k5dhakz/monitoring-and-evaluations-specialist-the-gambia": {
+"source": "CrossBoundary",
+"r": {
+"t": "Monitoring and Evaluations Specialist - The Gambia",
+"e": "CrossBoundary",
+"v": "Banjul",
+"c": [
+"gm"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://crossboundary.applytojob.com/apply/iZ0k5DHakz/Monitoring-And-Evaluations-Specialist-The-Gambia",
+"l": "2027-01-03",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"crossboundary.applytojob.com|/apply/dmvlnkigxq/finance-operations-manager": {
+"source": "CrossBoundary",
+"r": {
+"t": "Finance & Operations Manager",
+"e": "CrossBoundary",
+"v": "Le Cap",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://crossboundary.applytojob.com/apply/DmVLnkIGXq/Finance-Operations-Manager",
+"l": "2027-02-04",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"crossboundary.applytojob.com|/apply/li94xvmjsd/mba-summer-associate-2027-west-africa": {
+"source": "CrossBoundary",
+"r": {
+"t": "MBA Summer Associate 2027 - West Africa",
+"e": "CrossBoundary",
+"v": "Conakry",
+"c": [
+"gn"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://crossboundary.applytojob.com/apply/Li94xVMJsd/MBA-Summer-Associate-2027-West-Africa",
+"l": "2027-03-14",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"crossboundary.applytojob.com|/apply/ha2mikdhan/associate-principal-senegal": {
+"source": "CrossBoundary",
+"r": {
+"t": "Associate Principal - Senegal",
+"e": "CrossBoundary",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://crossboundary.applytojob.com/apply/Ha2mIKdhAN/Associate-Principal-Senegal",
+"l": "2026-12-30",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"crossboundary.applytojob.com|/apply/u9qvivrfdb/business-development-services-bds-specialist-senegal": {
+"source": "CrossBoundary",
+"r": {
+"t": "Business Development Services (BDS) Specialist - Senegal",
+"e": "CrossBoundary",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://crossboundary.applytojob.com/apply/U9qViVRFDb/Business-Development-Services-BDS-Specialist-Senegal",
+"l": "2027-01-03",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"crossboundary.applytojob.com|/apply/rpelykto9a/monitoring-and-evaluations-specialist-senegal": {
+"source": "CrossBoundary",
+"r": {
+"t": "Monitoring and Evaluations Specialist - Senegal",
+"e": "CrossBoundary",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://crossboundary.applytojob.com/apply/rPELyKtO9a/Monitoring-And-Evaluations-Specialist-Senegal",
+"l": "2027-01-03",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"crossboundary.applytojob.com|/apply/v9cdylwpvv/associate-senior-associate-investment-advisory-program-delivery-natural-capital": {
+"source": "CrossBoundary",
+"r": {
+"t": "Associate / Senior Associate - Investment Advisory Program Delivery Natural Capital",
+"e": "CrossBoundary",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://crossboundary.applytojob.com/apply/v9cdylWpvv/Associate-Senior-Associate-Investment-Advisory-Program-Delivery-Natural-Capital",
+"l": "2027-03-03",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"crossboundary.applytojob.com|/apply/wxy3z06vkv/mba-summer-associate-2027-east-africa": {
+"source": "CrossBoundary",
+"r": {
+"t": "MBA Summer Associate 2027 - East Africa",
+"e": "CrossBoundary",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://crossboundary.applytojob.com/apply/wxY3z06VKv/MBA-Summer-Associate-2027-East-Africa",
+"l": "2027-03-14",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"crossboundary.applytojob.com|/apply/afj3gbbrjc/senior-consultant-country-engagement-lead-natural-capital": {
+"source": "CrossBoundary",
+"r": {
+"t": "Senior Consultant, Country Engagement Lead - Natural Capital",
+"e": "CrossBoundary",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://crossboundary.applytojob.com/apply/Afj3GbbrJC/Senior-Consultant-Country-Engagement-Lead-Natural-Capital",
+"l": "2027-02-04",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"crossboundary.applytojob.com|/apply/1bmcjmuhpg/associate-senior-associate-consultant-natural-capital": {
+"source": "CrossBoundary",
+"r": {
+"t": "Associate / Senior Associate Consultant - Natural Capital",
+"e": "CrossBoundary",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://crossboundary.applytojob.com/apply/1bMcJmUHPG/Associate-Senior-Associate-Consultant-Natural-Capital",
+"l": "2027-02-04",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"crossboundary.applytojob.com|/apply/msmsmrqc2x/associate-power-infrastructure": {
+"source": "CrossBoundary",
+"r": {
+"t": "Associate - Power & Infrastructure",
+"e": "CrossBoundary",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://crossboundary.applytojob.com/apply/mSmsmrqC2X/Associate-Power-Infrastructure",
+"l": "2027-03-17",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"pur.recruitee.com|/o/project-manager-2027": {
+"source": "PUR",
+"r": {
+"t": "Project Manager",
+"e": "PUR",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://pur.recruitee.com/o/project-manager-2027",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"thunes.com|8204755003": {
+"source": "Thunes",
+"r": {
+"t": "Technical Project Manager",
+"e": "Thunes",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-11-20",
+"u": "https://www.thunes.com/jobs/8204755003?gh_jid=8204755003",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"thunes.com|8018681003": {
+"source": "Thunes",
+"r": {
+"t": "Treasury Officer (French-speaker)",
+"e": "Thunes",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-10-09",
+"u": "https://www.thunes.com/jobs/8018681003?gh_jid=8018681003",
+"g": "f"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"apply.workable.com|/j/ec4c432e3a": {
+"source": "Vivo Energy",
+"r": {
+"t": "AP Creditors Controller (x2) (Fixed Term Contract)",
+"e": "Vivo Energy",
+"v": "Le Cap",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://apply.workable.com/j/EC4C432E3A",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"apply.workable.com|/j/168b7a543b": {
+"source": "Vivo Energy",
+"r": {
+"t": "Loyalty Change Lead (12-Month Contract)",
+"e": "Vivo Energy",
+"v": "Le Cap",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-23",
+"u": "https://apply.workable.com/j/168B7A543B",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"apply.workable.com|/j/a322fc43cf": {
+"source": "Vivo Energy",
+"r": {
+"t": "Planning Budgeting & Forecasting Manager",
+"e": "Vivo Energy",
+"v": "Le Cap",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-15",
+"u": "https://apply.workable.com/j/A322FC43CF",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"apply.workable.com|/j/6c8fe0a203": {
+"source": "Vivo Energy",
+"r": {
+"t": "Treasurer & Credit Controller",
+"e": "Vivo Energy",
+"v": "Maputo",
+"c": [
+"mz"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://apply.workable.com/j/6C8FE0A203",
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
 }
 },
 "sources": {
 "AXIAN Group": {
-"nb": 277,
+"nb": 278,
 "echecs": 0,
 "gel": 0
 },
@@ -6043,7 +11621,7 @@
 "gel": 0
 },
 "Accor": {
-"nb": 5347,
+"nb": 5348,
 "echecs": 0,
 "gel": 0
 },
@@ -6058,7 +11636,7 @@
 "gel": 0
 },
 "Louis Dreyfus Company": {
-"nb": 362,
+"nb": 370,
 "echecs": 0,
 "gel": 0
 },
@@ -6091,7 +11669,132 @@
 "nb": 180,
 "echecs": 0,
 "gel": 0
+},
+"AGL": {
+"nb": 626,
+"echecs": 0,
+"gel": 0
+},
+"CFAO": {
+"nb": 339,
+"echecs": 0,
+"gel": 0
+},
+"Perenco": {
+"nb": 14,
+"echecs": 0,
+"gel": 0
+},
+"Orange": {
+"nb": 95,
+"echecs": 0,
+"gel": 0
+},
+"DHL": {
+"nb": 59,
+"echecs": 0,
+"gel": 0
+},
+"VINCI": {
+"nb": 5803,
+"echecs": 0,
+"gel": 0
+},
+"Alstom": {
+"nb": 32,
+"echecs": 0,
+"gel": 0
+},
+"Reckitt": {
+"nb": 7,
+"echecs": 0,
+"gel": 0
+},
+"Bureau Veritas": {
+"nb": 599,
+"echecs": 0,
+"gel": 0
+},
+"Kuehne+Nagel": {
+"nb": 40,
+"echecs": 0,
+"gel": 0
+},
+"Standard Chartered": {
+"nb": 1086,
+"echecs": 0,
+"gel": 0
+},
+"MTN": {
+"nb": 21,
+"echecs": 0,
+"gel": 0
+},
+"Airtel Africa": {
+"nb": 11,
+"echecs": 0,
+"gel": 0
+},
+"Coris Bank": {
+"nb": 8,
+"echecs": 0,
+"gel": 0
+},
+"Vivo Energy": {
+"nb": 26,
+"echecs": 0,
+"gel": 0
+},
+"IITA": {
+"nb": 34,
+"echecs": 0,
+"gel": 0
+},
+"Djamo": {
+"nb": 4,
+"echecs": 0,
+"gel": 0
+},
+"Gozem": {
+"nb": 19,
+"echecs": 0,
+"gel": 0
+},
+"Solevo": {
+"nb": 12,
+"echecs": 0,
+"gel": 0
+},
+"Enko Education": {
+"nb": 36,
+"echecs": 0,
+"gel": 0
+},
+"Lapaire": {
+"nb": 26,
+"echecs": 0,
+"gel": 0
+},
+"CrossBoundary": {
+"nb": 28,
+"echecs": 0,
+"gel": 0
+},
+"PUR": {
+"nb": 7,
+"echecs": 0,
+"gel": 0
+},
+"Thunes": {
+"nb": 39,
+"echecs": 0,
+"gel": 0
+},
+"Alan": {
+"nb": 117,
+"echecs": 0,
+"gel": 0
 }
 },
-"total": 178
+"total": 350
 }

@@ -42,6 +42,19 @@ def jour(s):
     return ''
 
 
+def fiche_json(page):
+    """Fiche JobPosting que beaucoup de sites joignent à leur page pour Google."""
+    for b in re.findall(r'(?s)<script[^>]*application/ld\+json[^>]*>(.*?)</script>', page):
+        try:
+            j = json.loads(b, strict=False)
+            for k in j if isinstance(j, list) else j.get('@graph', [j]):
+                if k.get('@type') == 'JobPosting':
+                    return k
+        except (ValueError, AttributeError):
+            pass
+    return {}
+
+
 def greenhouse(s):
     j = json.loads(lire(f"https://boards-api.greenhouse.io/v1/boards/{s['code']}/jobs?content=true"))
     return [dict(titre=k['title'], lieu=k['location']['name'], url=k['absolute_url'], publie=jour(k.get('first_published')),
@@ -59,6 +72,7 @@ def smartrec(s):
     p = json.loads(lire(base)); c = p['content']
     for o in range(100, p['totalFound'], 100):
         c += json.loads(lire(f'{base}&offset={o}'))['content']
+    c = list({k['id']: k for k in c}.values())
     if len(c) < p['totalFound'] * .97:
         raise ValueError(f"liste incomplète ({len(c)}/{p['totalFound']})")
     return [dict(titre=k['name'], lieu=f"{k['location'].get('city', '')}, {(k['location'].get('country') or '').upper()}",
@@ -78,6 +92,7 @@ def csod(s):
         if not d['requisitions']:
             break
         out += d['requisitions']; n += 1
+    out = list({k['requisitionId']: k for k in out}.values())
     if len(out) < total * .97:
         raise ValueError(f'liste incomplète ({len(out)}/{total})')
     return [dict(titre=k['displayJobTitle'], lieu=' ; '.join(f"{l.get('city') or ''}, {l.get('country') or ''}" for l in k['locations'] or []),
@@ -87,13 +102,16 @@ def csod(s):
 
 def oracle(s):
     base = f"https://{s['hote']}/hcmRestApi/resources/latest/recruitingCEJobRequisitions?onlyData=true&expand=requisitionList.secondaryLocations&finder=findReqs;siteNumber={s['site']},limit=100"
-    j = json.loads(lire(base))['items'][0]
-    if len(j['requisitionList']) < min(100, j['TotalJobsCount']):
-        raise ValueError('liste incomplète')
+    j = json.loads(lire(base))['items'][0]; tout = list(j['requisitionList']); total = j['TotalJobsCount']
+    for o in range(100, total, 100):
+        tout += json.loads(lire(f'{base},offset={o}'))['items'][0]['requisitionList']
+    tout = list({k['Id']: k for k in tout}.values())
+    if len(tout) < total * .95:
+        raise ValueError(f'liste incomplète ({len(tout)}/{total})')
     return [dict(titre=k['Title'], lieu=f"{k.get('PrimaryLocation') or ''}, {k.get('PrimaryLocationCountry') or ''}",
                  url=f"https://{s['hote']}/hcmUI/CandidateExperience/en/sites/{s['site']}/job/{k['Id']}", publie=jour(k.get('PostedDate')),
                  limite=jour(k.get('PostingEndDate')), texte=brut(k.get('ShortDescriptionStr')),
-                 detail=f"https://{s['hote']}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22{k['Id']}%22,siteNumber={s['site']}") for k in j['requisitionList']]
+                 detail=f"https://{s['hote']}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22{k['Id']}%22,siteNumber={s['site']}") for k in tout]
 
 
 def sf(s):
@@ -147,7 +165,7 @@ def sftuiles(s):
 
 def sfjson(s):
     def page(n):
-        return json.loads(lire(f"https://{s['hote']}/services/recruiting/v1/jobs", dict(locale=s['langue'], pageNumber=n, sortBy='', keywords='', location='',
+        return json.loads(lire(f"https://{s['hote']}/services/recruiting/v1/jobs", dict(locale=s['langue'], pageNumber=n, sortBy='date', keywords='', location='',
             facetFilters={}, brand='', skills=[], categoryId=0, alertId='', rcmCandidateId='')))
     un = page(0); total = un['totalJobs']; res = list(un['jobSearchResult']); taille = len(res)
     if not taille:
@@ -155,8 +173,9 @@ def sfjson(s):
     with cf.ThreadPoolExecutor(4) as e:
         for p in e.map(page, range(1, -(-total // taille))):
             res += p['jobSearchResult']
-    if len(res) < total * .95:
-        raise ValueError(f'liste incomplète ({len(res)}/{total})')
+    uniques = len({r['response']['id'] for r in res})
+    if uniques < total * .95:
+        raise ValueError(f'liste incomplète ({uniques}/{total})')
     out = []
     for k in (r['response'] for r in res):
         d = (k.get('unifiedStandardStart') or '').split('/')
@@ -178,4 +197,109 @@ def wave(s):
     return out
 
 
-LECTEURS = dict(greenhouse=greenhouse, ashby=ashby, smartrec=smartrec, csod=csod, oracle=oracle, sf=sf, sftuiles=sftuiles, sfjson=sfjson, wave=wave)
+def talentsoft(s):
+    """Cartes paginées ; la localisation est la dernière ligne de la carte."""
+    out, n, total = {}, 1, 1
+    while len(out) < total and n < 80:
+        t = lire(f"https://{s['hote']}/offre-de-emploi/liste-offres.aspx?page={n}&LCID=1036")
+        m = re.search(r'\((\d+) offres?', t)
+        if not m:
+            raise ValueError('page de résultats non reconnue')
+        total = int(m[1]); avant = len(out)
+        for b in re.split(r'(?=<div class="ts-offer-card Layer")|(?=<li[^>]+class="ts-offer-list-item)', t)[1:]:
+            a = re.search(r'(?s)href="(/[^"]+_\d+\.aspx)"[^>]*>(.*?)</a>', b)
+            if a:
+                u = f"https://{s['hote']}{html.unescape(a[1])}"
+                li = [brut(x) for x in re.findall(r'(?s)<li[^>]*>(.*?)</li>', b)]
+                d = re.search(r'\b(\d\d)/(\d\d)/(\d{4})\b', ' '.join(li[:3]))
+                utile = [x for x in li[:6] if x and not re.search(r'\(\d+\)$', x) and not re.search(r'\d\d/\d\d/\d{4}', x) and not re.match(r'(?:CD[ID]|Stage|VIE|Alternance|Int[eé]rim)$', x)]
+                lieux = [x for x in utile if not re.match(r'R[eé]f', x)]
+                out[u] = dict(titre=brut(a[2]), lieu=' ; '.join(lieux), entite=' ; '.join(x for x in utile if x not in lieux), url=u,
+                              publie=f'{d[3]}-{d[2]}-{d[1]}' if d else '', limite='', texte='', detail=u)
+        if len(out) == avant:
+            break
+        n += 1
+    if len(out) < total * .95:
+        raise ValueError(f'liste incomplète ({len(out)}/{total})')
+    return list(out.values())
+
+
+def workable(s):
+    j = json.loads(lire(f"https://apply.workable.com/api/v1/widget/accounts/{s['code']}?details=true"))
+    return [dict(titre=k['title'], lieu=' ; '.join(f"{l.get('city') or ''}, {l.get('countryCode') or ''}" for l in k.get('locations') or [k]),
+                 url=k['url'], publie=jour(k.get('published_on')), limite='', texte=brut(k.get('description'))) for k in j['jobs']]
+
+
+def breezy(s):
+    return [dict(titre=k['name'], lieu=' ; '.join(f"{l.get('city') or ''}, {(l.get('country') or {}).get('id') or ''}" for l in k.get('locations') or [k['location']]),
+                 url=k['url'], publie=jour(k.get('published_date')), limite='', texte='', detail=k['url']) for k in json.loads(lire(f"https://{s['code']}.breezy.hr/json"))]
+
+
+def teamtailor(s):
+    t = lire(f"https://{s['hote']}/jobs.rss?per_page=200"); out = []
+    if '<channel>' not in t:
+        raise ValueError('flux non reconnu')
+    for b in re.findall(r'(?s)<item>(.*?)</item>', t):
+        v = lambda c: (re.search(rf'(?s)<{c}>(.*?)</{c}>', b) or ['', ''])[1]
+        d = re.search(r'\d{1,2} \w{3} \d{4}', v('pubDate'))
+        out.append(dict(titre=brut(v('title')), lieu=' ; '.join(f'{brut(a)}, {brut(c)}' for a, c in re.findall(r'(?s)<tt:city>(.*?)</tt:city>.*?<tt:country>(.*?)</tt:country>', b)),
+                        url=v('link').strip(), publie=jour(d[0]) if d else '', limite='', texte=brut(v('description'))))
+    return out
+
+
+def jazz(s):
+    t = lire(f"https://{s['code']}.applytojob.com/apply"); out = []
+    for u, a, l in re.findall(r"""(?s)<h3 class='list-group-item-heading'>\s*<a href="([^"]+)">(.*?)</a>.*?fa-map-marker'></i>(.*?)</li>""", t):
+        out.append(dict(titre=brut(a), lieu=brut(l), url=u, publie='', limite='', texte='', detail=u))
+    if not out and 'resumator' not in t:
+        raise ValueError('page non reconnue')
+    return out
+
+
+def recruitee(s):
+    return [dict(titre=k['title'], lieu=' ; '.join(f"{l.get('city') or ''}, {l.get('country_code') or ''}" for l in k.get('locations') or [k]), url=k['careers_url'],
+                 publie=jour(k.get('published_at')), limite=jour(k.get('close_at')), texte=brut((k.get('description') or '') + ' ' + (k.get('requirements') or '')))
+            for k in json.loads(lire(f"https://{s['code']}.recruitee.com/api/offers/"))['offers']]
+
+
+def phenom(s):
+    """Une requête par lot de pays ; le total par pays est relu pour contrôler que tout est là."""
+    def page(debut, choix):
+        return json.loads(lire(f"https://{s['hote']}/widgets", dict(lang=s['langue'], deviceType='desktop', country=s['pays'], pageName='search-results', ddoKey='refineSearch',
+            sortBy='', subsearch='', jobs=True, counts=True, all_fields=['country'], size=100, clearAll=False, jdsource='facets', isSliderEnable=False, pageId='page1',
+            siteType='external', keywords='', refNum=s['ref'], selected_fields=choix, **{'from': debut, 'global': True})))['refineSearch']
+    ag = [a for a in page(0, {})['data']['aggregations'] if a['field'] == 'country'][0]['value']
+    choix = [p for p in ag if re.search(s['zone'], p, re.I)]
+    out, total = {}, sum(ag[p] for p in choix)
+    while choix and len(out) < total:
+        lot = page(len(out), {'country': choix})['data']['jobs']
+        if not lot:
+            break
+        for k in lot:
+            u = f"https://{s['hote']}/{s['chemin']}/job/{k['jobSeqNo']}/"
+            out[u] = dict(titre=k['title'], lieu=f"{k.get('city') or ''}, {k.get('country') or ''}", url=u, publie=jour(k.get('postedDate')), limite='', texte='', detail=u)
+    if len(out) < total * .9:
+        raise ValueError(f'liste incomplète ({len(out)}/{total})')
+    return list(out.values())
+
+
+def vinci(s):
+    """Plan du site : la ville est dans l'adresse. Seules les fiches de la zone sont ouvertes."""
+    x = lire('https://jobs.vinci.com/sitemap.xml'); tout = {}
+    for u in re.findall(r'<loc>([^<]+/(?:job|emploi|empleo|stelle)/[^<]+)</loc>', x):
+        tout.setdefault(u.rstrip('/').rsplit('/', 1)[1], u)
+    if len(tout) < 1000:
+        raise ValueError('plan du site incomplet')
+    out = []
+    for u in tout.values():
+        v = u.split('/')[5].replace('-', ' ').title().replace('N Djamena', "N'Djamena")
+        o = dict(titre=u.split('/')[6].replace('-', ' '), lieu=v, url=u, publie='', limite='', texte='')
+        if re.search(s['zone'], v, re.I):
+            f = fiche_json(lire(u))
+            if f:
+                o.update(titre=brut(f['title']), publie=jour(f.get('datePosted')), limite='', texte=brut(f.get('description')) or 'x')
+        out.append(o)
+    return out
+
+
+LECTEURS = dict(vinci=vinci, phenom=phenom, talentsoft=talentsoft, workable=workable, breezy=breezy, teamtailor=teamtailor, jazz=jazz, recruitee=recruitee, greenhouse=greenhouse, ashby=ashby, smartrec=smartrec, csod=csod, oracle=oracle, sf=sf, sftuiles=sftuiles, sfjson=sfjson, wave=wave)
