@@ -128,6 +128,7 @@ h2.big{font-size:clamp(28px,3.4vw,40px);font-weight:300;line-height:1.12;letter-
 .offers .btn{margin-top:20px;background:#fff;color:var(--brun)}.offers .btn:hover{background:var(--sable)}
 footer .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}footer img{display:block;opacity:.8}footer a{text-decoration:none}footer a:hover{color:#fff}@media(max-width:480px){footer .w{gap:8px;font-size:12px;flex-wrap:nowrap;white-space:nowrap}footer img{width:50px;height:auto}}
 footer{background:var(--brun2);color:rgba(255,255,255,.65);font-size:14px;padding-block:26px}
+@media(max-width:760px){.row .de{display:none}}
 @media(max-width:760px){.offers{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="rec" id="recruter"><div class="w">
@@ -162,7 +163,7 @@ const LA={f:'Français demandé',e:'Anglais, français non exigé'};
 const fresh=j=>!!seen&&!seen.has(j.u);
 const exp=j=>j.x||(j.n==='j'?'Moins de 5 ans':'5 ans et plus');
 const tags=j=>(j.s?'<span class="tag">Sélection Dara</span>':'')+(fresh(j)?'<span class="tag new">Nouveau</span>':'');
-const row=j=>`<article class="row"><div class="hd">${logo(j)}<div>${tags(j)}<h3><a href="#${j.id}">${esc(j.t)}</a></h3><p class="co">${esc(j.e)}</p><div class="meta"><span>${j.c.slice(0,3).map(flag).join('')}${esc(place(j))}</span><span>${esc(exp(j))}</span>${j.l?`<span class="end">Avant le ${nice(j.l)}</span>`:''}${j.g==='f'?'<span>Français demandé</span>':''}${age(j)?`<span>${age(j)}</span>`:''}</div></div></div><div class="side">${heart(j)}<a class="btn" href="#${j.id}" aria-label="Voir l'offre : ${esc(j.t)}, ${esc(j.e)}">Voir l'offre</a></div></article>`;
+const row=j=>`<article class="row"><div class="hd">${logo(j)}<div>${tags(j)}<h3><a href="#${j.id}">${esc(j.t)}</a></h3><p class="co">${esc(j.e)}</p>${E[j.e]?`<p class="de">${esc(E[j.e])}</p>`:''}<div class="meta"><span>${j.c.slice(0,3).map(flag).join('')}${esc(place(j))}</span><span>${esc(exp(j))}</span>${j.l?`<span class="end">Avant le ${nice(j.l)}</span>`:''}${j.g==='f'?'<span>Français demandé</span>':''}${age(j)?`<span>${age(j)}</span>`:''}</div></div></div><div class="side">${heart(j)}<a class="btn" href="#${j.id}" aria-label="Voir l'offre : ${esc(j.t)}, ${esc(j.e)}">Voir l'offre</a></div></article>`;
 function draw(){
  const q=norm($('q').value.trim()).split(/\s+/).filter(Boolean),f=$('metier').value,l=$('niveau').value,s=$('tri').value,g=$('langue').value;
  const kept=J.filter(j=>fav.has(j.u)).length;$('nm').textContent=kept;$('mine').setAttribute('aria-pressed',mine);
