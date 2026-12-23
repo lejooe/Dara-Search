@@ -158,7 +158,7 @@ const FR=['bf', 'bi', 'bj', 'cd', 'cf', 'cg', 'ci', 'cm', 'dj', 'ga', 'gn', 'km'
 const day=s=>{const[a,b,c]=s.split('-');return new Date(a,b-1,c)},nice=s=>day(s).toLocaleDateString('fr-FR',{day:'numeric',month:'long'});
 // Étiquette de provenance sur les liens Postuler, sauf les sites où elle n'a pas pu être vérifiée
 const out=u=>/#|[?&]utm_source=|\/\/(www\.afdb\.org|careers\.se\.com)\//.test(u)?u:u+(u.includes('?')?'&':'?')+'utm_source=dara';
-const track=(n,j,k=0)=>{if(!window.umami)return void(k<8&&setTimeout(()=>track(n,j,k+1),600));try{window.umami.track(n,j?.raw||(j?{offre:`${j.t}, ${j.e}`.slice(0,200),pays:j.c.length>2?'Plusieurs pays':j.c.map(c=>P[c]).join(', ')}:undefined))}catch{}};
+const track=(n,j,k=0)=>{if(!window.umami)return void(k<8&&setTimeout(()=>track(n,j,k+1),600));try{window.umami.track(n,j?.raw||(j?{entreprise:j.e,offre:`${j.t}, ${j.e}`.slice(0,200),pays:j.c.length>2?'Plusieurs pays':j.c.map(c=>P[c]).join(', ')}:undefined))}catch{}};
 const flag=c=>`<img class="fl" src="/jobs/flags/${c}.svg" alt="">`;
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 let J=[],zone='',n=20,seen=null;

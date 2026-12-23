@@ -290,26 +290,6 @@
 "manque": 0,
 "depuis": "2026-12-23"
 },
-"visa.wd5.myworkdayjobs.com|/visa/job/ci---abidjan-cote-divoire/director---merchant-services-and-acquiring_ref082076w": {
-"source": "main",
-"r": {
-"t": "Director, Merchant Services and Acquiring",
-"e": "Visa",
-"v": "Abidjan",
-"c": [
-"ci"
-],
-"f": "Commercial et marketing",
-"n": "c",
-"d": "2026-12-16",
-"l": "",
-"x": "10 ans",
-"u": "https://visa.wd5.myworkdayjobs.com/Visa/job/CI---Abidjan-Cote-DIvoire/Director---Merchant-Services-and-Acquiring_REF082076W",
-"s": 1
-},
-"manque": 0,
-"depuis": "2026-12-23"
-},
 "unops.org|/careersmarketplace/jobdetail/director-multi-country-office/5430": {
 "source": "main",
 "r": {
@@ -25476,5 +25456,5 @@
 "gel": 0
 }
 },
-"total": 627
+"total": 626
 }
