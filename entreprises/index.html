@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dara Advisory</title>
+<meta name="description" content="Dara Advisory recrute pour les entreprises africaines et les groupes implantés en Afrique des profils de haut niveau issus de la diaspora.">
+<meta property="og:title" content="Dara Advisory">
+<meta property="og:site_name" content="Dara Advisory">
+<meta property="og:description" content="Dara Advisory recrute pour les entreprises africaines et les groupes implantés en Afrique des profils de haut niveau issus de la diaspora.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.dara-advisory.com/entreprises/">
+<meta property="og:image" content="https://www.dara-advisory.com/assets/canyon-v2.jpg">
+<meta name="theme-color" content="#3A261D">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
+<link rel="canonical" href="https://www.dara-advisory.com/entreprises/">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+<style>
+  @font-face{font-family:"Manrope";font-style:normal;font-weight:300;font-display:swap;src:url(/assets/fonts/manrope-300.woff2) format("woff2")}
+  @font-face{font-family:"Manrope";font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/manrope-400.woff2) format("woff2")}
+  @font-face{font-family:"Manrope";font-style:normal;font-weight:500;font-display:swap;src:url(/assets/fonts/manrope-500.woff2) format("woff2")}
+  @font-face{font-family:"Manrope";font-style:normal;font-weight:600;font-display:swap;src:url(/assets/fonts/manrope-600.woff2) format("woff2")}
+  :root{
+    --espresso:#3A261D;
+    --espresso-2:#2A1B14;
+    --cuivre:#8A5A3B;
+    --sable:#C9A98B;
+    --lin:#E6DCD0;
+    --creme:#F6F1EA;
+    --olive:#5B5733;
+    --nuit:#353B49;
+    --texte:#2B211C;
+    --gris:#6E625A;
+    --max:1200px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:"Manrope",Arial,sans-serif;color:var(--texte);background:var(--creme);-webkit-font-smoothing:antialiased;line-height:1.6}
+  img{display:block;max-width:100%}
+  a{color:inherit}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 40px}
+  .eyebrow{font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:600}
+  .num{font-variant-numeric:tabular-nums}
+
+  /* ---------- En-tête ---------- */
+  header{position:absolute;inset:0 0 auto 0;z-index:10}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:84px;max-width:none;padding:0 calc(max(0px,(100% - 1160px)/2) + max(20px,3vw))}
+  header img{height:24px;width:auto}
+  header nav{display:flex;gap:36px;align-items:center}
+  header nav a{color:#fff;text-decoration:none;font-size:14px;font-weight:500;opacity:.85;transition:opacity .2s}
+  header nav a:hover{opacity:1}
+  header nav a.pill{border:1px solid rgba(255,255,255,.55);padding:9px 20px;border-radius:999px;opacity:1}
+  header nav a.pill b{display:none;font-weight:500}
+  header nav a.pill:hover{background:#fff;color:var(--espresso)}
+
+.sw{display:inline-flex;padding:4px;border-radius:99px;background:rgba(255,255,255,.14);font-size:15px;line-height:1}
+.sw a,.top .sw a,header .sw a{display:flex;align-items:center;min-height:36px;padding:0 18px;border-radius:99px;color:#fff;text-decoration:none;font-weight:500;opacity:1}
+.sw a:hover{background:rgba(255,255,255,.16);text-decoration:none!important}.sw a[aria-current]{background:#fff;color:#3A261D;font-weight:600}
+  .logos{display:flex;align-items:center;gap:22px}
+  header nav.sw{gap:0}header nav.sw a{font-size:15px}
+  /* ---------- Hero ---------- */
+  .hero{position:relative;display:flex;align-items:center;min-height:100vh;min-height:100svh;background:var(--espresso);overflow:hidden}
+  .hero-txt{position:relative;z-index:2;width:min(64%,940px);padding:110px 0 80px calc(max(0px,(100% - 1160px)/2) + max(20px,3vw));color:#fff}
+  .hero-inner{max-width:640px}
+  .hero .eyebrow{color:var(--sable);margin-bottom:28px}
+  .hero h1{font-weight:300;font-size:clamp(40px,5.2vw,76px);line-height:1.04;letter-spacing:-.025em}
+  .hero h1 em{font-style:normal;font-weight:600}
+  .hero p.lead{margin-top:32px;font-size:18px;line-height:1.65;color:rgba(255,255,255,.78);max-width:500px}
+  .cta{display:flex;gap:14px;flex-wrap:wrap;margin-top:44px}
+  .btn{display:inline-flex;align-items:center;gap:12px;padding:16px 28px;border-radius:999px;font-size:15px;font-weight:600;text-decoration:none;transition:all .25s}
+  .btn-light{background:#fff;color:var(--espresso)}
+  .btn-light:hover{background:var(--lin)}
+  .btn-ghost{color:#fff;border:1px solid rgba(255,255,255,.4)}
+  .btn-ghost:hover{border-color:#fff}
+  .btn .arr{transition:transform .25s}
+  .btn:hover .arr{transform:translateX(4px)}
+  .hero-img{position:absolute;top:0;bottom:0;right:0;width:min(85%,820px);overflow:hidden}
+  .hero-media{position:absolute;inset:0;transform:scale(1.04);animation:zoom 14s ease-out forwards}
+  .hero-media picture{position:absolute;inset:0}
+  .hero-media img{width:100%;height:100%;object-fit:cover}
+  .hero-img::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;opacity:.07;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+  #sable{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+  .hero-img::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#3A261D 0%,rgba(58,38,29,.82) 9%,rgba(58,38,29,.62) 24%,rgba(58,38,29,.38) 40%,rgba(58,38,29,.14) 58%,rgba(58,38,29,.06) 78%,rgba(58,38,29,.2) 100%),linear-gradient(180deg,rgba(42,27,20,.4) 0%,rgba(42,27,20,0) 22%,rgba(42,27,20,0) 72%,rgba(42,27,20,.5) 100%)}
+  @keyframes zoom{to{transform:scale(1)}}
+
+  /* ---------- Sections ---------- */
+  section{padding:140px 0}
+  .sec-head{display:grid;grid-template-columns:220px 1fr;gap:40px;margin-bottom:72px}
+  .sec-head .eyebrow{color:var(--cuivre);padding-top:14px}
+  .sec-head h2{font-weight:300;font-size:clamp(30px,3.4vw,48px);line-height:1.15;letter-spacing:-.02em;max-width:860px;color:var(--espresso)}
+  .sec-head h2 strong{font-weight:600}
+
+  /* Mission */
+  .mission-grid{display:grid;grid-template-columns:220px 1fr 1fr;gap:40px}
+  .mission-card{border-top:1px solid rgba(58,38,29,.2);padding-top:28px}
+  .mission-card .k{font-size:13px;font-weight:600;color:var(--olive);letter-spacing:.06em;text-transform:uppercase;margin-bottom:14px}
+  .mission-card h3{font-size:22px;font-weight:600;color:var(--espresso);line-height:1.3;margin-bottom:16px}
+  .mission-card p{color:var(--gris);font-size:16px}
+
+  /* Approche */
+  .approche{background:#fff}
+  .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-left:260px;border-top:1px solid rgba(58,38,29,.15)}
+  .step{padding:36px 28px 0 0;position:relative}
+  .step::before{content:"";position:absolute;top:-5px;left:0;width:9px;height:9px;border-radius:50%;background:var(--espresso)}
+  .step .n{font-size:13px;font-weight:600;color:var(--sable);letter-spacing:.1em}
+  .step h3{font-size:19px;font-weight:600;color:var(--espresso);margin:10px 0 10px;line-height:1.3}
+  .step p{font-size:15px;color:var(--gris)}
+
+
+  /* Contact */
+  .contact{background:var(--espresso);color:#fff}
+  .contact .sec-head .eyebrow{color:var(--sable)}
+  .contact .sec-head h2{color:#fff}
+  .contact-grid{display:grid;grid-template-columns:220px 1fr;gap:40px}
+  .mail{display:inline-block;font-size:clamp(26px,4.2vw,60px);font-weight:300;letter-spacing:-.02em;text-decoration:none;border-bottom:1px solid rgba(255,255,255,.35);padding-bottom:6px;transition:border-color .25s,color .25s;word-break:break-word}
+  .mail:hover{border-color:#fff;color:var(--lin)}
+  .contact .sub{margin-top:28px;color:rgba(255,255,255,.7);max-width:620px;font-size:17px}
+  .contact-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:40px;margin-top:80px;padding-top:36px;border-top:1px solid rgba(255,255,255,.18)}
+  .contact-cols h5{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--sable);font-weight:600;margin-bottom:14px}
+  .contact-cols p,.contact-cols a{font-size:15px;color:rgba(255,255,255,.85);text-decoration:none;line-height:1.8}
+  .contact-cols a:hover{color:#fff;text-decoration:underline}
+  .soc a{display:flex;align-items:center;gap:12px;width:max-content}
+  .soc a+a{margin-top:6px}
+  .soc svg{flex:none;opacity:.9}
+  .soc a:hover{text-decoration:none}
+  .soc a:hover span{text-decoration:underline}
+
+  /* Pied de page */
+  footer{background:var(--espresso-2);color:rgba(255,255,255,.55);font-size:13px}
+  footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:24px;padding-top:32px;padding-bottom:32px;flex-wrap:wrap}
+  footer img{height:16px;opacity:.8}
+  footer details summary{cursor:pointer;list-style:none}
+  footer details summary::-webkit-details-marker{display:none}
+  footer details summary:hover{color:#fff}
+  .legal{max-width:var(--max);margin:0 auto;padding:0 40px 40px;color:rgba(255,255,255,.6);font-size:13px;line-height:1.8;display:none}
+  .legal.on{display:block}
+  .legal button{background:none;border:0;padding:0;font:inherit;color:inherit;text-decoration:underline;cursor:pointer}
+  .legal button:disabled{text-decoration:none;color:#fff;cursor:default}
+  .legal h6{color:#fff;font-size:12px;letter-spacing:.16em;text-transform:uppercase;margin:20px 0 6px}
+
+  /* Apparition au défilement */
+  .reveal{opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none}.hero-media{animation:none;transform:none}}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:1000px){
+    .sec-head,.mission-grid,.contact-grid{grid-template-columns:1fr;gap:20px}
+    .mission-card{grid-column:auto!important}
+    .sec-head{margin-bottom:48px}
+    .steps{margin-left:0}
+    .steps{grid-template-columns:1fr 1fr;row-gap:40px}
+  }
+  @media (max-width:760px){
+    .wrap{padding:0 24px}
+    header .wrap{padding:0 max(20px,3vw);height:68px}
+    .logos{gap:12px}header img{height:20px}header nav.sw a{padding:0 11px;min-height:34px;font-size:13.5px}header nav:not(.sw){display:none}
+    .hero{align-items:flex-end}
+    .hero-img{width:100%}
+    .hero-img::after{background:linear-gradient(180deg,rgba(42,27,20,.5) 0%,rgba(58,38,29,.1) 22%,rgba(58,38,29,.55) 50%,rgba(58,38,29,.94) 68%,#3A261D 82%)}
+    .hero-txt{width:100%;padding:0 max(20px,3vw) 72px}
+    .hero-inner{padding-left:0}
+    section{padding:96px 0}
+    .steps{grid-template-columns:1fr}
+    .mail{font-size:21px}
+    .contact-cols{grid-template-columns:1fr;gap:28px}
+  }
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://www.dara-advisory.com/#website", "name": "Dara Advisory", "alternateName": "Dara", "url": "https://www.dara-advisory.com/"}, {"@type": "Organization", "@id": "https://www.dara-advisory.com/#organization", "name": "Dara Advisory", "legalName": "Dara Search", "url": "https://www.dara-advisory.com/", "logo": "https://www.dara-advisory.com/assets/favicon-512.png", "email": "recruitment@dara-advisory.com", "address": {"@type": "PostalAddress", "streetAddress": "60 rue François 1er", "postalCode": "75008", "addressLocality": "Paris", "addressCountry": "FR"}, "sameAs": ["https://www.linkedin.com/company/dara-advisory/", "https://www.instagram.com/dara.advisory/"]}]}</script>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="logos"><a href="/entreprises/" aria-label="Dara Search"><img src="/assets/logo-dara.svg" alt="Dara"></a><nav class="sw" aria-label="Choisir une page"><a href="/candidats/">Candidats</a><a href="/entreprises/" aria-current="page">Entreprises</a></nav></div>
+    <nav>
+      <a href="#contact" class="pill" aria-label="Nous contacter"><span>Nous contacter</span><b>Contact</b></a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" style="padding:0">
+    <div class="hero-txt">
+      <div class="hero-inner">
+        <h1>Les talents de la diaspora, au service de vos <em>ambitions</em></h1>
+        <p class="lead">Dara recrute pour les entreprises africaines, et pour les groupes internationaux implantés en Afrique, des profils de haut niveau issus de la diaspora, sur leurs fonctions stratégiques.</p>
+        <div class="cta">
+          <a class="btn btn-light" href="mailto:recruitment@dara-advisory.com?subject=Demande%20de%20recrutement">Confier un recrutement <span class="arr">→</span></a>
+          <a class="btn btn-ghost" href="#approche">Notre approche</a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-img"><div class="hero-media"><picture><source srcset="/assets/canyon-v2.webp" type="image/webp"><img src="/assets/canyon-v2.jpg" alt=""></picture><canvas id="sable" aria-hidden="true"></canvas></div></div>
+  </section>
+
+  <!-- MISSION -->
+  <section id="mission">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">01 · Pourquoi Dara</p>
+        <h2>Formés à l'international et attachés au continent, les professionnels de la diaspora apportent à vos équipes <strong>les standards des plus grandes entreprises</strong></h2>
+      </div>
+      <div class="mission-grid">
+        <div></div>
+        <div class="mission-card reveal" style="grid-column:span 2">
+          <h3>Un réseau qualifié, directement mobilisable</h3>
+          <p>Grâce à notre base de candidats qualifiés, aux réseaux des grandes écoles et à une communauté de plus de 2&nbsp;000 membres, nous vous donnons accès à des profils que les canaux de recrutement classiques ne touchent pas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APPROCHE -->
+  <section id="approche" class="approche">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">02 · Approche</p>
+        <h2>Un accompagnement complet, de l'analyse de votre besoin à <strong>l'intégration du candidat</strong></h2>
+      </div>
+      <div class="steps reveal">
+        <div class="step"><p class="n">01</p><h3>Analyse du besoin</h3><p>Compréhension du poste, de l'équipe et du contexte.</p></div>
+        <div class="step"><p class="n">02</p><h3>Identification</h3><p>Cartographie des talents et approche directe des candidats.</p></div>
+        <div class="step"><p class="n">03</p><h3>Évaluation</h3><p>Entretiens d'évaluation et présélection rigoureuse.</p></div>
+        <div class="step"><p class="n">04</p><h3>Présentation &amp; suivi</h3><p>Présentation d'une sélection de candidats, puis suivi de l'intégration.</p></div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CONTACT -->
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">03 · Contact</p>
+        <h2>Parlons de vos prochains recrutements</h2>
+      </div>
+      <div class="contact-grid">
+        <div></div>
+        <div class="reveal">
+          <a class="mail" href="mailto:recruitment@dara-advisory.com?subject=Demande%20de%20recrutement">recruitment@dara-advisory.com</a>
+          <p class="sub">Décrivez-nous le poste, le pays et votre calendrier : un consultant revient vers vous rapidement.</p>
+          <div class="contact-cols">
+            <div class="soc"><h5>Réseaux</h5><a href="https://www.linkedin.com/company/dara-advisory/" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" aria-hidden="true" fill="currentColor" viewBox="0 0 16 16"> <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/> </svg><span>LinkedIn</span></a><a href="https://www.instagram.com/dara.advisory/" target="_blank" rel="noopener"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" aria-hidden="true" fill="currentColor" viewBox="0 0 16 16"> <path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.9 3.9 0 0 0-1.417.923A3.9 3.9 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.9 3.9 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.9 3.9 0 0 0-.923-1.417A3.9 3.9 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599s.453.546.598.92c.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.5 2.5 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.5 2.5 0 0 1-.92-.598 2.5 2.5 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233s.008-2.388.046-3.231c.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92s.546-.453.92-.598c.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92m-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217m0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334"/> </svg><span>Instagram</span></a></div>
+            <div><h5>Présence</h5><p>France · Côte d'Ivoire<br>Sénégal · Bénin · Cameroun</p></div>
+            <div><h5>Adresse</h5><p>60 rue François 1er<br>75008 Paris</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="/assets/logo-dara.svg" alt="DARA">
+    <span>© 2026 Dara Search SAS</span>
+    <a href="#mentions" id="ml" style="text-decoration:none">Mentions légales</a>
+  </div>
+  <div class="legal" id="mentions">
+    <h6>Éditeur</h6>
+    <p>Dara Search, SAS au capital de 1 000 €, immatriculée au RCS de Paris sous le n° 108 740 697. Siège social : 60 rue François 1er, 75008 Paris.</p>
+    <h6>Hébergement</h6>
+    <p>GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis.</p>
+    <h6>Dara Jobs</h6>
+    <p>Les logos des employeurs appartiennent à leurs propriétaires. Nous comptons les visites de la page d'offres, les clics et les recherches sans offre exacte, sans cookies, avec Umami. <button id="opt" type="button">Ne pas me compter</button> La recherche s'appuie sur ESCO, la classification des métiers de la Commission européenne, que nous avons adaptée.</p>
+  </div>
+</footer>
+
+<script>
+  // Apparition progressive des blocs
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.15});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+  // Mentions légales dépliables
+  const ml=document.getElementById('ml'),box=document.getElementById('mentions');
+  ml.addEventListener('click',e=>{e.preventDefault();box.classList.toggle('on');if(box.classList.contains('on'))box.scrollIntoView({behavior:'smooth'});});
+  // Arrivée directe depuis Dara Jobs (/entreprises/#mentions)
+  if(location.hash==='#mentions'){box.classList.add('on');addEventListener('load',()=>box.scrollIntoView());}
+  document.getElementById('opt').onclick=e=>{try{localStorage.setItem('umami.disabled','1');e.target.textContent='Vos visites ne sont plus comptées sur cet appareil.';e.target.disabled=true;}catch{}};
+
+  // Coulée de sable animée sur la photo du canyon
+  (function(){
+    if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const cv=document.getElementById('sable'), img=cv.parentElement.querySelector('img'), ctx=cv.getContext('2d');
+    const IW=979, IH=1600;                 // dimensions de la photo
+    const TOP=832, BOTTOM=1600;             // haut et bas de la coulée (pixels photo)
+    // bords de la coulée selon la hauteur (relevés sur la photo)
+    const L=y=>y<900?481:481+(y-900)*0.022, R=y=>y<900?552:552+(y-900)*0.012;
+    let W=0,H=0,sc=1,ox=0,oy=0,dpr=1,run=true,parts=[];
+    function fit(){
+      const r=cv.getBoundingClientRect(); dpr=Math.min(window.devicePixelRatio||1,2);
+      W=r.width; H=r.height; cv.width=W*dpr; cv.height=H*dpr; ctx.setTransform(dpr,0,0,dpr,0,0);
+      sc=Math.max(W/IW,H/IH); ox=(W-IW*sc)/2; oy=(H-IH*sc)/2;   // object-fit: cover centré
+    }
+    function grain(fresh){
+      const thin=Math.random()<0.08;                      // filet secondaire, plus discret
+      const y=fresh?TOP+Math.random()*6:TOP+Math.random()*(BOTTOM-TOP);
+      const u=(Math.random()+Math.random()+Math.random())/3; // concentré au centre
+      return {thin,u,y,v:fresh?0.6+Math.random()*1.2:2+Math.random()*7,
+              a:thin?0.05+Math.random()*0.08:0.05+Math.random()*0.16,
+              w:0.5+Math.random()*0.7, j:(Math.random()-0.5)*0.6};
+    }
+    function xOf(p){
+      if(p.thin) return 586+p.j*4;
+      const l=L(p.y), r=R(p.y); return l+(r-l)*p.u+p.j;
+    }
+    function frame(){
+      if(!run) return;
+      ctx.clearRect(0,0,W,H);
+      for(const p of parts){
+        p.v=Math.min(p.v+0.07,9.5); p.y+=p.v;
+        if(p.y>BOTTOM) Object.assign(p,grain(true));
+        const x=ox+xOf(p)*sc, y=oy+p.y*sc, len=Math.max(4,p.v*5)*sc;
+        ctx.strokeStyle='rgba(222,166,118,'+p.a+')'; ctx.lineWidth=p.w;
+        ctx.beginPath(); ctx.moveTo(x,y-len); ctx.lineTo(x,y); ctx.stroke();
+      }
+      requestAnimationFrame(frame);
+    }
+    function start(){ fit(); parts=Array.from({length:W<600?500:950},()=>grain(false)); frame(); }
+    if(img.complete) start(); else img.addEventListener('load',start);
+    window.addEventListener('resize',fit);
+    // pause quand l'en-tête n'est plus visible
+    new IntersectionObserver(es=>{const vis=es[0].isIntersecting; if(vis&&!run){run=true;frame();} else if(!vis) run=false;}).observe(cv);
+  })();
+</script>
+</body>
+</html>
