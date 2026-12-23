@@ -83,18 +83,12 @@ main{padding-block:clamp(28px,4vw,48px)}
 .new{background:var(--olive);color:#fff}.tag+.tag{margin-left:6px}
 #since{margin:-6px 0 14px;color:var(--olive);font-weight:600}
 #tog{display:none}#fil{margin-top:12px}.quick:has(#mine[hidden])+#fil{margin-top:0}
-.al{background:var(--brun);color:#fff;border-radius:18px;padding:clamp(22px,3vw,36px);margin:22px 0 32px;display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:clamp(18px,4vw,48px)}
-.al h2{font-weight:300;font-size:clamp(24px,2.6vw,32px);line-height:1.15}.al p{color:rgba(255,255,255,.75);margin-top:10px}
-.al form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.al label{display:grid;gap:4px;font-size:14px;font-weight:500}.al .full{grid-column:1/-1}
-.al input,.al select{color:var(--texte);border-color:transparent}.al .ck{display:flex;gap:12px;align-items:flex-start;font-weight:400;color:rgba(255,255,255,.75)}.ck input{width:22px;height:22px;flex:none;accent-color:var(--sable)}
-.al .btn{background:var(--sable);color:var(--brun2)}.al .btn:hover{background:#fff}#ok{margin:0;color:#fff;font-weight:600}
 #fiche{max-width:820px;margin:auto}#fiche h1{font-weight:300;font-size:clamp(30px,4.4vw,46px);line-height:1.1;letter-spacing:-.02em;color:var(--brun);margin-top:14px;overflow-wrap:break-word}
 #fiche>.co{font-size:20px;font-weight:600;margin-top:10px}#fiche>.de{font-size:17px;margin-top:6px;color:var(--gris)}
 #fiche dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;background:#fff;border-radius:14px;padding:24px;margin:26px 0}#fiche dt{font-size:14px;color:var(--gris)}#fiche dd{margin:2px 0 0;font-weight:600;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .act{display:flex;flex-wrap:wrap;gap:10px}.act .o{background:#fff;color:var(--brun);border:1px solid #d5c8b9}.act .o:hover{border-color:var(--cuivre)}#fiche h2{font-size:20px;font-weight:600;margin:44px 0 12px}
-@media(max-width:820px){.al{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){#tog{display:inline-flex}#fil{display:none}#fil.on{display:block}.bar{margin-top:14px}main{padding-top:20px}.hero p{font-size:16px;margin-top:12px}.hero h1{padding-top:4px}.top{height:68px}.find{margin-top:20px;padding-bottom:28px}.find input,.find .btn{height:50px}}
-@media(max-width:480px){.al form{grid-template-columns:minmax(0,1fr)}#fiche dl{gap:14px;padding:18px}.act .btn{flex:1 1 100%}}
+@media(max-width:480px){#fiche dl{gap:14px;padding:18px}.act .btn{flex:1 1 100%}}
 .more{display:flex;justify-content:center;margin-top:18px}
 .none{background:#fff;border-radius:14px;padding:36px 22px;text-align:center}
 @media(max-width:820px){.sel{grid-template-columns:repeat(2,minmax(0,1fr))}}
@@ -114,10 +108,6 @@ main{padding-block:clamp(28px,4vw,48px)}
  <div class="bar"><h2 id="count" aria-live="polite">Chargement des offres…</h2><button class="link" id="reset" hidden>Effacer les filtres</button></div>
  <p id="since" hidden></p>
  <div id="l1"></div>
- <section class="al" id="alerte">
-  <div><h2>Ne manquez pas les prochaines offres</h2></div>
-  <div><p style="margin-top:0">Chaque semaine, nous publions une nouvelle sélection sur LinkedIn.</p><p><a class="btn" href="https://www.linkedin.com/company/dara-advisory/" target="_blank" rel="noopener">Suivre Dara sur LinkedIn</a></p></div>
- </section>
  <div id="l2"></div>
  <div class="more"><button class="btn" id="more" hidden>Voir plus d'offres</button></div>
 </div>
@@ -181,9 +171,9 @@ function draw(){
  $('pays').value=[...$('pays').options].some(o=>o.value===zone)?zone:'';
 }
 function route(){
- const j=J.find(j=>'#'+j.id===location.hash),was=$('fiche').hidden;
+ const j=J.find(j=>'#'+j.id===location.hash);
  $('offres').hidden=!!j;$('fiche').hidden=!j;document.querySelector('.hero').classList.toggle('slim',!!j);
- if(!j){if(!was&&location.hash==='#alerte')$('alerte').scrollIntoView();return}
+ if(!j){return}
  const link=HOME+'#'+j.id,msg=encodeURIComponent(`${j.t}, ${j.e} (${place(j)})\n${link}`);
  const near=J.filter(o=>o!==j&&(o.f===j.f||o.e===j.e)&&o.c.some(c=>j.c.includes(c)||FR.includes(c)&&j.c.some(x=>FR.includes(x)))).slice(0,3);
  $('fiche').innerHTML=`<p><a href="#offres">← Toutes les offres</a></p><div style="margin-top:18px">${logo(j)}</div><h1>${esc(j.t)}</h1><p class="co">${esc(j.e)}</p><p class="de">${esc(E[j.e])}</p><dl><div><dt>Lieu</dt><dd>${j.c.slice(0,5).map(flag).join('')}${esc((j.v?j.v+', ':'')+j.c.map(c=>P[c]).join(', '))}</dd></div><div><dt>Expérience</dt><dd>${esc(exp(j))}</dd></div><div><dt>Métier</dt><dd>${esc(j.f)}</dd></div><div><dt>Langue</dt><dd>${LA[j.g]||'Non précisée'}</dd></div><div><dt>Date limite</dt><dd>${j.l?nice(j.l):'Non précisée'}</dd></div></dl><div class="act"><a class="btn" href="${esc(j.u)}" target="_blank" rel="noopener">Postuler sur le site de l'employeur</a><a class="btn o" href="https://wa.me/?text=${msg}" target="_blank" rel="noopener">Partager sur WhatsApp</a><button class="btn o" id="cp">Copier le lien</button>${heart(j)}</div><p class="rep">Le poste n'est plus ouvert ? <a href="mailto:recruitment@dara-advisory.com?subject=${encodeURIComponent('Offre expirée : '+j.t+', '+j.e)}&body=${encodeURIComponent(link)}">Signaler une offre expirée</a></p>${near.length?`<h2>Offres proches</h2>${near.map(row).join('')}`:''}`;
