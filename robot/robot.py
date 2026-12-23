@@ -48,7 +48,7 @@ METIERS = [('Direction générale', r'^general manager|country (?:director|manag
  ('Opérations et logistique', r"administrati|traceab|\btrains\b|inspection|service delivery|liquidity|shift leader|regional lead|responsable ville|locatif|realty|restauration|\brooms\b|agronomy|\bfield\b|site manager|backline"),
  ('Projets et expertise', r'.')]
 # chez ces employeurs, un intitulé passe-partout (« Project Officer ») est un poste de programme
-ONG = re.compile(r'Catholic Relief|Save the Children|Plan International|IMPACT Initiatives|Norwegian Refugee|Médecins Sans|Humanité & Inclusion|GiveDirectly|Management Sciences|AGRA$|IITA|^ONU$|UNESCO|PNUD|Expertise France|Enko Education|^PUR$')
+ONG = re.compile(r'Catholic Relief|Save the Children|Plan International|IMPACT Initiatives|Norwegian Refugee|Médecins Sans|Humanité & Inclusion|GiveDirectly|Management Sciences|AGRA$|IITA|^ONU$|UNESCO|PNUD|Expertise France|Enko Education|^PUR$|^PATH$|FHI 360|Fondation Gates')
 SENIOR = re.compile(r'\bsenior\b|\bhead\b|\bdirector\b|\bdirect(?:eur|rice)\b|\bprincipal\b|\blead\b|\bchief\b', re.I)
 INTERNE = re.compile(r"\binternal (?:applicant|candidate)|candidat\w*(?:\.e)?s? internes?|\((?:internal|internes?)\b(?! control)", re.I)
 EXTERNE = re.compile(r"\s*\((?:external (?:applicants?|candidates?)|candidat\w*(?:\.e)?s? externes?|externes?|external)\)?\s*$", re.I)
