@@ -11,8 +11,8 @@ PLAFOND, AGE_MAX, AGE_MANUEL, SEUIL_CHUTE, JOURS_GEL = 10, 90, 45, .30, 3
 PAYS = {  # code : (ISO3, motif de noms et villes)
  'ci': ('CIV', "ivoire|ivory coast|abidjan|yamoussoukro|bouak[eé]|san[- ]p[eé]dro"), 'sn': ('SEN', 's[eé]n[eé]gal|dakar|thi[eè]s|diogo'), 'bj': ('BEN', r'b[eé]nin(?! city)|cotonou|parakou'),
  'cm': ('CMR', 'camero(?:on|un)|cameroun|douala|yaound|kribi'), 'tg': ('TGO', r'\btogo\b|lom[eé]\b'), 'ml': ('MLI', r'\bmali\b|bamako'), 'bf': ('BFA', 'burkina|ouagadougou'),
- 'ne': ('NER', r'\bniger\b|niamey'), 'gn': ('GIN', r'(?<!papua new )(?<!equatorial )guin[eé]e?a?\b(?![- ]bissau)|conakry'), 'ga': ('GAB', r'\bgabon\b|libreville|port-gentil'),
- 'cd': ('COD', r'\brdc\b|\bdrc\b|d[eé]mocratique du congo|democratic republic|dr congo|kinshasa|lubumbashi|kolwezi|\bgoma\b'), 'cg': ('COG', r'(?<!mocratique )(?<!mocratique du )r[eé]publique du congo|(?<!du )(?<!dr )(?<!the )\bcongo\b(?!,? (?:the )?democratic)|brazzaville|pointe[- ]noire'),
+ 'ne': ('NER', r'\bniger\b|niamey'), 'gn': ('GIN', r'(?<!papua new )(?<!equatorial )guin[eé]e?a?\b(?![- ](?:bissau|[eé]quatoriale))|conakry'), 'ga': ('GAB', r'\bgabon\b|libreville|port-gentil'),
+ 'cd': ('COD', r'\brdc\b|\bdrc\b|d[eé]mocratique du congo|congo,? r[eé]publique d[eé]mocratique|democratic republic|dr congo|kinshasa|lubumbashi|kolwezi|\bgoma\b'), 'cg': ('COG', r'(?<!mocratique )(?<!mocratique du )r[eé]publique du congo|(?<!du )(?<!dr )(?<!the )\bcongo\b(?!,? (?:the )?(?:democratic|r[eé]publique d[eé]mocratique))|brazzaville|pointe[- ]noire'),
  'mg': ('MDG', 'madagascar|antananarivo|tamatave|toamasina'), 'km': ('COM', r'\bcomor(?:es|os)\b|moroni'), 'dj': ('DJI', 'djibouti'), 'td': ('TCD', r'\btchad\b|\bchad\b|n.?djam[eé]na'), 'cf': ('CAF', 'centrafrique|central african'),
  'bi': ('BDI', 'burundi|bujumbura|muramvya'), 'rw': ('RWA', 'rwanda|kigali'), 'ng': ('NGA', r'nigeria|\blagos\b|abuja|port harcourt|obajana'), 'gh': ('GHA', r'\bghana\b|accra|kumasi'),
  'ke': ('KEN', r'\bkenya\b|nairobi|mombasa'), 'ug': ('UGA', 'uganda|ouganda|kampala|jinja'), 'tz': ('TZA', 'tanzani[ae]|dar es salaam|zanzibar'), 'et': ('ETH', '[eé]thiopi[ae]|addis'),
@@ -23,11 +23,15 @@ MOTIF = {k: re.compile(v[1], re.I) for k, v in PAYS.items()}; ISO3 = {v[0]: k fo
 FRANCO = set('ci sn bj cm tg ml bf ne gn ga cd cg mg km dj td cf bi'.split())
 
 NON = re.compile(r"\b(?:stock (?:controller|clerk)|field (?:officer|sales|operations?|agent|force)|oficial de campo|officier de terrain|team leader|technicien(?:ne)?|technician|operator|op[eé]rateur|operatrice|driver|chauffeur|cashier|caissi|cleaner|waiter|waitress|serveu|commis|chef de (?:partie|rang)|barista|receptionist|r[eé]ceptionnist|attendant|guest|housekeep|steward|security (?:guard|officer|agent)|guard|gardien|vigile|nurse|infirmi|sales (?:agent|rep|executive|associate)|direct sales|agent|commerciaux? terrain|t[eé]l[eé]vend|telesales|customer (?:service|support|care|experience) (?:agent|rep|associate|officer)|assistante?|clerk|inspector|sampler|cook|cuisini|chef|bartender|barman|plumb|plomb|electric(?:ian|al)|[eé]lectricien|mechanic|m[eé]canicien|spa|therapist|intern|internship|stage|stagiaire|alternan|trainee|coordinat(?:or|eur|rice)|demi|front (?:desk|office)|reservations?|laborator|laboratory|laborantin|welder|soudeur|fitter|supervis(?:or|eur)|warehouse|magasinier|laundry|bellm|porter|butcher|engineer|ing[eé]nieur|developer|d[eé]veloppeu|software|night|kitchen|banquet|volunteer|b[eé]n[eé]vole|enqu[eê]teu|enumerator|animat(?:eur|rice)|superviseuse|housekeeping|artisan|apprenti\w*|runner|server|butler|sommelier|painter|commi|housekeeper|th[eé]rapeute|motorista|millwright|hygienist|formateur|r[eé]alisateur|recruiter|paralegal|representative|administrators?|admin|client support|(?:restaurant|duty|retail|site|store|shift|bar|outlet) manager|administrative officer|administration control officer|(?:cash|inventory|licen[cs]e|service support|relationship|safety|control) officer|field auditor|nest lead|fulfil\w*|maintenance|automation|technical support|talent community|express interest|agronomist|mineralogist|forwarder|storekeeper|cost? control(?:ler)?|secr[eé]taire|secretary)\b", re.I)
-OUI = re.compile(r"\b(?:manager|director|directeur|directrice|head|lead|leader|chief|principal|senior|associate|associ[eé]e?|analyste?|specialist|sp[eé]cialiste|counsel|legal|juri\w+|finance|financ\w+|strateg\w+|strat[eé]gi\w+|product owner|partner|officer|consultante?|responsable|charg[eé]e?|auditor|auditeur|auditrice|accountant|comptable|controller|contr[oô]leu\w+|compliance|conformit[eé]|risk|risque|marketing|graduate|dipl[oô]m[eé]s|economist|[eé]conomiste|advisor|conseiller|gestionnaire|planner|business developer|chef de (?:projet|produit|mission|service|d[eé]partement)|daf|drh|dsi|banker)\b", re.I)
+OUI = re.compile(r"\b(?:manager|director|directeur|directrice|head|lead|leader|chief|principal|senior|associate|associ[eé]e?|analyste?|specialist|sp[eé]cialiste|counsel|legal|juri\w+|finance|financ\w+|strateg\w+|strat[eé]gi\w+|product owner|partner|officer|consultante?|responsable|charg[eé]e?|auditor|auditeur|auditrice|accountant|comptable|controller|contr[oô]leu\w+|compliance|conformit[eé]|risk|risque|marketing|graduate|dipl[oô]m[eé]s|economist|[eé]conomiste|advisor|conseiller|gestionnaire|planner|business developer|chef de (?:projet|produit|mission|service|d[eé]partement)|daf|drh|dsi|banker|managers|leads|specialists|analysts|consultants|officers|cfo|coo|cto|ceo|vp|dgm|agm|expert|fiscaliste|scientist|professional|pharmacien|designer|account executive|superintend[ae]nt|tr[eé]sorerie|comptabilit[eé]|direction)\b", re.I)
+# Intitulés d'encadrement ou de cadre qui contiennent un mot de la liste NON (« Assistant Manager », « Chef de projet »...)
+FORT = re.compile(r"\bchef(?:fe)? (?:de (?:projets?|produits?|service|d[eé]partement|mission|division|agence|chantier)|comptable)\b|\bassistant (?:general |country |finance |hr |vice )?(?:manager|director|president)\b|\bbusiness developp?ers?\b|\b(?:general|corporate) (?:counsel|secretary)|secr[eé]taire g[eé]n[eé]ral|\b(?:information security|internal control) officer|contr[oô]le interne|\b(?:maintenance|warehouse|automation|electrical|front office|admin|hr admin|administration|software|engineering|customer (?:service|support|care|experience)|technical support|logistics|site|agent operations|agent liquidity|field operations|field service|coordination) (?:[\w&]+ )?(?:regional )?(?:manager|lead|director|head)s?\b|\b(?:head|director|vp|vice president) (?:of|,)|\b(?:responsable|directeur|directrice|country manager|general manager|program(?:me)? manager|project manager)\b|\b(?:marketing|project|program(?:me)?|grants?|communications?) coordinator|(?<!technicien )\bing[eé]nieure?s?\b|\bengineers?\b|\bengineering\b|\barchitecte?s?\b|\b(?:software|backend|frontend|full[- ]?stack|bi|servicenow|sap)\b.*\bdeveloper|\bd[eé]veloppeu(?:r|se)\b|\bdata steward|\bteam leader (?:marketing|general ledger|finance)", re.I)
+# Exclus même avec un titre d'encadrement : stages, cuisine, étages, conduite, exécution
+DUR = re.compile(r"\b(?:intern|interns|internship|stage|stagiaires?|alternan\w*|apprenti\w*|trainee|learner|b[eé]n[eé]vole|volunteer|sous chef|chef de (?:partie|rang)|sushi|teppanyaki|bartender|butler|butcher|boucher|steward|driver|chauffeur|housekeep\w*|laundry|night manager|duty manager|(?:restaurant|bar|outlet|shift|store|retail) manager|guest relations?|reservations?|technicien\w*|technicians?|handyman|teacher|enseignante?|magasin|executive assistant|help ?desk|engineering (?:administrator|operator|painter))\b(?! steward)", re.I)
 LOCAL = re.compile(r"only open to (?:citizens|nationals)|(?:nationals?|citizens?) only|open to (?:\w+ ){1,3}nationals only|r[eé]serv[eé]e? aux (?:nationaux|ressortissants)|nationalit[eé] \w+ (?:exig|requis|obligatoire)|[eê]tre de nationalit[eé] \w+|must be an? (?:\w+ ){1,2}(?:national|citizen)\b", re.I)
 DOUTE = re.compile(r"local (?:recruitment|hire|appointment)|recrutement local|currently based in|must (?:already )?(?:be based|reside) in|r[eé]sider d[eé]j[aà]", re.I)
 METIERS = [('Direction générale', r'^general manager|country (?:director|manager)|directeur g[eé]n[eé]ral|directeur pays|director of country|managing director|program director|chief of staff|hotel manager'),
- ('Commercial et marketing', r'account manager|key account'), ('Ressources humaines', r'\bhr\b|\brh\b|drh|human|humaines|people|talent|recrut|recruit|compensation|p&c|formation'),
+ ('Ingénierie et technique', r'\bing[eé]nieur|\bengineer|architecte?\b|d[eé]veloppeu|developer(?!s? for)|devops|maintenance|travaux|g[eé]nie|electrical|m[eé]canique|mechanical|instrumentation|automation|power plant|chantier'), ('Commercial et marketing', r'account manager|key account|business developer'), ('Ressources humaines', r'\bhr\b|\brh\b|drh|human|humaines|people|talent|recrut|recruit|compensation|p&c|formation'),
  ('Juridique et conformité', r'legal|juri|counsel|complian|conformit|\baml\b|regulatory|r[eé]glement|crime|government relations|fraud'),
  ('Finance et risque', r'financ|account|comptab|\btax|fiscal|treasury|tr[eé]sorer|audit|credit|cr[eé]dit|revenue assurance|banker|risk|risque|fp&a|invest|contr[oô]le de gestion|contr[oô]leur|controller|economist|[eé]conomiste|\bdaf\b|actuar'),
  ('Données et produit', r'data|donn[eé]es|product|produit|crm|analyst|\bit\b|digital|technolog|cyber|syst[eè]mes?|informati|\bdsi\b|programme deliv'),
@@ -37,8 +41,8 @@ METIERS = [('Direction générale', r'^general manager|country (?:director|manag
 
 def cle(u):
     p = urllib.parse.urlsplit(u); gh = re.search(r'gh_jid=(\d+)', p.query)
-    if re.search(r'(?:breezy\.hr|workable\.com|applytojob\.com|recruitee\.com)$', p.netloc): return p.netloc + '|' + p.path.rstrip('/').lower()  # identifiants non numériques
-    n = [gh[1]] if gh else re.findall(r'[0-9a-f]{8}-[0-9a-f-]{27}|\d{3,}', p.path)
+    if re.search(r'(?:breezy\.hr|workable\.com|applytojob\.com|recruitee\.com|myworkdayjobs\.com|sociumjob\.com)$', p.netloc): return p.netloc + '|' + p.path.rstrip('/').lower()  # identifiants non numériques
+    n = [gh[1]] if gh else re.findall(r'[0-9a-f]{8}-[0-9a-f-]{27}|\d{5,}', p.path)
     return '.'.join(p.netloc.split('.')[-2:]) + '|' + (n[-1] if n else p.path.rstrip('/').lower())
 
 
@@ -48,6 +52,7 @@ def pays(lieu):
         code = re.search(r'\b([A-Z]{2,3})\b\)?\s*(?:,\s*[\w -]*\d[\w -]*)?$', seg.strip())
         if code:
             k = ISO3.get(code[1]) or (code[1].lower() if code[1].lower() in PAYS else None)
+            if k in ('ga', 'ne') and len(code[1]) == 2 and seg.strip(' ,') != code[1] and not MOTIF[k].search(seg): continue  # Géorgie et Nebraska, pas Gabon et Niger
             if k:
                 out.append(k); continue
             if re.search(r',', seg) or len(seg.strip()) <= 3:
@@ -86,7 +91,7 @@ def titre(t):
     t = re.sub(r"\s*[-–]?\s*Jumia\s*[-–]?\s*\(?\s*Full Time\s*\)?|\s*\(?(?:Fixed-Term|full[- ]time|H/F|F/H|M/F|H/F/X)\)?|\s*[-–]\s*Full Time", '', t, flags=re.I)
     t = re.sub(r'^\w+\s*\(\d+\)\s*', '', t); t = re.sub(r'(?:\s*\(?\b[FH]/[FH]\b\)?)+$', '', t)
     t = re.sub(r'^[\d/-]+/?\s*GD-\w+/\s*|^SN - ', '', t); t = re.sub(r'\(e\)', '(e)', t)
-    t = re.sub(r'\s+', ' ', t).strip(' -–')
+    t = re.sub(r'[\s_]+', ' ', t).strip(' -–')
     t = re.sub(r'(?i)(charg[eé]) \(e\)', r'\1(e)', t)
     t = re.sub(r'(?<=[a-z])\.[A-Z][\w &-]+$', '', t)  # service répété après un point
     if not re.sub(r'\(e\)', '', t).isupper() or len(t) <= 6: return t
@@ -119,8 +124,10 @@ def juge(o, auj):
     t = titre(o['titre'])
     if o['limite'] and o['limite'] < auj: return 'non', 'date limite passée'
     if o['publie'] and (dt.date.fromisoformat(auj) - dt.date.fromisoformat(o['publie'])).days > AGE_MAX: return 'non', 'trop ancienne'
-    if NON.search(t): return 'non', 'poste hors cible'
-    if not OUI.search(t): return 'doute', 'intitulé ambigu'
+    if re.search(r'\bnationale?s?(?:\(e\))? (?:expert|consultant|officer|professional)|(?:expert|consultant)e?(?:\(e\))?(?: \w+)? national\b|expert\(e\) national|citizens of \w+ only|, NO[A-D]\b', t, re.I): return 'non', 'réservée aux nationaux'
+    fort = FORT.search(t)
+    if DUR.search(t) and not re.search('data steward', t, re.I) or NON.search(t) and not fort: return 'non', 'poste hors cible'
+    if not OUI.search(t) and not fort: return 'doute', 'intitulé ambigu'
     return 'oui', ''
 
 
@@ -138,6 +145,8 @@ def lire_detail(o):
     if o['texte'] or not o.get('detail'): return o
     try:
         t = L.lire(o['detail'], essais=2)
+        if '/wday/cxs/' in o['detail']:
+            j = json.loads(t)['jobPostingInfo']; o['lieu'] = ' ; '.join([j.get('location') or '', (j.get('country') or {}).get('descriptor') or ''] + (j.get('additionalLocations') or [])) or o['lieu']; t = j.get('jobDescription') or ''; o['limite'] = L.jour(j.get('endDate')); o['publie'] = L.jour(j.get('startDate')) or o['publie']
         fj = L.fiche_json(t)
         if fj.get('description'): t = fj['description']
         elif t.lstrip().startswith('<'):
@@ -205,7 +214,7 @@ def mettre_a_jour(etat, sources, lues, auj, details=lire_detail):
         for k, o in neuves:
             if LOCAL.search(o['texte']): J['ecart']['réservée aux nationaux'] += 1; continue
             if DOUTE.search(o['texte']): J['doute'].append((nom, titre(o['titre']), o['lieu'][:40], 'recrutement local possible', o['url'])); continue
-            off[k] = dict(source=nom, r=fiche(o, nom, auj), manque=0, depuis=auj); J['ajout'].append(off[k]['r'])
+            off[k] = dict(source=nom, r=fiche(o, o.get('employeur') or nom, auj), manque=0, depuis=auj); J['ajout'].append(off[k]['r'])
     for k, v in list(off.items()):
         r = v['r']; raison = ''
         age = (dt.date.fromisoformat(auj) - dt.date.fromisoformat(r['d'])).days
@@ -231,12 +240,12 @@ def verifier_manuelles(etat, vivantes):
 def selection(etat, sources):
     plaf = {s['nom']: s.get('plafond', PLAFOND) for s in sources}; par = collections.defaultdict(list); out = []
     for v in etat['offres'].values():
-        (out if v['source'] == 'main' else par[v['source']]).append(v['r'])
+        (out if v['source'] == 'main' else par[(v['source'], v['r']['e'])]).append(v['r'])
     coupees = {}
-    for nom, l in par.items():
+    for (nom, _), l in par.items():
         l.sort(key=lambda r: r['d'], reverse=True); l.sort(key=lambda r: not (FRANCO & set(r['c'])))
         out += l[:plaf.get(nom, PLAFOND)]
-        if len(l) > plaf.get(nom, PLAFOND): coupees[nom] = len(l) - plaf.get(nom, PLAFOND)
+        if len(l) > plaf.get(nom, PLAFOND): coupees[nom] = coupees.get(nom, 0) + len(l) - plaf.get(nom, PLAFOND)
     out.sort(key=lambda r: r['d'], reverse=True); out.sort(key=lambda r: -r.get('s', 0))
     return out, coupees
 

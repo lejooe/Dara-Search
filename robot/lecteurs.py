@@ -302,4 +302,153 @@ def vinci(s):
     return out
 
 
-LECTEURS = dict(vinci=vinci, phenom=phenom, talentsoft=talentsoft, workable=workable, breezy=breezy, teamtailor=teamtailor, jazz=jazz, recruitee=recruitee, greenhouse=greenhouse, ashby=ashby, smartrec=smartrec, csod=csod, oracle=oracle, sf=sf, sftuiles=sftuiles, sfjson=sfjson, wave=wave)
+def totalenergies(s):
+    """Liste paginée par 20, pays affiché. On lit jusqu'à la première page vide."""
+    def page(n):
+        t = lire(f'https://jobs.totalenergies.com/fr_FR/careers/SearchJobs/?jobRecordsPerPage=20&jobOffset={20 * n}'); l = []
+        for b in re.split(r'(?=<h3 class="article__header__text__title)', t)[1:]:
+            a = re.search(r'(?s)<a class="link" href="([^"]+/JobDetail/[^"]+)"[^>]*>(.*?)</a>', b)
+            c = dict(re.findall(r'list-item-(\w+)">([^<]*)<', b))
+            if a:
+                d = re.match(r'(\d\d)-(\d\d)-(\d{4})', c.get('jobCreationDate', ''))
+                l.append(dict(titre=brut(a[2]), lieu=html.unescape(c.get('jobCountry', '')), url=html.unescape(a[1]), publie=f'{d[3]}-{d[2]}-{d[1]}' if d else '', limite='', texte='', detail=html.unescape(a[1])))
+        return l
+    out, n = {}, 0
+    with cf.ThreadPoolExecutor(4) as e:
+        while n < 200:
+            lots = list(e.map(page, range(n, n + 8))); n += 8
+            for l in lots:
+                out.update({o['url'].rsplit('/', 1)[1]: o for o in l})
+            if not all(lots):
+                break
+    if len(out) < 100:
+        raise ValueError(f'liste trop courte ({len(out)})')
+    return list(out.values())
+
+
+def onu(s):
+    """Postes internationaux seulement (cadres P et D, consultants) : les postes GS et NPO sont réservés aux nationaux ou aux résidents."""
+    j = json.loads(lire('https://careers.un.org/api/public/opening/jo/list/filteredV2/en', {'filterConfig': {'keyword': ''}, 'pagination': {'page': 0, 'itemPerPage': 2000, 'sortBy': 'startDate', 'sortDirection': -1}}))['data']
+    if len(j['list']) < j['count'] * .95:
+        raise ValueError('liste incomplète')
+    return [dict(titre=k['postingTitle'], lieu=' ; '.join(d['description'].title() for d in k.get('dutyStation') or []), url=f"https://careers.un.org/jobSearchDescription/{k['jobId']}?language=en",
+                 publie=jour(k.get('startDate')), limite=jour(k.get('endDate')), texte=brut(k.get('jobDescription'))) for k in j['list'] if k['categoryCode'] in ('PD', 'FS')]
+
+
+def socium(s):
+    """SociumJob héberge les offres de plusieurs dizaines d'entreprises africaines : l'employeur est celui de l'annonce."""
+    def page(n):
+        return json.loads(lire('https://sociumjob.com/api/jobs/get-all-jobs', dict(page=n, limit=20, sortBy='publicationDate', sortByDirection='desc')))
+    un = page(1); res = {k['id']: k for k in un['results']}
+    for n in range(2, un['totalPages'] + 1):
+        res.update({k['id']: k for k in page(n)['results']})
+    if len(res) < un['total'] * .95:
+        raise ValueError(f"liste incomplète ({len(res)}/{un['total']})")
+    return [dict(titre=k['title'], employeur=brut((k.get('companyDetails') or {}).get('name')), lieu=f"{k.get('city') or ''}, {(k.get('jobCountry') or {}).get('code') or ''}",
+                 url=f"https://sociumjob.com/jobs/{k['slug']}", publie=jour(k.get('publicationDate')), limite=jour(k.get('applicationDeadline') or k.get('closeDate')),
+                 texte=brut((k.get('description') or '') + ' ' + (k.get('bestCandidateProfil') or '')) + f" . Expérience : {k.get('experienceLevel') or ''} d'expérience") for k in res.values()
+            if not k.get('archive') and not k.get('isSpontaneous')]
+
+
+def bamboo(s):
+    base = f"https://{s['code']}.bamboohr.com/careers"; out = []
+    for k in json.loads(lire(base + '/list'))['result']:
+        d = json.loads(lire(f"{base}/{k['id']}/detail"))['result']['jobOpening']; l = d.get('location') or {}
+        out.append(dict(titre=k['jobOpeningName'], lieu=', '.join(x for x in (l.get('city'), l.get('state'), l.get('addressCountry')) if x) or ', '.join(x for x in ((d.get('atsLocation') or {}).get('city'), (d.get('atsLocation') or {}).get('country')) if x),
+                        url=f"{base}/{k['id']}", publie=jour(d.get('datePosted')), limite='', texte=brut(d.get('description'))))
+    return out
+
+
+def pinpoint(s):
+    out = []
+    for k in json.loads(lire(f"https://{s['code']}.pinpointhq.com/postings.json"))['data']:
+        l = k.get('location') or {}
+        out.append(dict(titre=k['title'], lieu=', '.join(x for x in (l.get('city'), l.get('province'), l.get('name')) if x), url=k['url'], publie='', limite=jour(k.get('deadline_at')),
+                        texte=brut(' '.join(str(k.get(c) or '') for c in ('description', 'key_responsibilities', 'skills_knowledge_expertise')))))
+    return out
+
+
+def liens(s):
+    """Sites faits à la main : on suit les liens d'offres d'une page, puis on lit chaque fiche."""
+    adresses, k = {}, 0
+    for p in s['pages']:
+        t = lire(p); k += len(t)
+        for u in re.findall(r'href=["\']([^"\'#?]+)', t):
+            u = urllib.parse.urljoin(p, html.unescape(u))
+            if re.search(s['motif'], u) and u.rstrip('/') not in [x.rstrip('/') for x in s['pages']]:
+                adresses[u.rstrip('/')] = u
+    if k < 3000:
+        raise ValueError('page non reconnue')
+    def fiche(u):
+        t = lire(u); f = fiche_json(t); corps = brut(re.sub(r'(?s)<(script|style|nav|header|footer|noscript)\b.*?</\1>', ' ', t))
+        h = re.search(r'(?s)<h1[^>]*>((?:(?!Footer).)*?)</h1>', t); nom = brut(f.get('title') or (h and h[1]) or '') or brut(re.search(r'(?s)<title>(.*?)</title>', t)[1])
+        nom = re.split(r'\s+[-–|]\s+(?=[^-–|]*$)', nom)[0] if not f.get('title') and not (h and brut(h[1])) else nom
+        l = f.get('jobLocation') or []; l = l if isinstance(l, list) else [l]
+        a = ' ; '.join(', '.join(str(x.get('address', {}).get(c, '')) for c in ('addressLocality', 'addressCountry')) for x in l if isinstance(x, dict) and isinstance(x.get('address'), dict))
+        if not re.search(r'\w', a):
+            m = re.search(r'(?:Localisation|Lieu(?: de travail| du poste| d.affectation)?|Location|Job location)\s*:?\s*(.{3,70})', corps); a = re.split(r'\s?(?:Date de publication|Valide jusqu)|\s(?:Apply|Postuler|Date limite|Close|[A-Z]{5,})\b', m[1])[0] if m else ''
+        lim = re.search(r'(?:Date limite|Valide jusqu.au|Closing (?:on|date)|Deadline)[^\d]{0,40}(\d{1,2})[ /-](\w+)[ /-](\d{4})', corps, re.I); fin = ''
+        if lim:
+            mois = {x: i + 1 for i, x in enumerate('jan fév mar avr mai jui jul aoû sep oct nov déc'.split())}
+            m2 = lim[2].lower(); num = int(m2) if m2.isdigit() else 7 if m2.startswith('juil') else 6 if m2.startswith('juin') else mois.get(m2[:3])
+            if num: fin = f'{lim[3]}-{num:02d}-{int(lim[1]):02d}'
+        pub = re.search(r'(?:article:published_time" content=|datePublished":\s*)"(\d{4}-\d\d-\d\d)', t)
+        return dict(titre=nom, lieu=a, entite=s.get('pays', ''), url=u, publie=jour(f.get('datePosted')) or (pub[1] if pub else ''), limite=jour(f.get('validThrough')) or fin, texte=corps[:6000])
+    def essaie(u):
+        try: return fiche(u)
+        except Exception: return None
+    with cf.ThreadPoolExecutor(3) as e:
+        lues = list(e.map(essaie, list(adresses.values())[:60]))
+    out = [o for o in lues if o]
+    if len(out) < len(lues) * .7:
+        raise ValueError(f'fiches illisibles ({len(out)}/{len(lues)})')
+    return out
+
+
+ZONE = re.compile(r"ivoire|ivory coast|s[eé]n[eé]gal|\bb[eé]nin|camero|\btogo|\bmali\b|burkina|gabon|congo|guin[eé]|madagascar|\bniger|ghana|kenya|rwanda|uganda|tanzania|ethiopia|egypt|south africa|angola|mozambique|zambia|\bchad\b|burundi|zimbabwe|malawi|namibia|botswana|abidjan|dakar|lagos|nairobi|accra|johannesburg|cairo|douala|kinshasa|cape town|abuja|kigali|kampala|addis", re.I)
+
+
+def workday(s):
+    """On lit les filtres de lieu du site, on garde ceux de la zone, puis toutes les pages."""
+    base = f"https://{s['hote']}/wday/cxs/{s['hote'].split('.')[0]}/{s['site']}"
+    def page(debut, choix):
+        return json.loads(lire(base + '/jobs', dict(appliedFacets=choix, limit=20, offset=debut, searchText='')))
+    un = page(0, {}); choix = {}
+    def cherche(l, param):
+        for v in l:
+            if v.get('values'): cherche(v['values'], v.get('facetParameter') or param)
+            elif param and re.search('locat|countr', param, re.I) and v.get('id') and ZONE.search(v.get('descriptor') or ''): choix.setdefault(param, []).append(v['id'])
+    cherche(un.get('facets') or [], None)
+    if not choix:
+        if un['total'] > 200:
+            return [dict(titre='-', lieu='', url=f"{base}/vide", publie='', limite='', texte='')]  # aucun poste dans la zone
+        param, filtre = '', {}
+    else:  # un seul type de filtre : les cumuler ferait une intersection
+        param = max(choix, key=lambda p: ('ountry' in p, len(choix[p]))); filtre = {param: choix[param]}
+    out, total, debut = {}, 1, 0
+    while debut < total and debut < 1000:
+        p = page(debut, filtre); total = p['total'] if debut == 0 else total
+        for k in p['jobPostings']:
+            if k.get('externalPath'):
+                u = f"https://{s['hote']}/{s['site']}{k['externalPath']}"; j = re.search(r'(\d+)\+? Day', k.get('postedOn') or '')
+                n = 0 if 'Today' in (k.get('postedOn') or '') else 1 if 'Yesterday' in (k.get('postedOn') or '') else int(j[1]) if j else 0
+                if j and '+' in k['postedOn']: n = 45
+                out[u] = dict(titre=k['title'], lieu=(k.get('locationsText') or '') + ' ; ' + k['externalPath'].split('/')[2].replace('-', ' '), url=u, publie=(dt.date.today() - dt.timedelta(days=n)).isoformat(), limite='', texte='', detail=base + k['externalPath'])
+        debut += 20
+    if len(out) < total * .9:
+        raise ValueError(f'liste incomplète ({len(out)}/{total})')
+    return list(out.values())
+
+
+def endeavour(s):
+    t = lire('https://www.endeavourmining.com/careers/job-opportunities/'); out = []
+    for b in re.split(r'(?=<div class="[^"]*filter__item")', t)[1:]:
+        a = re.search(r'<a href="(/careers/job-opportunities/[^"]+)"', b); n = re.search(r'(?s)data-title="Job title">(.*?)</div>', b); p = re.search(r'(?s)data-title="Country">(.*?)</div>', b)
+        if a and n:
+            u = 'https://www.endeavourmining.com' + html.unescape(a[1]); out.append(dict(titre=brut(n[1]), lieu=brut(p[1]) if p else '', url=u, publie='', limite='', texte='', detail=u))
+    if 'job-listings' not in t:
+        raise ValueError('page non reconnue')
+    return out
+
+
+LECTEURS = dict(endeavour=endeavour, workday=workday, socium=socium, bamboo=bamboo, pinpoint=pinpoint, liens=liens, totalenergies=totalenergies, onu=onu, vinci=vinci, phenom=phenom, talentsoft=talentsoft, workable=workable, breezy=breezy, teamtailor=teamtailor, jazz=jazz, recruitee=recruitee, greenhouse=greenhouse, ashby=ashby, smartrec=smartrec, csod=csod, oracle=oracle, sf=sf, sftuiles=sftuiles, sfjson=sfjson, wave=wave)
