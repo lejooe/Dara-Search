@@ -1,0 +1,570 @@
+{
+"Accor": {
+"l": "accor",
+"p": "Groupe hôtelier français, avec des marques comme Sofitel, Fairmont et Novotel."
+},
+"BERD": {
+"l": "berd",
+"p": "Banque européenne de développement, qui finance des entreprises et des projets, dont en Afrique."
+},
+"Banque africaine de développement": {
+"l": "bad",
+"p": "Institution panafricaine basée à Abidjan, qui finance le développement du continent."
+},
+"Barry Callebaut": {
+"l": "barry",
+"p": "Fabricant suisse de chocolat, qui achète et transforme le cacao en Afrique."
+},
+"CMA CGM": {
+"l": "cmacgm",
+"p": "Groupe français de transport maritime et de logistique, basé à Marseille."
+},
+"Cauridor": {
+"l": "cauridor",
+"p": "Fintech de transferts d'argent et de paiements en Afrique."
+},
+"Coca-Cola": {
+"l": "cocacola",
+"p": "Groupe américain de boissons, présent dans la plupart des pays africains."
+},
+"Dangote": {
+"l": "dangote",
+"p": "Premier groupe industriel du Nigeria : ciment, raffinage, engrais et alimentation."
+},
+"GiveDirectly": {
+"l": "givedirectly",
+"p": "ONG qui verse de l'argent directement aux ménages les plus pauvres."
+},
+"IFC (Banque mondiale)": {
+"l": "ifc",
+"p": "Filiale de la Banque mondiale qui investit dans les entreprises privées."
+},
+"Jumia": {
+"l": "jumia",
+"p": "Site de vente en ligne présent dans plusieurs pays d'Afrique."
+},
+"Kuda": {
+"l": "kuda",
+"p": "Banque en ligne nigériane, sans agence."
+},
+"Lesaffre": {
+"l": "lesaffre",
+"p": "Groupe familial français, spécialiste des levures et de la fermentation."
+},
+"Louis Dreyfus Company": {
+"l": "ldc",
+"p": "Négociant mondial de matières premières agricoles."
+},
+"Luno": {
+"l": "luno",
+"p": "Plateforme d'achat et de vente de cryptomonnaies."
+},
+"M-KOPA": {
+"l": "mkopa",
+"p": "Fintech née au Kenya, qui finance smartphones et motos électriques par petits paiements quotidiens."
+},
+"Moniepoint": {
+"l": "moniepoint",
+"p": "Fintech nigériane de paiement et de services bancaires pour les commerçants."
+},
+"Nestlé": {
+"l": "nestle",
+"p": "Groupe agroalimentaire suisse, fabricant de Maggi et Nescafé."
+},
+"One Acre Fund": {
+"l": "oneacre",
+"p": "ONG qui fournit semences, crédit et formation aux petits agriculteurs d'Afrique."
+},
+"Ozow": {
+"l": "ozow",
+"p": "Fintech sud-africaine de paiement par virement instantané."
+},
+"SGS": {
+"l": "sgs",
+"p": "Groupe suisse d'inspection, de contrôle et de certification."
+},
+"Schneider Electric": {
+"l": "schneider",
+"p": "Groupe français d'équipements électriques et d'automatismes."
+},
+"SpaceX (Starlink)": {
+"l": "spacex",
+"p": "Groupe spatial américain, qui déploie l'internet par satellite Starlink."
+},
+"TotalEnergies": {
+"l": "total",
+"p": "Groupe français de l'énergie, avec un large réseau de stations-service en Afrique."
+},
+"UNOPS": {
+"l": "unops",
+"p": "Agence de l'ONU spécialisée dans les infrastructures et la gestion de projets."
+},
+"VINCI Construction": {
+"l": "vinci",
+"p": "Groupe français de construction, actif en Afrique à travers Sogea-Satom."
+},
+"Visa": {
+"l": "visa",
+"p": "Réseau mondial de paiement par carte."
+},
+"Wave": {
+"l": "wave",
+"p": "Application de paiement mobile très utilisée en Afrique de l'Ouest."
+},
+"Zipline": {
+"l": "zipline",
+"p": "Entreprise américaine qui livre médicaments et colis par drone, dont au Rwanda et au Ghana."
+},
+"AXIAN Group": {
+"l": "axian",
+"p": "Groupe panafricain né à Madagascar, présent dans les télécoms, l'énergie et la finance."
+},
+"Banque mondiale": {
+"l": "banquemondiale",
+"p": "Institution internationale qui finance le développement des États."
+},
+"Orange": {
+"l": "orange",
+"p": "Opérateur télécom français, très présent en Afrique de l'Ouest et centrale."
+},
+"VINCI": {
+"l": "vinci",
+"p": "Groupe français de construction et d'énergie, actif en Afrique à travers Sogea-Satom."
+},
+"Alstom": {
+"l": "alstom",
+"p": "Constructeur français de trains, chargé notamment du métro d'Abidjan."
+},
+"Bureau Veritas": {
+"l": "bureauveritas",
+"p": "Groupe français d'inspection, de contrôle et de certification."
+},
+"Vivo Energy": {
+"l": "vivo",
+"p": "Distributeur de carburants en Afrique, sous les marques Shell et Engen."
+},
+"Enko Education": {
+"l": "enko",
+"p": "Réseau d'écoles internationales présent dans plusieurs pays d'Afrique."
+},
+"Lapaire": {
+"l": "lapaire",
+"p": "Chaîne d'opticiens à prix accessibles, présente en Afrique de l'Ouest et de l'Est."
+},
+"CrossBoundary": {
+"l": "crossboundary",
+"p": "Cabinet de conseil en investissement, spécialisé dans les marchés émergents."
+},
+"Endeavour Mining": {
+"l": "endeavour",
+"p": "Producteur d'or implanté au Sénégal, en Côte d'Ivoire et au Burkina Faso."
+},
+"Eramet": {
+"l": "eramet",
+"p": "Groupe minier français, présent au Gabon et au Sénégal."
+},
+"UNESCO": {
+"l": "unesco",
+"p": "Agence de l'ONU pour l'éducation, la science et la culture."
+},
+"Pacific International Lines": {
+"l": "pil",
+"p": "Compagnie maritime de Singapour, présente sur les lignes vers l'Afrique."
+},
+"Plan International": {
+"l": "plan",
+"p": "ONG qui défend les droits des enfants et l'égalité des filles."
+},
+"EY": {
+"l": "eyctedivoire",
+"p": "Cabinet mondial d'audit et de conseil."
+},
+"Nedbank": {
+"l": "nedbank",
+"p": "L'une des grandes banques d'Afrique du Sud."
+},
+"Engie": {
+"l": "engie",
+"p": "Groupe français de l'énergie."
+},
+"UNFPA": {
+"l": "unfpa",
+"p": "Agence de l'ONU pour la santé sexuelle et reproductive."
+},
+"Save the Children": {
+"l": "savethechildren",
+"p": "ONG internationale de défense des enfants."
+},
+"Barrick": {
+"l": "barrick",
+"p": "Groupe minier canadien, producteur d'or et de cuivre."
+},
+"Sun King": {
+"l": "sunking",
+"p": "Entreprise de solaire domestique, payable en petites mensualités."
+},
+"Globeleq": {
+"l": "globeleq",
+"p": "Producteur d'électricité indépendant, actif en Afrique."
+},
+"Umba": {
+"l": "umba",
+"p": "Banque numérique active au Kenya et au Nigeria."
+},
+"MTN": {
+"l": "mtn",
+"p": "Premier opérateur mobile d'Afrique, basé en Afrique du Sud."
+},
+"Airtel Africa": {
+"l": "airtel",
+"p": "Opérateur mobile et de paiement présent dans quatorze pays d'Afrique."
+},
+"Coris Bank": {
+"l": "coris",
+"p": "Banque née au Burkina Faso, présente en Afrique de l'Ouest."
+},
+"ONU": {
+"l": "onu",
+"p": "Secrétariat des Nations unies et ses missions sur le terrain."
+},
+"Médecins Sans Frontières": {
+"l": "msf",
+"p": "ONG médicale d'urgence."
+},
+"B2Gold": {
+"l": "b2gold",
+"p": "Producteur d'or canadien, exploitant de la mine de Fekola au Mali."
+},
+"Norwegian Refugee Council": {
+"l": "nrc",
+"p": "ONG norvégienne d'aide aux réfugiés et aux déplacés."
+},
+"Honeywell": {
+"l": "honeywell",
+"p": "Groupe industriel américain : automatismes, aéronautique et bâtiment."
+},
+"Ecobank": {
+"l": "ecobank",
+"p": "Groupe bancaire panafricain, basé à Lomé."
+},
+"AGL": {
+"l": "agl",
+"p": "Africa Global Logistics, opérateur de ports et de logistique, filiale de MSC."
+},
+"DHL": {
+"l": "dhl",
+"p": "Groupe allemand de livraison et de logistique."
+},
+"Standard Chartered": {
+"l": "standardchartered",
+"p": "Banque britannique tournée vers l'Asie, l'Afrique et le Moyen-Orient."
+},
+"Djamo": {
+"l": "djamo",
+"p": "Application financière ivoirienne, aussi présente au Sénégal."
+},
+"Solevo": {
+"l": "solevo",
+"p": "Distributeur d'engrais, de semences et de produits chimiques en Afrique."
+},
+"La Laiterie du Berger": {
+"l": "laiteriedubergersa",
+"p": "Entreprise laitière sénégalaise, connue pour la marque Dolima."
+},
+"SIFCA": {
+"l": "sifca",
+"p": "Groupe agro-industriel ivoirien : huile de palme, caoutchouc et sucre."
+},
+"Investisseurs & Partenaires": {
+"l": "ietp",
+"p": "Investisseur d'impact qui finance des PME africaines."
+},
+"Expertise France": {
+"l": "expertisefrance",
+"p": "Agence publique française de coopération technique."
+},
+"Olam Agri": {
+"l": "olamagri",
+"p": "Négociant et transformateur de produits agricoles."
+},
+"Catholic Relief Services": {
+"l": "crs",
+"p": "ONG américaine d'aide humanitaire et de développement."
+},
+"Genser Energy": {
+"l": "genser",
+"p": "Producteur d'électricité pour l'industrie et les mines, basé au Ghana."
+},
+"CFAO": {
+"l": "cfao",
+"p": "Distributeur de véhicules, de médicaments et de biens de consommation en Afrique."
+},
+"Hilton": {
+"l": "hilton",
+"p": "Groupe hôtelier américain."
+},
+"Nokia": {
+"l": "nokia",
+"p": "Équipementier finlandais de réseaux télécoms."
+},
+"ofi": {
+"l": "ofi",
+"p": "Fournisseur mondial de cacao, de café, de noix et d'épices, issu d'Olam."
+},
+"PUR": {
+"l": "pur",
+"p": "Entreprise française de projets agroforestiers et de restauration des sols."
+},
+"PNUD": {
+"l": "pnud",
+"p": "Programme des Nations unies pour le développement."
+},
+"Safaricom": {
+"l": "safaricom",
+"p": "Opérateur télécom kényan, à l'origine de M-Pesa."
+},
+"Management Sciences for Health": {
+"l": "msh",
+"p": "ONG qui aide les pays à renforcer leurs systèmes de santé."
+},
+"IITA": {
+"l": "iita",
+"p": "Institut international de recherche sur l'agriculture tropicale, basé au Nigeria."
+},
+"IMPACT Initiatives": {
+"l": "impact",
+"p": "ONG suisse qui produit des données pour l'aide humanitaire."
+},
+"Yara": {
+"l": "yara",
+"p": "Fabricant norvégien d'engrais."
+},
+"Petro Ivoire": {
+"l": "petroivoire",
+"p": "Distributeur ivoirien de carburants et de gaz."
+},
+"AGRA": {
+"l": "agra",
+"p": "Organisation africaine de soutien aux petits agriculteurs."
+},
+"Procter & Gamble": {
+"l": "pg",
+"p": "Groupe américain de produits d'hygiène et d'entretien."
+},
+"Auchan Sénégal": {
+"l": "auchansngal",
+"p": "Enseigne française de supermarchés, implantée au Sénégal."
+},
+"BNI Côte d'Ivoire": {
+"l": "bni",
+"p": "Banque publique ivoirienne."
+},
+"Société Ivoirienne de Banque": {
+"l": "societeivoiriennedebanque",
+"p": "Banque ivoirienne, filiale du groupe Attijariwafa bank."
+},
+"Moov Africa": {
+"l": "moov",
+"p": "Opérateur mobile du groupe Maroc Telecom."
+},
+"Ria": {
+"l": "ria",
+"p": "Réseau international de transfert d'argent."
+},
+"Reckitt": {
+"l": "reckitt",
+"p": "Groupe britannique d'hygiène et de santé, fabricant de Dettol et Durex."
+},
+"Humanité & Inclusion": {
+"l": "hi",
+"p": "ONG qui accompagne les personnes handicapées et vulnérables."
+},
+"DigiPay Congo": {
+"l": "digipaycongosa",
+"p": ""
+},
+"WSP": {
+"l": "wsp",
+"p": "Groupe canadien d'ingénierie et de conseil technique."
+},
+"Gozem": {
+"l": "gozem",
+"p": "Application de transport et de livraison née au Togo."
+},
+"Koffi & Diabaté Group": {
+"l": "koffidiabate",
+"p": "Groupe ivoirien d'architecture et d'immobilier."
+},
+"KeysFinance Partners": {
+"l": "keysfinance",
+"p": ""
+},
+"Flutterwave": {
+"l": "flutterwave",
+"p": "Fintech de paiement née au Nigeria."
+},
+"Alan": {
+"l": "alan",
+"p": "Assurance santé française en ligne."
+},
+"Africa Practice": {
+"l": "africapractice",
+"p": "Cabinet de conseil en stratégie et affaires publiques en Afrique."
+},
+"Abbott": {
+"l": "abbott",
+"p": "Groupe américain de santé : diagnostics, nutrition et dispositifs médicaux."
+},
+"Thunes": {
+"l": "thunes",
+"p": "Réseau de paiements internationaux, basé à Singapour."
+},
+"Ville Verte": {
+"l": "villeverte",
+"p": ""
+},
+"Yellow Card": {
+"l": "yellowcard",
+"p": "Plateforme de paiement en stablecoins active en Afrique."
+},
+"Technip Energies": {
+"l": "technip",
+"p": "Groupe français d'ingénierie pour l'énergie."
+},
+"Perenco": {
+"l": "perenco",
+"p": "Groupe pétrolier franco-britannique, présent en Afrique centrale."
+},
+"Kuehne+Nagel": {
+"l": "kuehne",
+"p": "Groupe suisse de transport et de logistique."
+},
+"Teyliom": {
+"l": "teyliom",
+"p": "Groupe diversifié d'Afrique de l'Ouest : immobilier, hôtellerie, finance."
+},
+"Air Côte d'Ivoire": {
+"l": "aircotedivoire",
+"p": "Compagnie aérienne nationale ivoirienne."
+},
+"Vlisco": {
+"l": "vlisco",
+"p": "Fabricant néerlandais de tissus wax."
+},
+"Meridiam": {
+"l": "meridiam",
+"p": "Investisseur français dans les infrastructures."
+},
+"IWMI": {
+"l": "iwmi",
+"p": "Institut international de recherche sur la gestion de l'eau."
+},
+"Nala": {
+"l": "nala",
+"p": "Fintech de transfert d'argent vers l'Afrique."
+},
+"American Bureau of Shipping": {
+"l": "abs",
+"p": "Société américaine de classification des navires."
+},
+"Rawbank": {
+"l": "rawbank",
+"p": "Grande banque de la RD Congo."
+},
+"Insuco": {
+"l": "insuco",
+"p": "Cabinet de conseil en sciences sociales et environnement."
+},
+"Enabling Qapital": {
+"l": "enablingqapital",
+"p": "Société suisse d'investissement à impact."
+},
+"GE Vernova": {
+"l": "gevernova",
+"p": "Groupe américain d'équipements pour l'électricité."
+},
+"Fondation Gates": {
+"l": "gates",
+"p": "Fondation américaine active dans la santé et le développement."
+},
+"FHI 360": {
+"l": "fhi",
+"p": "ONG américaine de santé publique et de développement."
+},
+"PATH": {
+"l": "path",
+"p": "ONG qui développe des solutions de santé publique."
+},
+"Eranove": {
+"l": "eranove",
+"p": "Groupe d'eau et d'électricité, actionnaire de la CIE et de la SODECI."
+},
+"CIE": {
+"l": "cie",
+"p": "Compagnie Ivoirienne d'Électricité."
+},
+"HUB2": {
+"l": "hub2",
+"p": "Fintech d'agrégation de paiements en Afrique francophone."
+},
+"Paps": {
+"l": "paps",
+"p": "Entreprise sénégalaise de livraison et de logistique."
+},
+"Baobab": {
+"l": "baobabci",
+"p": "Groupe de microfinance présent en Afrique."
+},
+"InTouch": {
+"l": "intouch",
+"p": "Fintech sénégalaise de paiement chez les commerçants."
+},
+"Banque Islamique du Sénégal": {
+"l": "banqueislamiquedusenegal",
+"p": ""
+},
+"Lagardère Travel Retail Sénégal": {
+"l": "lagarderetravelretailsenegal",
+"p": "Boutiques et restauration dans les aéroports."
+},
+"Rubyx": {
+"l": "rubyx",
+"p": ""
+},
+"Logidoo": {
+"l": "logidoo",
+"p": ""
+},
+"M Studio": {
+"l": "mstudio",
+"p": ""
+},
+"GETRAN": {
+"l": "getran",
+"p": ""
+},
+"YESHI GROUP": {
+"l": "yeshigroup",
+"p": ""
+},
+"Soprodis SN": {
+"l": "soprodissn",
+"p": ""
+},
+"Technologies Services": {
+"l": "technologiesservices",
+"p": ""
+},
+"Ro & Partners": {
+"l": "ropartners",
+"p": ""
+},
+"Hatwork": {
+"l": "hatwork",
+"p": ""
+},
+"Nest": {
+"l": "nest",
+"p": ""
+}
+}

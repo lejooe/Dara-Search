@@ -18,7 +18,7 @@ PAYS = {  # code : (ISO3, motif de noms et villes)
  'ke': ('KEN', r'\bkenya\b|nairobi|mombasa'), 'ug': ('UGA', 'uganda|ouganda|kampala|jinja'), 'tz': ('TZA', 'tanzani[ae]|dar es salaam|zanzibar'), 'et': ('ETH', '[eé]thiopi[ae]|addis'),
  'eg': ('EGY', r'\b[eé]gypt[e]?\b|\bcairo\b|giza|alexandria, eg'), 'za': ('ZAF', 'south africa|afrique du sud|johannesburg|cape town|durban|pretoria'), 'mz': ('MOZ', 'mozambique|maputo'), 'zm': ('ZMB', 'zambi[ae]|lusaka'),
  'mw': ('MWI', 'malawi|lilongwe'), 'zw': ('ZWE', 'zimbabwe|harare'), 'ao': ('AGO', r'\bangola\b|luanda'), 'bw': ('BWA', 'botswana|gaborone'), 'na': ('NAM', 'namibi[ae]|windhoek'),
- 'sl': ('SLE', 'sierra leone|freetown'), 'lr': ('LBR', 'liberia|monrovia'), 'gm': ('GMB', r'gambia\b|banjul'), 'mu': ('MUS', r'mauritius|(?<!saint[- ])\bmaurice\b|ebene'), 'ss': ('SSD', 'south sudan|juba'), 'so': ('SOM', 'somalia|mogadishu'), 'cv': ('CPV', 'cabo verde|cap-vert')}
+ 'sl': ('SLE', 'sierra leone|freetown'), 'lr': ('LBR', 'liberia|monrovia'), 'gm': ('GMB', r'gambia\b|banjul'), 'mu': ('MUS', r'mauritius|(?<!saint[- ])\bmaurice\b|ebene'), 'ss': ('SSD', r'south sudan|\bjuba\b'), 'so': ('SOM', 'somalia|mogadishu'), 'cv': ('CPV', 'cabo verde|cap-vert')}
 MOTIF = {k: re.compile(v[1], re.I) for k, v in PAYS.items()}; ISO3 = {v[0]: k for k, v in PAYS.items()}
 FRANCO = set('ci sn bj cm tg ml bf ne gn ga cd cg mg km dj td cf bi'.split())
 
@@ -31,7 +31,7 @@ DUR = re.compile(r"\b(?:intern|interns|internship|stage|stagiaires?|alternan\w*|
 LOCAL = re.compile(r"only open to (?:citizens|nationals)|(?:nationals?|citizens?) only|open to (?:\w+ ){1,3}nationals only|r[eé]serv[eé]e? aux (?:nationaux|ressortissants)|nationalit[eé] \w+ (?:exig|requis|obligatoire)|[eê]tre de nationalit[eé] \w+|must be an? (?:\w+ ){1,2}(?:national|citizen)\b", re.I)
 DOUTE = re.compile(r"local (?:recruitment|hire|appointment)|recrutement local|currently based in|must (?:already )?(?:be based|reside) in|r[eé]sider d[eé]j[aà]", re.I)
 METIERS = [('Direction générale', r'^general manager|country (?:director|manager)|directeur g[eé]n[eé]ral|directeur pays|director of country|managing director|program director|chief of staff|hotel manager'),
- ('Ingénierie et technique', r'\bing[eé]nieur|\bengineer|architecte?\b|d[eé]veloppeu|developer(?!s? for)|devops|maintenance|travaux|g[eé]nie|electrical|m[eé]canique|mechanical|instrumentation|automation|power plant|chantier'), ('Commercial et marketing', r'account manager|key account|business developer'), ('Ressources humaines', r'\bhr\b|\brh\b|drh|human|humaines|people|talent|recrut|recruit|compensation|p&c|formation'),
+ ('Commercial et marketing', r'business developp?er|account executive'), ('Ingénierie et technique', r'\bing[eé]nieur|\bengineer|architecte?\b|d[eé]veloppeu|developer(?!s? for)|devops|maintenance|travaux|g[eé]nie|electrical|m[eé]canique|mechanical|instrumentation|automation|power plant|chantier'), ('Commercial et marketing', r'account manager|key account|business developer'), ('Ressources humaines', r'\bhr\b|\brh\b|drh|human (?:resource|capital)|ressources humaines|\bpeople\b|\btalent|recrut|recruit|compensation|p&c|\bformation\b|learning|payroll|\bpaie\b'),
  ('Juridique et conformité', r'legal|juri|counsel|complian|conformit|\baml\b|regulatory|r[eé]glement|crime|government relations|fraud'),
  ('Finance et risque', r'financ|account|comptab|\btax|fiscal|treasury|tr[eé]sorer|audit|credit|cr[eé]dit|revenue assurance|banker|risk|risque|fp&a|invest|contr[oô]le de gestion|contr[oô]leur|controller|economist|[eé]conomiste|\bdaf\b|actuar'),
  ('Données et produit', r'data|donn[eé]es|product|produit|crm|analyst|\bit\b|digital|technolog|cyber|syst[eè]mes?|informati|\bdsi\b|programme deliv'),
@@ -69,14 +69,17 @@ VILLES = {'Lome': 'Lomé', 'Yaounde': 'Yaoundé', 'Dar Es Salaam': 'Dar es Salaa
 def ville(lieu, codes):
     if len(codes) != 1:
         return ''
+    lieu = re.sub(r'(?i)congo-(?:kinshasa|brazzaville)', 'Congo', lieu)
     connue = re.search(GRANDES, lieu, re.I)
     if connue: return VILLES.get(connue[0].title(), connue[0].title())
     v = re.split(r'[,;(]', lieu)[0].strip(' -')
+    if re.fullmatch(r'[A-Z]{2,3}', v): return ''
     if v.isupper(): v = v.title()
     if not v or re.search(r'\d|remote|flexible|multiple|head office|\bhq\b|plant', v, re.I) or len(v) > 28 or re.fullmatch(r'[A-Z]{2,3}', v):
         return ''
     if re.search(r'^(?:c[oô]te|ivory|s[eé]n|b[eé]nin$|camero|togo$|mali$|burkina|niger|ghana|kenya|rwanda|uganda|tanzania|ethiopia|egypt|south afr|gabon$|madag|tchad$|chad$|guin|congo|angola$|namib|burundi$|democratic|drc|rdc|malawi$|mozamb|zambi[ae])', v, re.I):
         return ''
+    if re.search(r'ivoire|ivory|s[eé]n[eé]gal|b[eé]nin(?! city)|camero|\btogo|\bmali$|burkina|gabon|congo|guin[eé]|madagascar|\bniger|ghana|kenya|rwanda|uganda|ouganda|tanzani|[eé]thiopi|[eé]gypt|south africa|afrique|africa|angola|mozambique|zambi|\btchad$|\bchad$|burundi|gambi|liberia|sierra leone|zimbabwe|namibi|botswana|sudan|somali|onsite|cement|central$|region', v, re.I): return ''
     return VILLES.get(v, v)
 
 
@@ -91,7 +94,8 @@ def titre(t):
     t = re.sub(r"\s*[-–]?\s*Jumia\s*[-–]?\s*\(?\s*Full Time\s*\)?|\s*\(?(?:Fixed-Term|full[- ]time|H/F|F/H|M/F|H/F/X)\)?|\s*[-–]\s*Full Time", '', t, flags=re.I)
     t = re.sub(r'^\w+\s*\(\d+\)\s*', '', t); t = re.sub(r'(?:\s*\(?\b[FH]/[FH]\b\)?)+$', '', t)
     t = re.sub(r'^[\d/-]+/?\s*GD-\w+/\s*|^SN - ', '', t); t = re.sub(r'\(e\)', '(e)', t)
-    t = re.sub(r'[\s_]+', ' ', t).strip(' -–')
+    t = re.sub(r'\[open to all[^\]]*\]|\(link for external[^)]*\)|^re-?advertis\w+\s*:|\(temporary job opening\)', '', t, flags=re.I)
+    t = re.sub(r'\s+,', ',', re.sub(r'[\s_]+', ' ', t)).strip(' -–,')
     t = re.sub(r'(?i)(charg[eé]) \(e\)', r'\1(e)', t)
     t = re.sub(r'(?<=[a-z])\.[A-Z][\w &-]+$', '', t)  # service répété après un point
     if not re.sub(r'\(e\)', '', t).isupper() or len(t) <= 6: return t
@@ -99,7 +103,7 @@ def titre(t):
     if FRANCAIS.search(t):
         for sans, avec in ACCENTS: t = re.sub(rf'\b{sans}', avec, t)
         t = t[0].upper() + t[1:]
-    return re.sub(r'\b(?:ia|rh|it|hse|ai|kyc|aml|vip|bi|erp|b2b|qhse|pme)\b', lambda m: m[0].upper(), t)
+    return re.sub(r'\b(?:p[1-7]|d[12]|ia|rh|it|hse|ai|kyc|aml|vip|bi|erp|b2b|qhse|pme)\b', lambda m: m[0].upper(), t)
 
 
 def annees(txt):
@@ -124,8 +128,9 @@ def juge(o, auj):
     t = titre(o['titre'])
     if o['limite'] and o['limite'] < auj: return 'non', 'date limite passée'
     if o['publie'] and (dt.date.fromisoformat(auj) - dt.date.fromisoformat(o['publie'])).days > AGE_MAX: return 'non', 'trop ancienne'
-    if re.search(r'^national(?:e|\(e\))? |\bnational position|national consultanc|\bnational\(e\)|open to (?:tier|internal)|ouvert aux candidats internes|\bG-?[2-7]\b', t, re.I): return 'non', 'réservée aux nationaux'
+    if re.search(r'^national(?:e|\(e\))? |\bnational position|national consultanc|\bnational\(e\)|open to (?:tier|internal|affected)|staff only|for internal applica|contrat national|local contract|ouvert aux candidats internes|\bG-?[2-7]\b', t, re.I): return 'non', 'réservée aux nationaux'
     if re.search(r'\bnationale?s?(?:\(e\))? (?:expert|consultant|officer|professional)|(?:expert|consultant)e?(?:\(e\))?(?: \w+)? national\b|expert\(e\) national|citizens of \w+ only|, NO[A-D]\b', t, re.I): return 'non', 'réservée aux nationaux'
+    if re.search(r'service consultant|sales and service advisor|client advisor|collections (?:specialist|associate)|relationship banker|store coordinator|claims coordinator|area business manager', t, re.I): return 'non', 'poste hors cible'
     fort = FORT.search(t)
     if DUR.search(t) and not re.search('data steward', t, re.I) or NON.search(t) and not fort: return 'non', 'poste hors cible'
     if not OUI.search(t) and not fort: return 'doute', 'intitulé ambigu'
@@ -161,10 +166,15 @@ def lire_detail(o):
     return o
 
 
+NOMS = {"BANQUE NATIONALE D'INVESTISSEMENT (BNI)": "BNI Côte d'Ivoire", 'Societe Ivoirienne de Banque': 'Société Ivoirienne de Banque', 'Laiterie Du Berger SA': 'La Laiterie du Berger', 'MTN CI': 'MTN', 'DigiPay Congo SA': 'DigiPay Congo',
+        'Médecins Sans Frontières (Abidjan)': 'Médecins Sans Frontières', 'Baobab CI': 'Baobab', "EY Côte d'Ivoire": 'EY', 'Orange Mali': 'Orange', 'BANQUE ISLAMIQUE DU SENEGAL': 'Banque Islamique du Sénégal', 'LAGARDERE TRAVEL RETAIL SENEGAL': 'Lagardère Travel Retail Sénégal'}
+
+
 def fiche(o, nom, auj):
+    nom = NOMS.get(nom, nom)
     t = titre(o['titre']); c = pays(o['lieu']); n = annees(o['texte'])
     senior = re.search(r'senior|head|director|direct(?:eur|rice)|principal|\blead\b|chief|manager|responsable', t, re.I)
-    r = dict(t=t, e=nom, v=ville(o['lieu'], c), c=c, f=next(k for k, m in METIERS if re.search(m, t, re.I)), n='c' if (n >= 5 if n else senior) else 'j', d=o['publie'] or auj, u=o['url'])
+    r = dict(t=t, e=nom, v=ville(o['lieu'], c), c=c, f=next(k for k, m in METIERS if re.search(m, t, re.I)), n='c' if (True if re.search(r'\bP-?[3-7]\b|\bD-?[12]\b', t) else n >= 5 if n else senior) else 'j', d=o['publie'] or auj, u=o['url'])
     if o['limite']: r['l'] = o['limite']
     g = langue(o['texte'])
     if g: r['g'] = g
@@ -243,8 +253,9 @@ def selection(etat, sources):
     for v in etat['offres'].values():
         (out if v['source'] == 'main' else par[(v['source'], v['r']['e'])]).append(v['r'])
     coupees = {}
+    deja = {(r['e'], r['t'].lower()) for r in out}
     for k, l in par.items():  # même poste publié plusieurs fois pour le même pays : une seule fiche
-        l.sort(key=lambda r: r['d'], reverse=True); vus = set(); par[k] = [r for r in l if not ((x := (r['t'].lower(), tuple(sorted(r['c'])))) in vus or vus.add(x))]
+        l.sort(key=lambda r: r['d'], reverse=True); vus = set(); par[k] = [r for r in l if (r['e'], r['t'].lower()) not in deja and not ((x := (r['t'].lower(), tuple(sorted(r['c'])))) in vus or vus.add(x))]
     for (nom, _), l in par.items():
         l.sort(key=lambda r: r['d'], reverse=True); l.sort(key=lambda r: not (FRANCO & set(r['c'])))
         out += l[:plaf.get(nom, PLAFOND)]
