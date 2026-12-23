@@ -1,0 +1,10 @@
+name: Tester l'alerte par mail
+on: workflow_dispatch
+permissions:
+  issues: write
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+        run: gh issue create --title "Dara Jobs, test de l'alerte" --body "Ceci est un test. Si ce mail arrive, les alertes du robot fonctionnent. @lejooe" --assignee lejooe

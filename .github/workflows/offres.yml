@@ -43,4 +43,7 @@ jobs:
       - name: Prévenir en cas d'anomalie
         if: hashFiles('robot/alertes.md') != ''
         env: { GH_TOKEN: '${{ github.token }}' }
-        run: test ! -s robot/alertes.md || gh issue create --title "Dara Jobs, alerte du $(date +%F)" --body-file robot/alertes.md
+        run: |
+          test -s robot/alertes.md || exit 0
+          printf '\n\n@lejooe\n' >> robot/alertes.md   # sans cette mention, GitHub n'envoie de mail à personne
+          gh issue create --title "Dara Jobs, alerte du $(date +%F)" --body-file robot/alertes.md --assignee lejooe
