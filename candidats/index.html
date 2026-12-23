@@ -332,11 +332,15 @@ const go=()=>{n=20;draw()};
 Promise.all([fetch('/jobs/jobs.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('/jobs/employeurs.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({}))]).then(([d,em])=>{for(const[k,x]of Object.entries(em)){if(x.p)E[k]=x.p;if(x.l)LG[k]=x.l}
  const ids={};J=d.filter(j=>!j.l||day(j.l)>=TODAY).map(j=>({...j,id:(b=>{ids[b]=(ids[b]||0)+1;return ids[b]>1?b+'-'+ids[b]:b})('offre-'+norm(j.t+' '+j.e).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,70)),lv:level(j),w:norm(E[j.e]||''),tt:new Set(toks(j.t).map(st)),k:norm([j.t,j.e,j.v,j.f,NV[level(j)],...j.c.map(c=>P[c])].join(' ')).replace(/’/g,"'")}));
  const by=z=>J.filter(j=>inZone(j,z)).length;
- // Un bouton par pays de plus de 10 offres, du plus fourni au moins fourni ; les autres vont dans la liste « Autre pays »
- const big=Object.keys(P).filter(c=>by(c)>10).sort((a,b)=>by(b)-by(a)||P[a].localeCompare(P[b],'fr'));
- $('quick').innerHTML=[['','Tous'],['fr','Afrique francophone'],...big.map(c=>[c,P[c]])].map(([z,t])=>`<button class="chip" data-z="${z}">${z.length===2&&z!=='fr'?flag(z):''}${t} <i>${by(z)}</i></button>`).join('');
  const add=(i,t,v)=>{const o=new Option(t,v);o.dataset.t=t;$(i).add(o)};
- for(const c of Object.keys(P).filter(c=>by(c)&&!big.includes(c)).sort((a,b)=>P[a].localeCompare(P[b],'fr')))add('pays',P[c],c);
+ // Les pays les plus fournis en boutons, 10 au plus et jamais plus de deux lignes ; les autres dans la liste « Autre pays »
+ const all=Object.keys(P).filter(by).sort((a,b)=>by(b)-by(a)||P[a].localeCompare(P[b],'fr')),Z=$('quick');
+ const zones=()=>{
+  Z.innerHTML=[['','Tous'],['fr','Afrique francophone'],...all.slice(0,10).map(c=>[c,P[c]])].map(([z,t])=>`<button class="chip" data-z="${z}">${z.length===2&&z!=='fr'?flag(z):''}${t} <i>${by(z)}</i></button>`).join('');
+  if(innerWidth>640)while(Z.children.length>2&&new Set([...Z.children].map(c=>c.offsetTop)).size>2)Z.lastChild.remove();
+  const big=[...Z.children].map(c=>c.dataset.z);$('pays').length=1;
+  for(const c of all.filter(c=>!big.includes(c)).sort((a,b)=>P[a].localeCompare(P[b],'fr')))add('pays',P[c],c)};
+ zones();let wd=innerWidth;const redo=()=>{zones();draw()};document.fonts?.ready.then(redo);addEventListener('resize',()=>{if(innerWidth!==wd){wd=innerWidth;redo()}});
  for(const l in NV)add('niveau',NV[l],l);
  for(const f of [...new Set(J.map(j=>j.f))].sort((a,b)=>a.localeCompare(b,'fr')))add('metier',f,f);
  if(seen){const c=J.filter(fresh).length;if(c){$('since').hidden=false;$('since').textContent=`${c} nouvelle${c>1?'s':''} offre${c>1?'s':''} depuis votre dernière visite`}}
