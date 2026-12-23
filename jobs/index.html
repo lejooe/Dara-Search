@@ -96,7 +96,7 @@ main{padding-block:clamp(28px,4vw,48px)}
 .more{display:flex;justify-content:center;margin-top:18px}
 .none{background:#fff;border-radius:14px;padding:36px 22px;text-align:center}
 @media(max-width:820px){.sel{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media(max-width:560px){.row{grid-template-columns:minmax(0,1fr);padding:18px}.side{margin-top:8px}.side .btn{flex:1}.hd{grid-template-columns:40px minmax(0,1fr);gap:12px}.lo{width:40px;height:40px;font-size:12px}}
+@media(max-width:560px){.row{position:relative;grid-template-columns:minmax(0,1fr) auto;align-items:start;gap:10px;padding:14px}.row h3{font-size:17px}.row h3 a::after{content:"";position:absolute;inset:0;border-radius:14px}.side .btn{display:none}.fav{position:relative;z-index:1}.meta{margin-top:5px;gap:2px 12px}.tag{padding:1px 9px;margin-bottom:4px}.hd{grid-template-columns:40px minmax(0,1fr);gap:12px}.lo{width:40px;height:40px;font-size:12px}}
 </style>
 <main class="w"><div id="offres">
  <div><button class="chip" id="tog" aria-expanded="false" aria-controls="fil">Filtrer <i id="nf"></i></button></div>
@@ -158,10 +158,10 @@ let fav=new Set,mine=false;try{const x=JSON.parse(localStorage.getItem('dara-fav
 const logo=j=>LG[j.e]?`<img class="lo" src="logos/${LG[j.e]}.png" alt="" loading="lazy">`:`<span class="lo" aria-hidden="true">${IN[j.e]||esc(j.e[0])}</span>`;
 const heart=j=>`<button class="fav" data-u="${esc(j.u)}" aria-pressed="${fav.has(j.u)}" aria-label="Sauvegarder l'offre ${esc(j.t)}"><svg viewBox="0 0 24 24"><path d="M12 20.5 4.2 12.8a5 5 0 0 1 7.1-7.1l.7.7.7-.7a5 5 0 0 1 7.1 7.1z"/></svg></button>`;
 const LA={f:'Français demandé',e:'Anglais, français non exigé'};
-const fresh=j=>seen?!seen.has(j.u):(TODAY-day(j.d))/864e5<=2;
+const fresh=j=>!!seen&&!seen.has(j.u);
 const exp=j=>j.x||(j.n==='j'?'Moins de 5 ans':'5 ans et plus');
 const tags=j=>(j.s?'<span class="tag">Sélection Dara</span>':'')+(fresh(j)?'<span class="tag new">Nouveau</span>':'');
-const row=j=>`<article class="row"><div class="hd">${logo(j)}<div>${tags(j)}<h3><a href="#${j.id}">${esc(j.t)}</a></h3><p class="co">${esc(j.e)}</p><p class="de">${esc(E[j.e])}</p><div class="meta"><span>${j.c.slice(0,3).map(flag).join('')}${esc(place(j))}</span><span>${esc(exp(j))}</span>${j.l?`<span class="end">Avant le ${nice(j.l)}</span>`:''}${j.g==='f'?'<span>Français demandé</span>':''}${age(j)?`<span>${age(j)}</span>`:''}</div></div></div><div class="side">${heart(j)}<a class="btn" href="#${j.id}" aria-label="Voir l'offre : ${esc(j.t)}, ${esc(j.e)}">Voir l'offre</a></div></article>`;
+const row=j=>`<article class="row"><div class="hd">${logo(j)}<div>${tags(j)}<h3><a href="#${j.id}">${esc(j.t)}</a></h3><p class="co">${esc(j.e)}</p><div class="meta"><span>${j.c.slice(0,3).map(flag).join('')}${esc(place(j))}</span><span>${esc(exp(j))}</span>${j.l?`<span class="end">Avant le ${nice(j.l)}</span>`:''}${j.g==='f'?'<span>Français demandé</span>':''}${age(j)?`<span>${age(j)}</span>`:''}</div></div></div><div class="side">${heart(j)}<a class="btn" href="#${j.id}" aria-label="Voir l'offre : ${esc(j.t)}, ${esc(j.e)}">Voir l'offre</a></div></article>`;
 function draw(){
  const q=norm($('q').value.trim()).split(/\s+/).filter(Boolean),f=$('metier').value,l=$('niveau').value,s=$('tri').value,g=$('langue').value;
  const kept=J.filter(j=>fav.has(j.u)).length;$('nm').textContent=kept;$('mine').setAttribute('aria-pressed',mine);
