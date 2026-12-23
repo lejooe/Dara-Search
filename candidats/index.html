@@ -71,9 +71,9 @@ main{padding-block:clamp(28px,4vw,48px)}
 .chip:hover{border-color:var(--cuivre)}.chip[aria-pressed=true]{background:var(--brun);border-color:var(--brun);color:#fff}
 .chip i{font-style:normal;opacity:.65}
 .fl{width:22px;height:22px;border-radius:50%;object-fit:cover;flex:none;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
-.sel{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;margin-top:16px}
-.sel .chip{align-self:end;justify-content:center;min-height:48px;border-radius:10px}.acts{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 20px}
-@media(max-width:640px){.bar{flex-wrap:wrap}.acts{justify-content:flex-start}.sel .chip{padding:0 8px;gap:6px;white-space:nowrap;font-size:14px;order:1;grid-column:1/-1}}
+.sel{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+.acts{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 20px}
+@media(max-width:640px){.bar{flex-wrap:wrap}.acts{justify-content:flex-start}}
 .sel label{font-size:14px;color:var(--gris);display:grid;gap:4px}.sel select{color:var(--texte)}
 .bar{display:flex;justify-content:space-between;align-items:center;gap:12px;margin:26px 0 12px;min-height:44px}
 .bar h2{font-size:20px;font-weight:600}
@@ -116,7 +116,6 @@ main{padding-block:clamp(28px,4vw,48px)}
   <label>Autre pays<select id="pays"><option value="">Choisir un pays</option></select></label>
   <label>Métier<select id="metier"><option value="">Tous les métiers</option></select></label>
   <label>Niveau<select id="niveau"><option value="">Tous les niveaux</option></select></label>
-  <button class="chip" id="langue" type="button" aria-pressed="false">Français demandé <i></i></button>
   <label>Trier par<select id="tri"><option value="s">Sélection Dara d'abord</option><option value="d">Plus récentes</option></select></label>
  </div></div>
  <div class="bar"><h2 id="count" aria-live="polite">Chargement des offres…</h2><div class="acts"><button class="link" id="lien" hidden>Copier le lien</button><button class="link" id="reset" hidden>Effacer les filtres</button></div></div>
@@ -162,7 +161,7 @@ const out=u=>/#|[?&]utm_source=|\/\/(www\.afdb\.org|careers\.se\.com)\//.test(u)
 const track=(n,j,k=0)=>{if(!window.umami)return void(k<8&&setTimeout(()=>track(n,j,k+1),600));try{window.umami.track(n,j?.raw||(j?{offre:`${j.t}, ${j.e}`.slice(0,200),pays:j.c.length>2?'Plusieurs pays':j.c.map(c=>P[c]).join(', ')}:undefined))}catch{}};
 const flag=c=>`<img class="fl" src="/jobs/flags/${c}.svg" alt="">`;
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
-let J=[],zone='',fr=false,n=20,seen=null;
+let J=[],zone='',n=20,seen=null;
 const slug=s=>norm(s).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');
 // Niveau : junior relevé dans l'annonce, direction d'après l'intitulé
 const NV={j:'Junior',c:'Confirmé',d:'Direction'};
@@ -242,20 +241,19 @@ function draw(){
  const kept=J.filter(j=>fav.has(j.u)).length;$('nm').textContent=kept;$('mine').setAttribute('aria-pressed',mine);
  // Chaque liste compte les offres selon les autres filtres actifs
  const base=J.filter(j=>(!mine||fav.has(j.u))&&hit.has(j));
- const T={z:j=>inZone(j,zone),f:j=>!f||j.f===f,l:j=>!l||j.lv===l,g:j=>!fr||j.g==='f'};
+ const T={z:j=>inZone(j,zone),f:j=>!f||j.f===f,l:j=>!l||j.lv===l};
  const but=k=>base.filter(j=>Object.keys(T).every(x=>x===k||T[x](j)));
  const r=but(''),bz=but('z'),bf=but('f'),bl=but('l'),count=(o,c)=>{o.text=o.dataset.t+` (${c})`};
  for(const o of $('pays').options)if(o.value)count(o,bz.filter(j=>inZone(j,o.value)).length);
  for(const o of $('metier').options)if(o.value)count(o,bf.filter(j=>j.f===o.value).length);
  for(const o of $('niveau').options)if(o.value)count(o,bl.filter(j=>j.lv===o.value).length);
  for(const c of $('quick').children)c.querySelector('i').textContent=bz.filter(j=>inZone(j,c.dataset.z)).length;
- $('langue').setAttribute('aria-pressed',fr);$('langue').querySelector('i').textContent=but('g').filter(j=>j.g==='f').length;
  r.sort((a,b)=>s==='s'?(b.s||0)-(a.s||0)||b.d.localeCompare(a.d):b.d.localeCompare(a.d));
  $('count').textContent=mine?(r.length?`Mes offres : ${r.length}`:'Mes offres'):r.length?`${r.length} offre${r.length>1?'s':''}`:'Aucune offre';
  if(!mine&&(R.m==='proche'||R.m==='rien')&&r.length)$('count').textContent=R.m==='rien'?'Sélection Dara':`${r.length} offre${r.length>1?'s':''} proche${r.length>1?'s':''}`;
  note(R,Q,r.length);
- $('reset').textContent=mine?'Voir toutes les offres':'Effacer les filtres';const on=!!($('q').value.trim()||f||l||zone||fr);$('reset').hidden=!(on||mine);$('lien').hidden=!on||mine;$('lien').textContent='Copier le lien';
- const k=!!zone+!!f+!!l+!!fr;$('nf').textContent=k?`(${k})`:'';
+ $('reset').textContent=mine?'Voir toutes les offres':'Effacer les filtres';const on=!!($('q').value.trim()||f||l||zone);$('reset').hidden=!(on||mine);$('lien').hidden=!on||mine;$('lien').textContent='Copier le lien';
+ const k=!!zone+!!f+!!l;$('nf').textContent=k?`(${k})`:'';
  $('l1').innerHTML=r.length?r.slice(0,5).map(row).join(''):mine&&!kept?'<div class="none">Vous n\'avez encore rien sauvegardé. Cliquez sur le cœur d\'une offre pour la retrouver ici.</div>':'<div class="none">Aucune offre pour le moment. Élargissez les filtres ou effacez-les.</div>';
  $('l2').innerHTML=r.slice(5,n).map(row).join('');
  $('more').hidden=r.length<=n;
@@ -264,14 +262,14 @@ function draw(){
  for(const b of $('quick').children)b.setAttribute('aria-pressed',b.dataset.z===zone);
  $('pays').value=[...$('pays').options].some(o=>o.value===zone)?zone:'';save();empty(R.m==='proche'||R.m==='rien'?0:1,R.f);
 }
-function note(R,q,c){const e=$('note'),fl=zone||$('metier').value||$('niveau').value||fr;let t='';
+function note(R,q,c){const e=$('note'),fl=zone||$('metier').value||$('niveau').value;let t='';
  if(q&&!mine){const b=`« ${esc(q)} »`;
   if(!c&&R.r.length&&fl&&R.m!=='rien')t=`${R.r.length} offre${R.r.length>1?'s correspondent':' correspond'} à votre recherche sans les filtres.<button class="link" data-clear>Retirer les filtres</button>`;
   else if(R.m==='faute')t=`Résultats pour « ${esc(R.c)} ».`;
   else if(R.m==='proche'&&c)t=`Pas d'offre exacte pour ${b}. Voici les plus proches${R.f?`, en ${esc(R.f)}`.replace('en niveau','au niveau'):''}.`;
   else if(R.m==='rien')t=`Pas d'offre pour ${b} en ce moment.${c?' Voici notre sélection.':''}`}
  e.innerHTML=t;e.hidden=!t}
-$('note').onclick=e=>{if(e.target.closest('[data-clear]')){zone='';fr=false;$('metier').value=$('niveau').value='';go()}};
+$('note').onclick=e=>{if(e.target.closest('[data-clear]')){zone='';$('metier').value=$('niveau').value='';go()}};
 // Les filtres vivent dans l'adresse, pour partager une recherche
 const GEN=/^(managers?|directors?|leads?|heads?|officers?|specialists?|associates?|analysts?|assistants?|consultants?|coordinators?|supervisors?|partners?|agents?|advisors?|responsables?|directeurs?|chefs?|seniors?|juniors?|groups?|experts?|engineers?|planners?|owners?|operations?|general|regional|area|department|business|projects?|international|national|corporate|and|of|the|de|du|des|la|le|les|en|et|d|l)$/;
 const toks=v=>norm(v).replace(/œ/g,'oe').replace(/[^a-z0-9&+]+/g,' ').trim().split(' ').filter(Boolean),st=w=>w.length>4?w.replace(/[sx]$/,''):w;
@@ -306,14 +304,15 @@ function search(v){v=v.trim();if(!v)return{m:'',r:J};if(cache.has(v))return cach
    let r=f&&f!=='-'?J.filter(j=>j.f===f):[];if(r.length&&place.length){const z=r.filter(j=>place.includes(j));if(z.length)r=z}
    o=r.length?{m:'proche',r,f}:place.length?{m:'proche',r:place,f:''}:{m:'rien',r:J.filter(j=>j.s)}}}
  cache.set(v,o);return o}
-const params=()=>{const p=new URLSearchParams,q=$('q').value.trim();if(q)p.set('q',q);if(zone)p.set('pays',zone==='fr'?'afrique-francophone':slug(P[zone]));if($('metier').value)p.set('metier',slug($('metier').value));if($('niveau').value)p.set('niveau',slug(NV[$('niveau').value]));if(fr)p.set('langue','francais');return p};
+const params=()=>{const p=new URLSearchParams,q=$('q').value.trim();if(q)p.set('q',q);if(zone)p.set('pays',zone==='fr'?'afrique-francophone':slug(P[zone]));if($('metier').value)p.set('metier',slug($('metier').value));if($('niveau').value)p.set('niveau',slug(NV[$('niveau').value]));return p};
+// « langue » : ancien filtre, seulement retiré des vieux liens
 const KEYS=['q','pays','metier','niveau','langue'];
 function save(){const u=new URL(location.href);KEYS.forEach(k=>u.searchParams.delete(k));params().forEach((v,k)=>u.searchParams.set(k,v));
  // Appel direct au prototype : Umami compterait sinon chaque filtre comme une visite
  if(u.href!==location.href)try{History.prototype.replaceState.call(history,history.state,'',u)}catch{}}
 function load(){const p=new URLSearchParams(location.search),pick=(i,k,f)=>{const o=[...$(i).options].find(o=>o.value&&f(o)===p.get(k));if(o)$(i).value=o.value};
  $('q').value=(p.get('q')||'').slice(0,80);const z=p.get('pays');zone=z==='afrique-francophone'?'fr':Object.keys(P).find(c=>slug(P[c])===z&&J.some(j=>j.c.includes(c)))||'';
- pick('metier','metier',o=>slug(o.value));pick('niveau','niveau',o=>slug(NV[o.value]));fr=p.get('langue')==='francais'}
+ pick('metier','metier',o=>slug(o.value));pick('niveau','niveau',o=>slug(NV[o.value]))}
 let te;const told=new Set;
 function empty(c,f){clearTimeout(te);const q=norm($('q').value.trim()).slice(0,60);if(c||mine||q.length<3||/[@\d]{1}/.test(q)||told.has(q))return;
  te=setTimeout(()=>{told.add(q);track('recherche-vide',{raw:{recherche:q,propose:f||'sélection'}})},2000)}
@@ -366,7 +365,6 @@ $('sug').onpointerdown=e=>e.preventDefault();$('sug').onclick=e=>{const b=e.targ
 $('q').onfocus=()=>{metiers();if($('q').value.trim())suggest()};$('q').onblur=()=>setTimeout(()=>show(false),120);
 $('q').onkeydown=e=>{if($('sug').hidden)return;if(e.key==='Escape'){show(false);e.preventDefault()}else if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();cur=(cur+(e.key==='ArrowDown'?1:-1)+SG.length)%SG.length;[...$('sug').children].forEach((b,i)=>b.setAttribute('aria-selected',i===cur));$('q').setAttribute('aria-activedescendant','s'+cur);$('sug').children[cur].scrollIntoView({block:'nearest'})}else if(e.key==='Enter'&&cur>=0){e.preventDefault();take(cur)}};
 $('q').oninput=()=>{metiers();go();suggest()};for(const i of['metier','niveau','tri'])$(i).onchange=go;
-$('langue').onclick=()=>{fr=!fr;go()};
 $('lien').onclick=async()=>{track('copie-recherche');try{await navigator.clipboard.writeText(HOME+'?'+params());$('lien').textContent='Lien copié'}catch{$('lien').textContent='Copie impossible ici'}};
 $('find').onsubmit=e=>{e.preventDefault();show(false);if($('offres').hidden){location.hash='offres'}$('offres').scrollIntoView({behavior:'smooth'})};
 $('wa').firstChild.onclick=()=>track('liste-whatsapp');
@@ -376,7 +374,7 @@ let tm;const toast=m=>{$('toast').textContent=m;$('toast').hidden=false;clearTim
 document.addEventListener('click',e=>{const b=e.target.closest('.fav');if(!b)return;const u=b.dataset.u;const add=!fav.has(u);if(add)track('sauvegarde',J.find(j=>j.u===u));add?fav.add(u):fav.delete(u);toast(add?'Sauvegardée dans « Mes offres », sur cet appareil.':'Retirée de « Mes offres ».');try{localStorage.setItem('dara-fav',JSON.stringify([...fav]))}catch{}
  for(const x of document.querySelectorAll('.fav'))x.setAttribute('aria-pressed',fav.has(x.dataset.u));if(mine)draw();else $('nm').textContent=J.filter(j=>fav.has(j.u)).length});
 $('tog').onclick=()=>{const o=$('fil').classList.toggle('on');$('tog').setAttribute('aria-expanded',o)};
-$('reset').onclick=()=>{zone='';mine=fr=false;for(const i of['q','metier','niveau'])$(i).value='';go()};
+$('reset').onclick=()=>{zone='';mine=false;for(const i of['q','metier','niveau'])$(i).value='';go()};
 $('more').onclick=()=>{n+=20;draw()};
 }
 </script>
