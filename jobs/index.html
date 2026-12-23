@@ -27,7 +27,7 @@ body{margin:0;background:var(--creme);color:var(--texte);font:16px/1.55 Manrope,
 h1,h2,h3,p{margin:0}a{color:inherit}
 input,select,button{font:inherit;color:inherit}
 input,select{width:100%;height:48px;border:1px solid #d5c8b9;border-radius:10px;background:#fff;padding:0 14px}
-button{cursor:pointer}
+button{cursor:pointer}[hidden]{display:none!important}
 :focus-visible{outline:3px solid var(--sable);outline-offset:2px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 22px;border:0;border-radius:99px;background:var(--brun);color:#fff;font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap}
 .btn:hover{background:var(--cuivre)}
@@ -45,7 +45,10 @@ button{cursor:pointer}
 #toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 40px);background:var(--brun2);color:#fff;padding:14px 20px;border-radius:14px;box-shadow:0 8px 28px rgba(0,0,0,.3);z-index:9}.top nav a{text-decoration:none}.top nav a:hover{text-decoration:underline}
 .hero h1{font-weight:300;font-size:clamp(34px,5vw,56px);line-height:1.08;letter-spacing:-.02em;max-width:13em;padding-top:clamp(18px,4vw,48px)}
 .hero p{font-size:18px;color:rgba(255,255,255,.82);max-width:34em;margin-top:18px}
-.find{display:flex;gap:10px;max-width:640px;margin-top:30px;padding-bottom:clamp(40px,6vw,76px)}
+#sug{position:absolute;top:62px;left:0;right:0;z-index:20;background:#fff;color:var(--texte);border-radius:12px;box-shadow:0 14px 40px rgba(0,0,0,.28);padding:6px;max-height:340px;overflow:auto}
+#sug button{display:flex;justify-content:space-between;gap:12px;width:100%;text-align:left;background:none;border:0;border-radius:8px;padding:11px 12px;font-size:16px}#sug button:hover,#sug button[aria-selected=true]{background:var(--lin)}#sug i{font-style:normal;font-size:14px;color:var(--gris);white-space:nowrap}
+.note{background:var(--lin);border-radius:12px;padding:14px 18px;margin-bottom:12px}.note .link{min-height:0;margin-left:6px}
+.find{position:relative;display:flex;gap:10px;max-width:640px;margin-top:30px;padding-bottom:clamp(40px,6vw,76px)}
 .find input{height:56px;border:0;font-size:17px;color:var(--texte)}.find input::placeholder{color:var(--gris);opacity:1}.find .btn{height:56px;background:var(--sable);color:var(--brun2)}.find .btn:hover{background:#fff}
 .slim h1,.slim p,.slim .find{display:none}
 @media(max-width:640px){.top nav a{display:none}.find .btn{padding:0 18px}}
@@ -54,7 +57,7 @@ button{cursor:pointer}
  <div class="top"><span class="brand"><img src="/assets/logo-dara.svg" alt="Dara" width="93" height="24">Jobs</span><nav><a href="https://www.dara-advisory.com/">Dara Search</a><a href="#recruter">Vous recrutez ?</a><button id="mine" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5 4.2 12.8a5 5 0 0 1 7.1-7.1l.7.7.7-.7a5 5 0 0 1 7.1 7.1z"/></svg>Mes offres <b id="nm">0</b></button></nav></div>
  <h1>Votre prochain poste est en Afrique</h1>
  <p>Les postes qualifiés du continent ouverts à la diaspora, réunis au même endroit. Gratuit, sans inscription.</p>
- <form class="find" id="find"><input id="q" type="search" aria-label="Rechercher un poste ou une entreprise" placeholder="Poste ou entreprise"><button class="btn">Chercher</button></form>
+ <form class="find" id="find"><input id="q" type="search" aria-label="Rechercher un poste ou une entreprise" placeholder="Poste ou entreprise" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="sug" aria-autocomplete="list"><div id="sug" role="listbox" aria-label="Suggestions" hidden></div><button class="btn">Chercher</button></form>
 </div></header>
 
 <style>
@@ -114,6 +117,7 @@ main{padding-block:clamp(28px,4vw,48px)}
  <div class="bar"><h2 id="count" aria-live="polite">Chargement des offres…</h2><div class="acts"><button class="link" id="lien" hidden>Copier le lien</button><button class="link" id="reset" hidden>Effacer les filtres</button></div></div>
  <p id="since" hidden></p>
  <div id="wa" hidden><a class="btn" target="_blank" rel="noopener">Envoyer ma liste sur WhatsApp</a><span>Choisissez votre propre conversation pour la garder, ou un proche pour la partager.</span></div>
+ <div class="note" id="note" role="status" hidden></div>
  <div id="l1"></div>
  <div id="l2"></div>
  <div class="more"><button class="btn" id="more" hidden>Voir plus d'offres</button></div>
@@ -167,6 +171,9 @@ const SY=[
  [/(affaires|relations) (publiques|institutionnelles)/,/government relations|regulatory|public affairs/],
  [/ressources? humaines?|human resources?|\bd?rh\b|\bhr\b/,/ressources humaines/],
  [/recrut\w*/,/recruit|recrut|\btalent/],
+ [/\bdaf\b|\bcfo\b|directeurs? (administratifs? et )?financiers?|directrices? (administratives? et )?financieres?/,/head of finance|finance director|fp&a director|financial officer|directeur financier/],
+ [/analystes? financi[a-z]*|financial analysts?/,/financial analy|financial planning|fp&a|investment/],
+ [/charge\w* d'affaires?/,/account manager|business develop|relationship/],
  [/jurist\w*|avocat\w*|lawyer\w*/,/\blegal|counsel|jurist|responsable juridique/],
  [/compliance/,/compliance|conformite/],
  [/comptab\w*|accounting/,/accountant|accounting|accounts payable|comptab/],
@@ -193,7 +200,7 @@ const SY=[
  [/investisse\w*/,/invest|banker/],
  [/banquiers?/,/banker/],
  [/\bpaie\b|remuneration\w*/,/compensation|payroll|\bpaie\b/],
- [/informatique|developpeu\w*|\bit\b/,/technical|developer|software|engineer|\bai\b/],
+ [/informatique|\bit\b/,/technical|developer|software|engineer|\bai\b/],
  [/transports?/,/logist|fleet|transport/],
  [/teletravail|distanciel/,/\bremote\b|teletravail/],
  [/debutante?s?/,/junior/],
@@ -206,8 +213,8 @@ function parse(v){
  for(const[a,b]of SY){const m=q.match(a);if(m){out.push(j=>b.test(j.k)||j.k.includes(m[0]));q=q.replace(m[0],' ')}}
  for(let w of q.split(/[\s,;/]+/)){
   w=w.replace(/^[dl]'(?=\w)/,'').replace(/^[^\w]+|[^\w]+$/g,'');if(!w||STOP.test(w))continue;
-  const x=w.length>4?w.replace(/[sx]$/,''):w,re=x.length<4?new RegExp('\\b'+x+(x.length<3?'\\b':'')):null,sec=x.match(SEC)?.[1];
-  out.push(j=>(re?re.test(j.k):j.k.includes(x))||sec&&j.w.includes(sec));
+  const x=w.length>4?w.replace(/[sx]$/,''):w,re=new RegExp('\\b'+x.replace(/[^\w]/g,'\\$&')+(x.length<3?'\\b':'')),sec=x.match(SEC)?.[1];
+  out.push(j=>re.test(j.k)||sec&&j.w.includes(sec));
  }
  return out}
 const E={"Accor": "Groupe hôtelier français, avec des marques comme Sofitel, Fairmont et Novotel.", "BERD": "Banque européenne de développement, qui finance des entreprises et des projets, dont en Afrique.", "Banque africaine de développement": "Institution panafricaine basée à Abidjan, qui finance le développement du continent.", "Barry Callebaut": "Fabricant suisse de chocolat, qui achète et transforme le cacao en Afrique.", "CMA CGM": "Groupe français de transport maritime et de logistique, basé à Marseille.", "Cauridor": "Fintech de transferts d'argent et de paiements en Afrique.", "Coca-Cola": "Groupe américain de boissons, présent dans la plupart des pays africains.", "Dangote": "Premier groupe industriel du Nigeria : ciment, raffinage, engrais et alimentation.", "GiveDirectly": "ONG qui verse de l'argent directement aux ménages les plus pauvres.", "IFC (Banque mondiale)": "Filiale de la Banque mondiale qui investit dans les entreprises privées.", "Jumia": "Site de vente en ligne présent dans plusieurs pays d'Afrique.", "Kuda": "Banque en ligne nigériane, sans agence.", "Lesaffre": "Groupe familial français, spécialiste des levures et de la fermentation.", "Louis Dreyfus Company": "Négociant mondial de matières premières agricoles.", "Luno": "Plateforme d'achat et de vente de cryptomonnaies.", "M-KOPA": "Fintech née au Kenya, qui finance smartphones et motos électriques par petits paiements quotidiens.", "Moniepoint": "Fintech nigériane de paiement et de services bancaires pour les commerçants.", "Nestlé": "Groupe agroalimentaire suisse, fabricant de Maggi et Nescafé.", "One Acre Fund": "ONG qui fournit semences, crédit et formation aux petits agriculteurs d'Afrique.", "Ozow": "Fintech sud-africaine de paiement par virement instantané.", "SGS": "Groupe suisse d'inspection, de contrôle et de certification.", "Schneider Electric": "Groupe français d'équipements électriques et d'automatismes.", "SpaceX (Starlink)": "Groupe spatial américain, qui déploie l'internet par satellite Starlink.", "TotalEnergies": "Groupe français de l'énergie, avec un large réseau de stations-service en Afrique.", "UNOPS": "Agence de l'ONU spécialisée dans les infrastructures et la gestion de projets.", "VINCI Construction": "Groupe français de construction, actif en Afrique à travers Sogea-Satom.", "Visa": "Réseau mondial de paiement par carte.", "Wave": "Application de paiement mobile très utilisée en Afrique de l'Ouest.", "Zipline": "Entreprise américaine qui livre médicaments et colis par drone, dont au Rwanda et au Ghana."},HOME='https://www.dara-advisory.com/jobs/';
@@ -224,10 +231,10 @@ const fresh=j=>!!seen&&!seen.has(j.u);
 const tags=j=>(j.s?'<span class="tag">Sélection Dara</span>':'')+(fresh(j)?'<span class="tag new">Nouveau</span>':'');
 const row=j=>`<article class="row"><div class="hd">${logo(j)}<div>${tags(j)}<h3><a href="#${j.id}">${esc(j.t)}</a></h3><p class="co">${esc(j.e)}</p>${E[j.e]?`<p class="de">${esc(E[j.e])}</p>`:''}<div class="meta"><span>${j.c.slice(0,3).map(flag).join('')}${esc(place(j))}</span>${j.x?`<span>${esc(j.x)}</span>`:''}${j.l?`<span class="end">Avant le ${nice(j.l)}</span>`:''}${j.g==='f'?'<span>Français demandé</span>':''}${age(j)?`<span>${age(j)}</span>`:''}</div></div></div><div class="side">${heart(j)}<a class="btn" href="#${j.id}" aria-label="Voir l'offre : ${esc(j.t)}, ${esc(j.e)}">Voir l'offre</a></div></article>`;
 function draw(){
- const q=parse($('q').value),f=$('metier').value,l=$('niveau').value,s=$('tri').value;
+ const Q=$('q').value.trim(),R=search(Q),hit=new Set(R.r),f=$('metier').value,l=$('niveau').value,s=$('tri').value;
  const kept=J.filter(j=>fav.has(j.u)).length;$('nm').textContent=kept;$('mine').setAttribute('aria-pressed',mine);
  // Chaque liste compte les offres selon les autres filtres actifs
- const base=J.filter(j=>(!mine||fav.has(j.u))&&q.every(t=>t(j)));
+ const base=J.filter(j=>(!mine||fav.has(j.u))&&hit.has(j));
  const T={z:j=>inZone(j,zone),f:j=>!f||j.f===f,l:j=>!l||j.lv===l,g:j=>!fr||j.g==='f'};
  const but=k=>base.filter(j=>Object.keys(T).every(x=>x===k||T[x](j)));
  const r=but(''),bz=but('z'),bf=but('f'),bl=but('l'),count=(o,c)=>{o.text=o.dataset.t+` (${c})`};
@@ -238,6 +245,8 @@ function draw(){
  $('langue').setAttribute('aria-pressed',fr);$('langue').querySelector('i').textContent=but('g').filter(j=>j.g==='f').length;
  r.sort((a,b)=>s==='s'?(b.s||0)-(a.s||0)||b.d.localeCompare(a.d):b.d.localeCompare(a.d));
  $('count').textContent=mine?(r.length?`Mes offres : ${r.length}`:'Mes offres'):r.length?`${r.length} offre${r.length>1?'s':''}`:'Aucune offre';
+ if(!mine&&(R.m==='proche'||R.m==='rien')&&r.length)$('count').textContent=R.m==='rien'?'Sélection Dara':`${r.length} offre${r.length>1?'s':''} proche${r.length>1?'s':''}`;
+ note(R,Q,r.length);
  $('reset').textContent=mine?'Voir toutes les offres':'Effacer les filtres';const on=!!($('q').value.trim()||f||l||zone||fr);$('reset').hidden=!(on||mine);$('lien').hidden=!on||mine;$('lien').textContent='Copier le lien';
  const k=!!zone+!!f+!!l+!!fr;$('nf').textContent=k?`(${k})`:'';
  $('l1').innerHTML=r.length?r.slice(0,5).map(row).join(''):mine&&!kept?'<div class="none">Vous n\'avez encore rien sauvegardé. Cliquez sur le cœur d\'une offre pour la retrouver ici.</div>':'<div class="none">Aucune offre pour le moment. Élargissez les filtres ou effacez-les.</div>';
@@ -246,9 +255,50 @@ function draw(){
  $('wa').hidden=!(mine&&r.length);
  if(mine&&r.length)$('wa').firstChild.href='https://wa.me/?text='+encodeURIComponent('Ma liste Dara Jobs\n\n'+r.slice(0,20).map(j=>`${j.t}, ${j.e} (${place(j)})${j.l?`, avant le ${nice(j.l)}`:''}\n${HOME}#${j.id}`).join('\n\n')+(r.length>20?`\n\net ${r.length-20} autres sur ${HOME}`:''));
  for(const b of $('quick').children)b.setAttribute('aria-pressed',b.dataset.z===zone);
- $('pays').value=zone;save();empty(r.length);
+ $('pays').value=zone;save();empty(R.m==='proche'||R.m==='rien'?0:1,R.f);
 }
+function note(R,q,c){const e=$('note'),fl=zone||$('metier').value||$('niveau').value||fr;let t='';
+ if(q&&!mine){const b=`« ${esc(q)} »`;
+  if(!c&&R.r.length&&fl&&R.m!=='rien')t=`${R.r.length} offre${R.r.length>1?'s correspondent':' correspond'} à votre recherche sans les filtres.<button class="link" data-clear>Retirer les filtres</button>`;
+  else if(R.m==='faute')t=`Résultats pour « ${esc(R.c)} ».`;
+  else if(R.m==='proche'&&c)t=`Pas d'offre exacte pour ${b}. Voici les plus proches${R.f?`, en ${esc(R.f)}`.replace('en niveau','au niveau'):''}.`;
+  else if(R.m==='rien')t=`Pas d'offre pour ${b} en ce moment.${c?' Voici notre sélection.':''}`}
+ e.innerHTML=t;e.hidden=!t}
+$('note').onclick=e=>{if(e.target.closest('[data-clear]')){zone='';fr=false;$('metier').value=$('niveau').value='';go()}};
 // Les filtres vivent dans l'adresse, pour partager une recherche
+const GEN=/^(managers?|directors?|leads?|heads?|officers?|specialists?|associates?|analysts?|assistants?|consultants?|coordinators?|supervisors?|partners?|agents?|advisors?|responsables?|directeurs?|chefs?|seniors?|juniors?|groups?|experts?|engineers?|planners?|owners?|operations?|general|regional|area|department|business|projects?|international|national|corporate|and|of|the|de|du|des|la|le|les|en|et|d|l)$/;
+const toks=v=>norm(v).replace(/œ/g,'oe').replace(/[^a-z0-9&+]+/g,' ').trim().split(' ').filter(Boolean),st=w=>w.length>4?w.replace(/[sx]$/,''):w;
+let MT=null,ML=null,VO=null;
+// Dictionnaire des métiers (ESCO, français et anglais), chargé quand on commence à chercher
+const metiers=()=>ML||(ML=fetch('metiers.json').then(r=>r.json()).then(d=>{MT=d.m.map(l=>{const[a,b,f,e]=l.split('|');const x=[...f.split(';'),...e.split(';')].filter(Boolean);return{f:a===''?'':d.c[a],nm:b,l:x.map(t=>t.split(' ').map(st))}});cache.clear();draw()}).catch(()=>{ML=null}));
+const cache=new Map;
+function concepts(w){ // métiers dont un intitulé contient tous les mots cherchés, les plus proches d'abord
+ if(!MT||!w.length)return[];const o=[];
+ for(const m of MT){let b=0;for(const t of m.l){if(w.every((x,i)=>t.some(y=>y===x||i===w.length-1&&x.length>3&&y.startsWith(x))))b=Math.max(b,w.length/t.length)}if(b)o.push([b,m])}
+ return o.sort((a,b)=>b[0]-a[0]).slice(0,25)}
+const inTitle=(j,t)=>t.some(x=>!GEN.test(x))&&t.every(x=>j.tt.has(x));
+function near(a,b,m){ // distance entre deux mots, bornée
+ if(Math.abs(a.length-b.length)>m)return 9;let p=[...Array(b.length+1).keys()],pp;
+ for(let i=1;i<=a.length;i++){const c=[i];for(let k=1;k<=b.length;k++){c[k]=Math.min(p[k]+1,c[k-1]+1,p[k-1]+(a[i-1]!==b[k-1]));if(i>1&&k>1&&a[i-1]===b[k-2]&&a[i-2]===b[k-1])c[k]=Math.min(c[k],pp[k-2]+1)}pp=p;p=c}return p[b.length]}
+function fix(v){ // faute de frappe : mot connu le plus proche
+ if(!VO){VO=new Map;const add=(w,n)=>w.length>3&&VO.set(w,(VO.get(w)||0)+n);J.forEach(j=>j.k.split(/[^a-z]+/).forEach(w=>add(w,50)));'comptable juriste avocat finance financier marketing vente ingenieur logistique recrutement tresorerie fiscaliste auditeur investissement partenariat communication directeur responsable stage banque hotel strategie informatique acheteur'.split(' ').forEach(w=>add(w,200));if(MT)MT.forEach(m=>m.l.forEach(t=>t.forEach(w=>add(w,1))))}
+ let ch=false;const o=toks(v).map(w=>{if(w.length<5||VO.has(w)||VO.has(st(w)))return w;let b=null,s=1e9;for(const[x,n]of VO){const m=w.length>7?2:1;const d=near(w,x,m);if(d<=m){const z=d*1000-n;if(z<s){s=z;b=x}}}if(b){ch=true;return b}return w});
+ return ch?o.join(' '):''}
+function exact(v){const t=parse(v),a=t.length?J.filter(j=>t.every(f=>f(j))):J;if(a.length)return a;
+ const w=toks(v).filter(x=>!STOP.test(x)).map(st);if(!w.length)return[];const c=concepts(w);
+ return J.filter(j=>c.some(([b,m])=>b>=.5&&m.l.some(t=>inTitle(j,t))))}
+function search(v){v=v.trim();if(!v)return{m:'',r:J};if(cache.has(v))return cache.get(v);
+ let o,a=exact(v);
+ if(a.length)o={m:'',r:a};
+ else{const c=fix(v),b=c?exact(c):[];
+  if(b.length)o={m:'faute',r:b,c};
+  else if(/\b(stag\w+|alternan\w*|interns?|internships?)\b/.test(norm(v)))o={m:'proche',r:J.filter(j=>j.lv==='j'),f:'niveau Junior'};
+  else{const w=toks(c||v).filter(x=>!STOP.test(x)).map(st),vo={};let cs=concepts(w);if(!cs.length&&w.length>1)cs=w.filter(x=>!GEN.test(x)&&x.length>3).flatMap(x=>concepts([x]).slice(0,6));
+   cs.slice(0,10).forEach(([b,m])=>{const k=m.f||'-';vo[k]=(vo[k]||0)+b**3});const f=Object.keys(vo).sort((x,y)=>vo[y]-vo[x])[0];
+   const place=J.filter(j=>w.some(x=>x.length>3&&norm([j.v,...j.c.map(c=>P[c])].join(' ')).includes(x)));
+   let r=f&&f!=='-'?J.filter(j=>j.f===f):[];if(r.length&&place.length){const z=r.filter(j=>place.includes(j));if(z.length)r=z}
+   o=r.length?{m:'proche',r,f}:place.length?{m:'proche',r:place,f:''}:{m:'rien',r:J.filter(j=>j.s)}}}
+ cache.set(v,o);return o}
 const params=()=>{const p=new URLSearchParams,q=$('q').value.trim();if(q)p.set('q',q);if(zone)p.set('pays',zone==='fr'?'afrique-francophone':slug(P[zone]));if($('metier').value)p.set('metier',slug($('metier').value));if($('niveau').value)p.set('niveau',slug(NV[$('niveau').value]));if(fr)p.set('langue','francais');return p};
 const KEYS=['q','pays','metier','niveau','langue'];
 function save(){const u=new URL(location.href);KEYS.forEach(k=>u.searchParams.delete(k));params().forEach((v,k)=>u.searchParams.set(k,v));
@@ -258,8 +308,8 @@ function load(){const p=new URLSearchParams(location.search),pick=(i,k,f)=>{cons
  $('q').value=(p.get('q')||'').slice(0,80);const z=p.get('pays');zone=z==='afrique-francophone'?'fr':Object.keys(P).find(c=>slug(P[c])===z&&J.some(j=>j.c.includes(c)))||'';
  pick('metier','metier',o=>slug(o.value));pick('niveau','niveau',o=>slug(NV[o.value]));fr=p.get('langue')==='francais'}
 let te;const told=new Set;
-function empty(c){clearTimeout(te);const q=norm($('q').value.trim()).slice(0,60);if(c||mine||q.length<3||/[@\d]{1}/.test(q)||told.has(q))return;
- te=setTimeout(()=>{told.add(q);track('recherche-vide',{raw:{recherche:q,filtres:$('nf').textContent?'avec filtres':'sans filtre'}})},2000)}
+function empty(c,f){clearTimeout(te);const q=norm($('q').value.trim()).slice(0,60);if(c||mine||q.length<3||/[@\d]{1}/.test(q)||told.has(q))return;
+ te=setTimeout(()=>{told.add(q);track('recherche-vide',{raw:{recherche:q,propose:f||'sélection'}})},2000)}
 function route(){
  const j=J.find(j=>'#'+j.id===location.hash);
  $('offres').hidden=!!j;$('fiche').hidden=!j;document.querySelector('.hero').classList.toggle('slim',!!j);
@@ -273,7 +323,7 @@ function route(){
 }
 const go=()=>{n=20;draw()};
 fetch('jobs.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
- const ids={};J=d.filter(j=>!j.l||day(j.l)>=TODAY).map(j=>({...j,id:(b=>{ids[b]=(ids[b]||0)+1;return ids[b]>1?b+'-'+ids[b]:b})('offre-'+norm(j.t+' '+j.e).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,70)),lv:level(j),w:norm(E[j.e]||''),k:norm([j.t,j.e,j.v,j.f,NV[level(j)],...j.c.map(c=>P[c])].join(' ')).replace(/’/g,"'")}));
+ const ids={};J=d.filter(j=>!j.l||day(j.l)>=TODAY).map(j=>({...j,id:(b=>{ids[b]=(ids[b]||0)+1;return ids[b]>1?b+'-'+ids[b]:b})('offre-'+norm(j.t+' '+j.e).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,70)),lv:level(j),w:norm(E[j.e]||''),tt:new Set(toks(j.t).map(st)),k:norm([j.t,j.e,j.v,j.f,NV[level(j)],...j.c.map(c=>P[c])].join(' ')).replace(/’/g,"'")}));
  const by=z=>J.filter(j=>inZone(j,z)).length;
  $('quick').innerHTML=[['','Tous'],['fr','Afrique francophone'],['ci',P.ci],['sn',P.sn]].map(([z,t])=>`<button class="chip" data-z="${z}">${z.length===2&&z!=='fr'?flag(z):''}${t} <i>${by(z)}</i></button>`).join('');
  const add=(i,t,v)=>{const o=new Option(t,v);o.dataset.t=t;$(i).add(o)};
@@ -282,15 +332,31 @@ fetch('jobs.json').then(r=>{if(!r.ok)throw 0;return r.json()}).then(d=>{
  for(const l in NV)add('niveau',NV[l],l);
  for(const f of [...new Set(J.map(j=>j.f))].sort((a,b)=>a.localeCompare(b,'fr')))add('metier',f,f);
  if(seen){const c=J.filter(fresh).length;if(c){$('since').hidden=false;$('since').textContent=`${c} nouvelle${c>1?'s':''} offre${c>1?'s':''} depuis votre dernière visite`}}
- load();draw();route();addEventListener('hashchange',route);
+ load();if($('q').value)metiers();draw();route();addEventListener('hashchange',route);
  try{localStorage.setItem('dara-vu',JSON.stringify(J.map(j=>j.u)))}catch{}
 }).catch(()=>{$('count').textContent="Les offres n'ont pas pu être chargées. Rechargez la page."});
 $('quick').onclick=e=>{const b=e.target.closest('button');if(b){zone=b.dataset.z;go()}};
 $('pays').onchange=e=>{zone=e.target.value;go()};
-$('q').oninput=go;for(const i of['metier','niveau','tri'])$(i).onchange=go;
+let cur=-1,SG=[];
+function suggest(){const v=$('q').value,w=norm(v).trim();SG=[];cur=-1;if(w.length>1){
+  const ac=v.trim().toLowerCase()!==w&&v.trim().toLowerCase();const at=t=>{if(ac&&!t.toLowerCase().includes(ac))return false;const x=norm(t);return x.startsWith(w)||x.includes(' '+w)||x.includes("'"+w)},seenT=new Set,push=(t,k,c,run)=>{if(c&&SG.length<7&&!seenT.has(norm(t))){seenT.add(norm(t));SG.push({t,k,c,run})}};
+  const text=t=>()=>{$('q').value=t};
+  for(const o of $('metier').options)if(o.value&&at(o.value))push(o.value,'Métier',J.filter(j=>j.f===o.value).length,()=>{$('q').value='';$('metier').value=o.value});
+  for(const c in P)if(at(P[c]))push(P[c],'Pays',J.filter(j=>j.c.includes(c)).length,()=>{$('q').value='';zone=c});
+  for(const e of new Set(J.map(j=>j.e)))if(at(e))push(e,'Entreprise',J.filter(j=>j.e===e).length,text(e));
+  if(MT){let k=0;const c=MT.filter(m=>m.nm&&norm(m.nm).startsWith(w)).sort((a,b)=>a.nm.length-b.nm.length).slice(0,12);for(const m of c){if(k>2)break;const x=exact(m.nm);if(x.length&&x.length<J.length){push(m.nm[0].toUpperCase()+m.nm.slice(1),'Métier',x.length,text(m.nm));k++}}}
+  for(const j of J)if(at(j.t))push(j.t,j.e,J.filter(x=>x.t===j.t).length,text(j.t))}
+ $('sug').innerHTML=SG.map((x,i)=>`<button type="button" role="option" id="s${i}" aria-selected="false" tabindex="-1"><span>${esc(x.t)}</span><i>${esc(x.k)}${x.c>1||x.k==='Métier'||x.k==='Pays'?` · ${x.c}`:''}</i></button>`).join('');
+ show(SG.length>0)}
+function show(o){$('sug').hidden=!o;$('q').setAttribute('aria-expanded',o);if(!o){cur=-1;$('q').removeAttribute('aria-activedescendant')}}
+function take(i){SG[i].run();show(false);track('suggestion',{raw:{choix:SG[i].t.slice(0,100)}});go();$('q').blur();if($('offres').hidden)location.hash='offres';$('offres').scrollIntoView({behavior:'smooth'})}
+$('sug').onpointerdown=e=>e.preventDefault();$('sug').onclick=e=>{const b=e.target.closest('button');if(b)take(+b.id.slice(1))};
+$('q').onfocus=()=>{metiers();if($('q').value.trim())suggest()};$('q').onblur=()=>setTimeout(()=>show(false),120);
+$('q').onkeydown=e=>{if($('sug').hidden)return;if(e.key==='Escape'){show(false);e.preventDefault()}else if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();cur=(cur+(e.key==='ArrowDown'?1:-1)+SG.length)%SG.length;[...$('sug').children].forEach((b,i)=>b.setAttribute('aria-selected',i===cur));$('q').setAttribute('aria-activedescendant','s'+cur);$('sug').children[cur].scrollIntoView({block:'nearest'})}else if(e.key==='Enter'&&cur>=0){e.preventDefault();take(cur)}};
+$('q').oninput=()=>{metiers();go();suggest()};for(const i of['metier','niveau','tri'])$(i).onchange=go;
 $('langue').onclick=()=>{fr=!fr;go()};
 $('lien').onclick=async()=>{track('copie-recherche');try{await navigator.clipboard.writeText(HOME+'?'+params());$('lien').textContent='Lien copié'}catch{$('lien').textContent='Copie impossible ici'}};
-$('find').onsubmit=e=>{e.preventDefault();if($('offres').hidden){location.hash='offres'}$('offres').scrollIntoView({behavior:'smooth'})};
+$('find').onsubmit=e=>{e.preventDefault();show(false);if($('offres').hidden){location.hash='offres'}$('offres').scrollIntoView({behavior:'smooth'})};
 $('wa').firstChild.onclick=()=>track('liste-whatsapp');
 document.querySelectorAll('.offers .btn').forEach(a=>a.onclick=()=>track(a.dataset.t));
 $('mine').onclick=()=>{const l=!$('offres').hidden;mine=l?!mine:true;if(!l)location.hash='offres';go();$('offres').scrollIntoView({behavior:'smooth'})};
