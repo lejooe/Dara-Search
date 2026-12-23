@@ -13,6 +13,8 @@
 <meta property="og:image" content="https://www.dara-advisory.com/jobs/canyon.jpg">
 <meta name="theme-color" content="#2A1B14">
 <link rel="icon" type="image/png" sizes="192x192" href="/assets/favicon-192.png">
+<script>try{if(/[?&]moi=1/.test(location.search))localStorage.setItem('umami.disabled','1')}catch{}</script>
+<script defer src="https://cloud.umami.is/script.js" data-website-id="6fde9595-497c-4da8-be12-8d5ae8e8a2cd" data-domains="www.dara-advisory.com"></script>
 <style>
 @font-face{font-family:Manrope;font-weight:300;font-display:swap;src:url(/assets/fonts/manrope-300.woff2) format("woff2")}
 @font-face{font-family:Manrope;font-weight:400;font-display:swap;src:url(/assets/fonts/manrope-400.woff2) format("woff2")}
@@ -126,6 +128,7 @@ h2.big{font-size:clamp(28px,3.4vw,40px);font-weight:300;line-height:1.12;letter-
 .offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:32px}
 .offers div{border-top:1px solid rgba(255,255,255,.3);padding-top:18px}.offers h3{font-size:19px;font-weight:600}.offers p{color:rgba(255,255,255,.78);margin-top:6px}
 .rec .mail{display:inline-block;margin-top:34px;font-size:clamp(19px,2.6vw,28px);font-weight:300;overflow-wrap:anywhere}
+#opt{background:none;border:0;padding:0;font-size:14px;text-decoration:underline}
 footer{background:var(--brun2);color:rgba(255,255,255,.65);font-size:14px;padding-block:26px}
 @media(max-width:760px){.offers{grid-template-columns:minmax(0,1fr)}}
 </style>
@@ -137,7 +140,7 @@ footer{background:var(--brun2);color:rgba(255,255,255,.65);font-size:14px;paddin
  </div>
  <a class="mail" href="mailto:recruitment@dara-advisory.com">recruitment@dara-advisory.com</a>
 </div></section>
-<footer><div class="w">© 2026 Dara Search SAS. <a href="https://www.dara-advisory.com/#mentions">Mentions légales</a>. Les candidatures se font sur le site de chaque employeur. Le niveau est parfois déduit de l'intitulé du poste. Les logos appartiennent à leurs propriétaires.</div></footer>
+<footer><div class="w">© 2026 Dara Search SAS. <a href="https://www.dara-advisory.com/#mentions">Mentions légales</a>. Les candidatures se font sur le site de chaque employeur. Le niveau est parfois déduit de l'intitulé du poste. Les logos appartiennent à leurs propriétaires. Nous comptons les visites sans cookies, avec Umami. <button id="opt">Ne pas me compter</button></div></footer>
 
 <script>
 {
@@ -145,6 +148,7 @@ const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=
 const P={ci:"Côte d'Ivoire",sn:'Sénégal',bj:'Bénin',cm:'Cameroun',cd:'RD Congo',bi:'Burundi',ng:'Nigeria',ke:'Kenya',gh:'Ghana',rw:'Rwanda',ug:'Ouganda',et:'Éthiopie',eg:'Égypte',za:'Afrique du Sud',mw:'Malawi',mz:'Mozambique',tz:'Tanzanie'};
 const FR=['ci','sn','bj','cm','cd','bi'],TODAY=new Date(new Date().setHours(0,0,0,0));
 const day=s=>{const[a,b,c]=s.split('-');return new Date(a,b-1,c)},nice=s=>day(s).toLocaleDateString('fr-FR',{day:'numeric',month:'long'});
+const track=(n,j,k=0)=>{if(!window.umami)return void(k<8&&setTimeout(()=>track(n,j,k+1),600));try{window.umami.track(n,j?{offre:`${j.t}, ${j.e}`.slice(0,200),pays:j.c.length>2?'Plusieurs pays':j.c.map(c=>P[c]).join(', ')}:undefined)}catch{}};
 const flag=c=>`<img class="fl" src="flags/${c}.svg" alt="">`;
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 let J=[],zone='',n=20,seen=null;
@@ -185,7 +189,8 @@ function route(){
  const link=HOME+'#'+j.id,msg=encodeURIComponent(`${j.t}, ${j.e} (${place(j)})\n${link}`);
  const near=J.filter(o=>o!==j&&(o.f===j.f||o.e===j.e)&&o.c.some(c=>j.c.includes(c)||FR.includes(c)&&j.c.some(x=>FR.includes(x)))).slice(0,3);
  $('fiche').innerHTML=`<p><a href="#offres">← Toutes les offres</a></p><div style="margin-top:18px">${logo(j)}</div><h1>${esc(j.t)}</h1><p class="co">${esc(j.e)}</p><p class="de">${esc(E[j.e])}</p><dl><div><dt>Lieu</dt><dd>${j.c.slice(0,5).map(flag).join('')}${esc((j.v?j.v+', ':'')+j.c.map(c=>P[c]).join(', '))}</dd></div><div><dt>Expérience</dt><dd>${esc(exp(j))}</dd></div><div><dt>Métier</dt><dd>${esc(j.f)}</dd></div><div><dt>Langue</dt><dd>${LA[j.g]||'Non précisée'}</dd></div><div><dt>Date limite</dt><dd>${j.l?nice(j.l):'Non précisée'}</dd></div></dl><div class="act"><a class="btn" href="${esc(j.u)}" target="_blank" rel="noopener">Postuler sur le site de l'employeur</a><a class="btn o" href="https://wa.me/?text=${msg}" target="_blank" rel="noopener">Partager sur WhatsApp</a><button class="btn o" id="cp">Copier le lien</button>${heart(j)}</div><p class="rep">Le poste n'est plus ouvert ? <a href="mailto:recruitment@dara-advisory.com?subject=${encodeURIComponent('Offre expirée : '+j.t+', '+j.e)}&body=${encodeURIComponent(link)}">Signaler une offre expirée</a></p>${near.length?`<h2>Offres proches</h2>${near.map(row).join('')}`:''}`;
- $('cp').onclick=async()=>{try{await navigator.clipboard.writeText(link);$('cp').textContent='Lien copié'}catch{$('cp').textContent='Copie impossible ici'}};
+ $('fiche').querySelector('.act a').onclick=()=>track('postuler',j);$('fiche').querySelector('.act a.o').onclick=()=>track('partage-whatsapp',j);track('offre-ouverte',j);
+ $('cp').onclick=async()=>{track('copie-lien',j);try{await navigator.clipboard.writeText(link);$('cp').textContent='Lien copié'}catch{$('cp').textContent='Copie impossible ici'}};
  scrollTo(0,0);
 }
 const go=()=>{n=20;draw()};
@@ -204,9 +209,11 @@ $('quick').onclick=e=>{const b=e.target.closest('button');if(b){zone=b.dataset.z
 $('pays').onchange=e=>{zone=e.target.value;go()};
 $('q').oninput=go;for(const i of['metier','niveau','langue','tri'])$(i).onchange=go;
 $('find').onsubmit=e=>{e.preventDefault();if($('offres').hidden){location.hash='offres'}$('offres').scrollIntoView({behavior:'smooth'})};
+$('wa').firstChild.onclick=()=>track('liste-whatsapp');
+$('opt').onclick=()=>{try{localStorage.setItem('umami.disabled','1');toast('Vos visites ne seront plus comptées sur cet appareil.')}catch{}};
 $('mine').onclick=()=>{const l=!$('offres').hidden;mine=l?!mine:true;if(!l)location.hash='offres';go();$('offres').scrollIntoView({behavior:'smooth'})};
 let tm;const toast=m=>{$('toast').textContent=m;$('toast').hidden=false;clearTimeout(tm);tm=setTimeout(()=>$('toast').hidden=true,4500)};
-document.addEventListener('click',e=>{const b=e.target.closest('.fav');if(!b)return;const u=b.dataset.u;const add=!fav.has(u);add?fav.add(u):fav.delete(u);toast(add?'Sauvegardée dans « Mes offres », sur cet appareil.':'Retirée de « Mes offres ».');try{localStorage.setItem('dara-fav',JSON.stringify([...fav]))}catch{}
+document.addEventListener('click',e=>{const b=e.target.closest('.fav');if(!b)return;const u=b.dataset.u;const add=!fav.has(u);if(add)track('sauvegarde',J.find(j=>j.u===u));add?fav.add(u):fav.delete(u);toast(add?'Sauvegardée dans « Mes offres », sur cet appareil.':'Retirée de « Mes offres ».');try{localStorage.setItem('dara-fav',JSON.stringify([...fav]))}catch{}
  for(const x of document.querySelectorAll('.fav'))x.setAttribute('aria-pressed',fav.has(x.dataset.u));if(mine)draw();else $('nm').textContent=J.filter(j=>fav.has(j.u)).length});
 $('tog').onclick=()=>{const o=$('fil').classList.toggle('on');$('tog').setAttribute('aria-expanded',o)};
 $('reset').onclick=()=>{zone='';mine=false;for(const i of['q','metier','niveau','langue'])$(i).value='';go()};
