@@ -24881,6 +24881,42 @@
 },
 "manque": 0,
 "depuis": "2026-12-23"
+},
+"dangote.com|1380961057": {
+"source": "Dangote",
+"r": {
+"t": "Terminal Liaison Officer",
+"e": "Dangote",
+"v": "Lagos",
+"c": [
+"ng"
+],
+"f": "Projets et expertise",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Terminal-Liaison-Officer-DIL/1380961057/",
+"i": 1,
+"g": "e"
+},
+"manque": 0,
+"depuis": "2026-12-23"
+},
+"msh.wd503.myworkdayjobs.com|/external/job/cameroon-yaounde/senior-data-analyst_r5158": {
+"source": "Management Sciences for Health",
+"r": {
+"t": "Senior Data Analyst",
+"e": "Management Sciences for Health",
+"v": "Yaoundé",
+"c": [
+"cm"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-11-08",
+"u": "https://msh.wd503.myworkdayjobs.com/External/job/Cameroon-Yaounde/Senior-Data-Analyst_R5158"
+},
+"manque": 0,
+"depuis": "2026-12-23"
 }
 },
 "sources": {
@@ -24925,7 +24961,7 @@
 "gel": 0
 },
 "CMA CGM": {
-"nb": 925,
+"nb": 926,
 "echecs": 0,
 "gel": 0
 },
@@ -24945,7 +24981,7 @@
 "gel": 0
 },
 "Accor": {
-"nb": 5351,
+"nb": 5352,
 "echecs": 0,
 "gel": 0
 },
@@ -24970,7 +25006,7 @@
 "gel": 0
 },
 "SGS": {
-"nb": 3231,
+"nb": 3233,
 "echecs": 0,
 "gel": 0
 },
@@ -24995,7 +25031,7 @@
 "gel": 0
 },
 "AGL": {
-"nb": 627,
+"nb": 626,
 "echecs": 0,
 "gel": 0
 },
@@ -25125,7 +25161,7 @@
 "gel": 0
 },
 "TotalEnergies": {
-"nb": 1163,
+"nb": 1164,
 "echecs": 0,
 "gel": 0
 },
@@ -25295,7 +25331,7 @@
 "gel": 0
 },
 "WSP": {
-"nb": 4428,
+"nb": 4433,
 "echecs": 0,
 "gel": 0
 },
@@ -25310,7 +25346,7 @@
 "gel": 0
 },
 "Hilton": {
-"nb": 4311,
+"nb": 4308,
 "echecs": 0,
 "gel": 0
 },
@@ -25325,7 +25361,7 @@
 "gel": 0
 },
 "Honeywell": {
-"nb": 1209,
+"nb": 1208,
 "echecs": 0,
 "gel": 0
 },
@@ -25396,37 +25432,37 @@
 },
 "Coca-Cola": {
 "nb": 0,
-"echecs": 1,
+"echecs": 2,
 "gel": 0
 },
 "Visa": {
 "nb": 0,
-"echecs": 1,
+"echecs": 2,
 "gel": 0
 },
 "GE Vernova": {
 "nb": 0,
-"echecs": 1,
+"echecs": 2,
 "gel": 0
 },
 "Fondation Gates": {
 "nb": 0,
-"echecs": 1,
+"echecs": 2,
 "gel": 0
 },
 "FHI 360": {
 "nb": 0,
-"echecs": 1,
+"echecs": 2,
 "gel": 0
 },
 "PATH": {
 "nb": 0,
-"echecs": 1,
+"echecs": 2,
 "gel": 0
 },
 "Abbott": {
 "nb": 0,
-"echecs": 1,
+"echecs": 2,
 "gel": 0
 },
 "Management Sciences for Health": {
@@ -25436,9 +25472,9 @@
 },
 "Procter & Gamble": {
 "nb": 0,
-"echecs": 1,
+"echecs": 2,
 "gel": 0
 }
 },
-"total": 626
+"total": 627
 }
