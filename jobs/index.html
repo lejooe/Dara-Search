@@ -125,20 +125,19 @@ h2.big{font-size:clamp(28px,3.4vw,40px);font-weight:300;line-height:1.12;letter-
 .rec{background:var(--brun);color:#fff;padding-block:clamp(40px,6vw,72px)}.rec h2.big{color:#fff}
 .offers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,44px);margin-top:32px}
 .offers div{border-top:1px solid rgba(255,255,255,.3);padding-top:18px}.offers h3{font-size:19px;font-weight:600}.offers p{color:rgba(255,255,255,.78);margin-top:6px}
-.rec .mail{display:inline-block;margin-top:34px;font-size:clamp(19px,2.6vw,28px);font-weight:300;overflow-wrap:anywhere}
-#opt{background:none;border:0;padding:0;font-size:14px;text-decoration:underline}
+.offers .btn{margin-top:20px;background:#fff;color:var(--brun)}.offers .btn:hover{background:var(--sable)}
+footer .w{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px 24px}footer img{display:block;opacity:.8}footer a{text-decoration:none}footer a:hover{color:#fff}@media(max-width:480px){footer .w{gap:8px;font-size:12px;flex-wrap:nowrap;white-space:nowrap}footer img{width:50px;height:auto}}
 footer{background:var(--brun2);color:rgba(255,255,255,.65);font-size:14px;padding-block:26px}
 @media(max-width:760px){.offers{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="rec" id="recruter"><div class="w">
  <h2 class="big">Vous recrutez en Afrique ?</h2>
  <div class="offers">
-  <div><h3>Offre relayée</h3><p>Envoyez-nous le lien. Si le poste est qualifié et ouvert à la diaspora, nous le publions gratuitement.</p></div>
-  <div><h3>Mandat Dara Search</h3><p>Pour vos postes stratégiques, nous cherchons, évaluons et vous présentons les candidats.</p></div>
+  <div><h3>Publier une offre</h3><p>Envoyez-nous le lien de votre annonce. Si le poste correspond à notre sélection, nous la publions gratuitement.</p><a class="btn" data-t="entreprise-offre" href="mailto:recruitment@dara-advisory.com?subject=Offre%20%C3%A0%20publier%20sur%20Dara%20Jobs">Envoyer une offre</a></div>
+  <div><h3>Nous confier un recrutement</h3><p>Pour vos postes stratégiques, nous cherchons, évaluons et vous présentons les candidats.</p><a class="btn" data-t="entreprise-mandat" href="mailto:recruitment@dara-advisory.com?subject=Recrutement%20%C3%A0%20confier%20%C3%A0%20Dara%20Search">Parler à Dara Search</a></div>
  </div>
- <a class="mail" href="mailto:recruitment@dara-advisory.com">recruitment@dara-advisory.com</a>
 </div></section>
-<footer><div class="w">© 2026 Dara Search SAS. <a href="https://www.dara-advisory.com/#mentions">Mentions légales</a>. Les candidatures se font sur le site de chaque employeur. Le niveau est parfois déduit de l'intitulé du poste. Les logos appartiennent à leurs propriétaires. Nous comptons les visites sans cookies, avec Umami. <button id="opt">Ne pas me compter</button></div></footer>
+<footer><div class="w"><img src="/assets/logo-dara.svg" alt="Dara" width="62" height="16"><span>© 2026 Dara Search SAS</span><a href="/#mentions">Mentions légales</a></div></footer>
 
 <script>
 {
@@ -208,7 +207,7 @@ $('pays').onchange=e=>{zone=e.target.value;go()};
 $('q').oninput=go;for(const i of['metier','niveau','langue','tri'])$(i).onchange=go;
 $('find').onsubmit=e=>{e.preventDefault();if($('offres').hidden){location.hash='offres'}$('offres').scrollIntoView({behavior:'smooth'})};
 $('wa').firstChild.onclick=()=>track('liste-whatsapp');
-$('opt').onclick=()=>{try{localStorage.setItem('umami.disabled','1');toast('Vos visites ne seront plus comptées sur cet appareil.')}catch{}};
+document.querySelectorAll('.offers .btn').forEach(a=>a.onclick=()=>track(a.dataset.t));
 $('mine').onclick=()=>{const l=!$('offres').hidden;mine=l?!mine:true;if(!l)location.hash='offres';go();$('offres').scrollIntoView({behavior:'smooth'})};
 let tm;const toast=m=>{$('toast').textContent=m;$('toast').hidden=false;clearTimeout(tm);tm=setTimeout(()=>$('toast').hidden=true,4500)};
 document.addEventListener('click',e=>{const b=e.target.closest('.fav');if(!b)return;const u=b.dataset.u;const add=!fav.has(u);if(add)track('sauvegarde',J.find(j=>j.u===u));add?fav.add(u):fav.delete(u);toast(add?'Sauvegardée dans « Mes offres », sur cet appareil.':'Retirée de « Mes offres ».');try{localStorage.setItem('dara-fav',JSON.stringify([...fav]))}catch{}
