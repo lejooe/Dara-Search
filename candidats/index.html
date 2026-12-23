@@ -101,6 +101,7 @@ main{padding-block:clamp(28px,4vw,48px)}
 #fiche dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 28px;background:#fff;border-radius:14px;padding:24px;margin:26px 0}#fiche dt{font-size:14px;color:var(--gris)}#fiche dd{margin:2px 0 0;font-weight:600;display:flex;flex-wrap:wrap;gap:6px;align-items:center}
 .act{display:flex;flex-wrap:wrap;gap:10px}.act .o{background:#fff;color:var(--brun);border:1px solid #d5c8b9}.act .o:hover{border-color:var(--cuivre)}#fiche h2{font-size:20px;font-weight:600;margin:44px 0 12px}
 @media(max-width:640px){#tog{display:inline-flex}#fil{display:none;margin-top:12px}#fil.on{display:block}.bar{margin-top:14px}main{padding-top:20px}.hero p{font-size:16px;margin-top:12px}.hero h1{padding-top:4px}.top{height:68px}.find{margin-top:20px;padding-bottom:28px}.find input,.find .btn{height:50px}}
+@media(max-width:640px){.quick{display:grid;grid-template-rows:auto auto;grid-auto-flow:column;grid-auto-columns:max-content;overflow-x:auto;margin-inline:-20px;padding:3px 20px;scrollbar-width:none}.quick::-webkit-scrollbar{display:none}.quick .chip{white-space:nowrap}}
 @media(max-width:480px){#fiche dl{gap:14px;padding:18px}.act .btn{flex:1 1 100%}}
 .more{display:flex;justify-content:center;margin-top:18px}
 .none{background:#fff;border-radius:14px;padding:36px 22px;text-align:center}
@@ -112,7 +113,7 @@ main{padding-block:clamp(28px,4vw,48px)}
  <div id="fil">
  <div class="quick" id="quick" role="group" aria-label="Pays"></div>
  <div class="sel">
-  <label>Pays<select id="pays"><option value="">Tous les pays</option></select></label>
+  <label>Autre pays<select id="pays"><option value="">Choisir un pays</option></select></label>
   <label>Métier<select id="metier"><option value="">Tous les métiers</option></select></label>
   <label>Niveau<select id="niveau"><option value="">Tous les niveaux</option></select></label>
   <button class="chip" id="langue" type="button" aria-pressed="false">Français demandé <i></i></button>
@@ -261,7 +262,7 @@ function draw(){
  $('wa').hidden=!(mine&&r.length);
  if(mine&&r.length)$('wa').firstChild.href='https://wa.me/?text='+encodeURIComponent('Ma liste Dara Jobs\n\n'+r.slice(0,20).map(j=>`${j.t}, ${j.e} (${place(j)})${j.l?`, avant le ${nice(j.l)}`:''}\n${HOME}#${j.id}`).join('\n\n')+(r.length>20?`\n\net ${r.length-20} autres sur ${HOME}`:''));
  for(const b of $('quick').children)b.setAttribute('aria-pressed',b.dataset.z===zone);
- $('pays').value=zone;save();empty(R.m==='proche'||R.m==='rien'?0:1,R.f);
+ $('pays').value=[...$('pays').options].some(o=>o.value===zone)?zone:'';save();empty(R.m==='proche'||R.m==='rien'?0:1,R.f);
 }
 function note(R,q,c){const e=$('note'),fl=zone||$('metier').value||$('niveau').value||fr;let t='';
  if(q&&!mine){const b=`« ${esc(q)} »`;
@@ -331,10 +332,11 @@ const go=()=>{n=20;draw()};
 Promise.all([fetch('/jobs/jobs.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('/jobs/employeurs.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({}))]).then(([d,em])=>{for(const[k,x]of Object.entries(em)){if(x.p)E[k]=x.p;if(x.l)LG[k]=x.l}
  const ids={};J=d.filter(j=>!j.l||day(j.l)>=TODAY).map(j=>({...j,id:(b=>{ids[b]=(ids[b]||0)+1;return ids[b]>1?b+'-'+ids[b]:b})('offre-'+norm(j.t+' '+j.e).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,70)),lv:level(j),w:norm(E[j.e]||''),tt:new Set(toks(j.t).map(st)),k:norm([j.t,j.e,j.v,j.f,NV[level(j)],...j.c.map(c=>P[c])].join(' ')).replace(/’/g,"'")}));
  const by=z=>J.filter(j=>inZone(j,z)).length;
- $('quick').innerHTML=[['','Tous'],['fr','Afrique francophone'],['ci',P.ci],['sn',P.sn]].map(([z,t])=>`<button class="chip" data-z="${z}">${z.length===2&&z!=='fr'?flag(z):''}${t} <i>${by(z)}</i></button>`).join('');
+ // Un bouton par pays de plus de 10 offres, du plus fourni au moins fourni ; les autres vont dans la liste « Autre pays »
+ const big=Object.keys(P).filter(c=>by(c)>10).sort((a,b)=>by(b)-by(a)||P[a].localeCompare(P[b],'fr'));
+ $('quick').innerHTML=[['','Tous'],['fr','Afrique francophone'],...big.map(c=>[c,P[c]])].map(([z,t])=>`<button class="chip" data-z="${z}">${z.length===2&&z!=='fr'?flag(z):''}${t} <i>${by(z)}</i></button>`).join('');
  const add=(i,t,v)=>{const o=new Option(t,v);o.dataset.t=t;$(i).add(o)};
- add('pays','Afrique francophone','fr');
- for(const c of Object.keys(P).filter(by).sort((a,b)=>P[a].localeCompare(P[b],'fr')))add('pays',P[c],c);
+ for(const c of Object.keys(P).filter(c=>by(c)&&!big.includes(c)).sort((a,b)=>P[a].localeCompare(P[b],'fr')))add('pays',P[c],c);
  for(const l in NV)add('niveau',NV[l],l);
  for(const f of [...new Set(J.map(j=>j.f))].sort((a,b)=>a.localeCompare(b,'fr')))add('metier',f,f);
  if(seen){const c=J.filter(fresh).length;if(c){$('since').hidden=false;$('since').textContent=`${c} nouvelle${c>1?'s':''} offre${c>1?'s':''} depuis votre dernière visite`}}
