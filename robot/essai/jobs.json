@@ -331,6 +331,58 @@
 "g": "f"
 },
 {
+"t": "Agent Liquidity Regional Lead",
+"e": "Wave",
+"v": "Kinshasa",
+"c": [
+"cd"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://www.wave.com/en/careers/job/6291496004/",
+"g": "e"
+},
+{
+"t": "Agent Operations Lead.",
+"e": "Wave",
+"v": "Kinshasa",
+"c": [
+"cd"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://www.wave.com/en/careers/job/6291422004/",
+"g": "f"
+},
+{
+"t": "Agent Operations Regional Lead",
+"e": "Wave",
+"v": "Kinshasa",
+"c": [
+"cd"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://www.wave.com/en/careers/job/6201584004/",
+"g": "f"
+},
+{
+"t": "Agent Operations Regional Lead",
+"e": "Wave",
+"v": "Conakry",
+"c": [
+"gn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://www.wave.com/en/careers/job/6275400004/",
+"g": "f"
+},
+{
 "t": "Cash Operations Officer",
 "e": "Wave",
 "v": "Kinshasa",
@@ -503,6 +555,19 @@
 "g": "f"
 },
 {
+"t": "Digital Marketing Coordinator",
+"e": "Wave",
+"v": "Niamey",
+"c": [
+"ne"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://www.wave.com/en/careers/job/6297798004/",
+"g": "f"
+},
+{
 "t": "Senior Marketing Manager",
 "e": "Wave",
 "v": "Dakar",
@@ -529,71 +594,6 @@
 "g": "f"
 },
 {
-"t": "Merchant Opening Lead",
-"e": "Wave",
-"v": "Bamako",
-"c": [
-"ml"
-],
-"f": "Commercial et marketing",
-"n": "c",
-"d": "2026-12-23",
-"u": "https://www.wave.com/en/careers/job/6272393004/",
-"g": "f"
-},
-{
-"t": "Training Officer",
-"e": "Wave",
-"v": "Bamako",
-"c": [
-"ml"
-],
-"f": "Opérations et logistique",
-"n": "j",
-"d": "2026-12-23",
-"u": "https://www.wave.com/en/careers/job/6281775004/",
-"g": "f"
-},
-{
-"t": "Facilities Lead",
-"e": "Wave",
-"v": "Dakar",
-"c": [
-"sn"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-23",
-"u": "https://www.wave.com/en/careers/job/6113517004/",
-"g": "f"
-},
-{
-"t": "HR and Facilities Lead",
-"e": "Wave",
-"v": "Ouagadougou",
-"c": [
-"bf"
-],
-"f": "Ressources humaines",
-"n": "c",
-"d": "2026-12-23",
-"u": "https://www.wave.com/en/careers/job/6228898004/",
-"g": "e"
-},
-{
-"t": "Payroll & Benefits Manager",
-"e": "Wave",
-"v": "Kinshasa",
-"c": [
-"cd"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-23",
-"u": "https://www.wave.com/en/careers/job/6261004004/",
-"g": "f"
-},
-{
 "t": "Finance Data Analyst Africa",
 "e": "Barry Callebaut",
 "v": "Abidjan",
@@ -604,6 +604,19 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://jobs.barry-callebaut.com/job/Abidjan-Finance-Data-Analyst-Africa-01-BP-1045/1424976300/",
+"g": "e"
+},
+{
+"t": "Traceability Coordinator Cameroon",
+"e": "Barry Callebaut",
+"v": "Douala",
+"c": [
+"cm"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://jobs.barry-callebaut.com/job/Douala-Traceability-Coordinator-Cameroon-BP-570/1458282700/",
 "g": "e"
 },
 {
@@ -621,6 +634,19 @@
 "g": "e"
 },
 {
+"t": "Assistant Chief Engineer",
+"e": "Accor",
+"v": "Sharm el Sheikh",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://jobs.smartrecruiters.com/accorhotel/744000168741260",
+"g": "e"
+},
+{
 "t": "Director of Rooms",
 "e": "Accor",
 "v": "New Alamien",
@@ -631,6 +657,53 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://jobs.smartrecruiters.com/accorhotel/744000168694261",
+"g": "e"
+},
+{
+"t": "Senior Backend Engineer II (.NET)",
+"e": "M-KOPA",
+"v": "",
+"c": [
+"ke",
+"za",
+"ng",
+"ug",
+"gh"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://jobs.ashbyhq.com/M-KOPA/d8fdd175-0396-40ca-80eb-eceace24ca96",
+"g": "e"
+},
+{
+"t": "Senior Backend Engineer III (.NET)",
+"e": "M-KOPA",
+"v": "",
+"c": [
+"ke",
+"za",
+"ng",
+"ug",
+"gh"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://jobs.ashbyhq.com/M-KOPA/8efb41e5-740a-4ae3-ac80-587eeb75896a",
+"g": "e"
+},
+{
+"t": "VP of Product",
+"e": "Ozow",
+"v": "Le Cap",
+"c": [
+"za"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://jobs.ashbyhq.com/ozow/96e6313b-ba84-45f0-a89c-a657dd3cabcb",
 "g": "e"
 },
 {
@@ -660,6 +733,19 @@
 "g": "f"
 },
 {
+"t": "Automation Manager",
+"e": "Dangote",
+"v": "",
+"c": [
+"ng"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://careers.dangote.com/job/Obajana-Plant-Automation-Manager-Obaj/827622102/",
+"g": "e"
+},
+{
 "t": "Area Sales Manager, Corporate",
 "e": "Dangote",
 "v": "Lagos",
@@ -670,6 +756,19 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://careers.dangote.com/job/Head-Office-Lagos-Area-Sales-Manager%2C-Corporate-Head/1362658757/",
+"g": "e"
+},
+{
+"t": "Senior Engineer - Electrical Maintenance",
+"e": "Dangote",
+"v": "",
+"c": [
+"ng"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://careers.dangote.com/job/Ibese-Plant-Senior-Engineer-Electrical-Maintenance-Ibes/1378386357/",
 "g": "e"
 },
 {
@@ -699,6 +798,19 @@
 "g": "e"
 },
 {
+"t": "Senior Instrumentation Engineer",
+"e": "Dangote",
+"v": "",
+"c": [
+"tz"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://careers.dangote.com/job/Mtwara-Plant-Tanzania-Senior-Instrumentation-Engineer-Mtwa/1380857557/",
+"g": "e"
+},
+{
 "t": "Regional Sales Manager, East Africa",
 "e": "Dangote",
 "v": "Lagos",
@@ -725,43 +837,30 @@
 "g": "e"
 },
 {
-"t": "Regional Sales Manager, AMER, Europe",
-"e": "Dangote",
-"v": "Lagos",
+"t": "Manager Sécurité des Réseaux Telco",
+"e": "Orange",
+"v": "Abidjan",
 "c": [
-"ng"
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656103EXTERNALFRFR/",
+"g": "f"
+},
+{
+"t": "Chef de Département Marketing Core Offers, Innovation et Contents",
+"e": "Orange",
+"v": "Antananarivo",
+"c": [
+"mg"
 ],
 "f": "Commercial et marketing",
 "n": "c",
 "d": "2026-12-23",
-"u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Regional-Sales-Manager%2C-AMER%2C-Europe-DIL/1380839257/",
-"g": "e"
-},
-{
-"t": "Area Manager , North Central (NC)",
-"e": "Dangote",
-"v": "Lagos",
-"c": [
-"ng"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-23",
-"u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Area-Manager-%2C-North-Central-%28NC%29-DIL/1380851557/",
-"g": "e"
-},
-{
-"t": "Area Manager , South West (SW)",
-"e": "Dangote",
-"v": "Lagos",
-"c": [
-"ng"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-23",
-"u": "https://careers.dangote.com/job/DIL-HQ-Lagos-Area-Manager-%2C-South-West-%28SW%29-DIL/1380849857/",
-"g": "e"
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202654992EXTERNALFRFR/",
+"g": "f"
 },
 {
 "t": "Responsable d'Unité d'Intervention Régionale",
@@ -790,32 +889,6 @@
 "g": "f"
 },
 {
-"t": "Contrôleur Interne Sénior",
-"e": "Orange",
-"v": "Antananarivo",
-"c": [
-"mg"
-],
-"f": "Finance et risque",
-"n": "c",
-"d": "2026-12-23",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656043EXTERNALFRFR/",
-"g": "f"
-},
-{
-"t": "Auditeur Sécurité",
-"e": "Orange",
-"v": "Antananarivo",
-"c": [
-"mg"
-],
-"f": "Finance et risque",
-"n": "j",
-"d": "2026-12-23",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202654106EXTERNALFRFR/",
-"g": "f"
-},
-{
 "t": "Lead Expert Sécurité Cloud & Data-IA",
 "e": "Orange",
 "v": "Abidjan",
@@ -826,32 +899,6 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656102EXTERNALFRFR/",
-"g": "f"
-},
-{
-"t": "Analyste Sécurité L2",
-"e": "Orange",
-"v": "Abidjan",
-"c": [
-"ci"
-],
-"f": "Données et produit",
-"n": "j",
-"d": "2026-12-23",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656347EXTERNALFRFR/",
-"g": "f"
-},
-{
-"t": "Manager Sécurité des Réseaux Telco",
-"e": "Orange",
-"v": "Abidjan",
-"c": [
-"ci"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-23",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656103EXTERNALFRFR/",
 "g": "f"
 },
 {
@@ -868,6 +915,45 @@
 "g": "f"
 },
 {
+"t": "Architecte sécurité",
+"e": "Orange",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656114EXTERNALFRFR/",
+"g": "f"
+},
+{
+"t": "Auditeur Sécurité",
+"e": "Orange",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202654106EXTERNALFRFR/",
+"g": "f"
+},
+{
+"t": "Chef de Département Core Offers",
+"e": "Orange",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202655921EXTERNALFRFR/",
+"g": "f"
+},
+{
 "t": "Support Specialist Applicatif",
 "e": "Orange",
 "v": "Abidjan",
@@ -881,30 +967,56 @@
 "g": "f"
 },
 {
-"t": "Security Manager",
+"t": "Chef de Service Maintenance Backbone/Fibre Optique",
 "e": "Orange",
-"v": "Pretoria",
+"v": "Antananarivo",
 "c": [
-"za"
+"mg"
 ],
-"f": "Opérations et logistique",
-"n": "c",
+"f": "Ingénierie et technique",
+"n": "j",
 "d": "2026-12-23",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBTMT7816728EXTERNALFRFR/",
-"g": "e"
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202655922EXTERNALFRFR/",
+"g": "f"
 },
 {
-"t": "Sr. Specialist, First Class Call Center",
+"t": "Contrôleur Interne Sénior",
 "e": "Orange",
-"v": "Le Caire",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656043EXTERNALFRFR/",
+"g": "f"
+},
+{
+"t": "Analyste Sécurité L2",
+"e": "Orange",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBCTS202656347EXTERNALFRFR/",
+"g": "f"
+},
+{
+"t": "Engineer Radio Capacity",
+"e": "Orange",
+"v": "",
 "c": [
 "eg"
 ],
-"f": "Opérations et logistique",
-"n": "j",
+"f": "Ingénierie et technique",
+"n": "c",
 "d": "2026-12-23",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBMNTL43WY3R5EXTERNALFRFR/",
-"g": "e"
+"u": "https://orange.jobs/fr/fr/job/OYVOCZGBMNTV6YXVX9REXTERNALFRFR/",
+"g": "f"
 },
 {
 "t": "deputy security manager",
@@ -917,6 +1029,18 @@
 "n": "c",
 "d": "2026-12-23",
 "u": "https://jobs.vinci.com/en/job/mozambique/deputy-security-manager/1440/38073946368"
+},
+{
+"t": "security coordinator",
+"e": "VINCI",
+"v": "",
+"c": [
+"mz"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://jobs.vinci.com/en/job/mozambique/security-coordinator/1440/38073946240"
 },
 {
 "t": "System Tests Manager",
@@ -938,23 +1062,49 @@
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
+"f": "Ingénierie et technique",
 "n": "j",
 "d": "2026-12-23",
 "u": "https://jobsearch.alstom.com/job/Abidjan-Responsable-Qualit%C3%A9-Site-%28Chantier%29-Activit%C3%A9s-SIG-&-COM-1/1410684133/",
 "g": "e"
 },
 {
-"t": "Rail Infrastructure Team Manager - WON",
-"e": "Alstom",
-"v": "Le Caire",
+"t": "Africa IND Manager",
+"e": "Bureau Veritas",
+"v": "João de Barros",
 "c": [
-"eg"
+"ao"
 ],
 "f": "Opérations et logistique",
 "n": "c",
 "d": "2026-12-23",
-"u": "https://jobsearch.alstom.com/job/Cairo-Rail-Infrastructure-Team-Manager-WON/1468919833/",
+"u": "https://careers.bureauveritas.com/job/Africa-IND-Manager/220743-en_GB/",
+"g": "e"
+},
+{
+"t": "AP Creditors Controller (x2) (Fixed Term Contract)",
+"e": "Vivo Energy",
+"v": "Le Cap",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://apply.workable.com/j/EC4C432E3A",
+"g": "e"
+},
+{
+"t": "Treasurer & Credit Controller",
+"e": "Vivo Energy",
+"v": "Maputo",
+"c": [
+"mz"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://apply.workable.com/j/6C8FE0A203",
 "g": "e"
 },
 {
@@ -983,6 +1133,20 @@
 "d": "2026-12-23",
 "u": "https://enkoeducation.applytojob.com/apply/Pe4GZwTxMw/Finance-Officer-FO",
 "l": "2027-01-17",
+"g": "f"
+},
+{
+"t": "Coordinateur·rice Primaire & Maternelle (Head of Primary & Early Years)",
+"e": "Enko Education",
+"v": "Ngaparou",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://enkoeducation.applytojob.com/apply/D0PNt1wvFZ/Coordinateurrice-Primaire-Maternelle-Head-Of-Primary-Early-Years",
+"l": "2027-03-21",
 "g": "f"
 },
 {
@@ -1264,8 +1428,464 @@
 "g": "f"
 },
 {
-"t": "Finance & Operations Manager",
+"t": "Commercial Operations Coordinator",
 "e": "CrossBoundary",
+"v": "Le Cap",
+"c": [
+"za"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://crossboundary.applytojob.com/apply/YCjhNZNG30/Commercial-Operations-Coordinator",
+"l": "2027-03-02",
+"g": "e"
+},
+{
+"t": "Group senior op mine engineer",
+"e": "Endeavour Mining",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://www.endeavourmining.com/careers/job-opportunities/group-senior-op-mine-engineer",
+"g": "e"
+},
+{
+"t": "Process operations coordinator",
+"e": "Endeavour Mining",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://www.endeavourmining.com/careers/job-opportunities/process-operations-coordinator",
+"g": "e"
+},
+{
+"t": "Underground ventilation engineer",
+"e": "Endeavour Mining",
+"v": "",
+"c": [
+"sn"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://www.endeavourmining.com/careers/job-opportunities/underground-ventilation-engineer",
+"g": "e"
+},
+{
+"t": "Underground mine planning engineer",
+"e": "Endeavour Mining",
+"v": "",
+"c": [
+"sn"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://www.endeavourmining.com/careers/job-opportunities/underground-mine-planning-engineer",
+"g": "e"
+},
+{
+"t": "Underground drill and blast engineer",
+"e": "Endeavour Mining",
+"v": "",
+"c": [
+"sn"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://www.endeavourmining.com/careers/job-opportunities/underground-drill-and-blast-engineer",
+"g": "e"
+},
+{
+"t": "Electrical and instrumentation coordinator",
+"e": "Endeavour Mining",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://www.endeavourmining.com/careers/job-opportunities/electrical-and-instrumentation-coordinator",
+"g": "f"
+},
+{
+"t": "SURINTENDANT MINE – LOAD & HAUL (Mine Superintendent)",
+"e": "Endeavour Mining",
+"v": "",
+"c": [
+"bf"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://www.endeavourmining.com/careers/job-opportunities/surintendant-mine-load-and-haul-mine-superintendent",
+"g": "f"
+},
+{
+"t": "Senior metallurgist",
+"e": "Endeavour Mining",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://www.endeavourmining.com/careers/job-opportunities/senior-metallurgist",
+"g": "f"
+},
+{
+"t": "Senior Data Analyst - Mining Technical Services",
+"e": "Endeavour Mining",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://www.endeavourmining.com/careers/job-opportunities/senior-data-analyst-mining-technical-services",
+"g": "e"
+},
+{
+"t": "Senior undergound drill and blast engineer",
+"e": "Endeavour Mining",
+"v": "",
+"c": [
+"sn"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://www.endeavourmining.com/careers/job-opportunities/senior-undergound-drill-and-blast-engineer",
+"g": "e"
+},
+{
+"t": "Financial Director - W/M",
+"e": "Eramet",
+"v": "Diogo",
+"c": [
+"sn"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://jobs.eramet.com/job/Diogo-Financial-Director-WM/1460982733/",
+"g": "f"
+},
+{
+"t": "Science Programme Support Associate",
+"e": "UNESCO",
+"v": "Addis-Abeba",
+"c": [
+"et"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://careers.unesco.org/job/Addis-Ababa-Science-Programme-Support-Associate/1380910857/",
+"g": "e"
+},
+{
+"t": "CDI - Finance Manager - Bilingual (Abidjan)",
+"e": "Pacific International Lines",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://careers.pilship.com/job/CDI-Finance-Manager-Bilingual-%28Abidjan%29/61243544/",
+"g": "f"
+},
+{
+"t": "(GH) Deputy Regional Finance Controller, WARO",
+"e": "Pacific International Lines",
+"v": "",
+"c": [
+"gh"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://careers.pilship.com/job/%28GH%29-Deputy-Regional-Finance-Controller%2C-WARO/62450244/",
+"g": "e"
+},
+{
+"t": "Head of Entity - PIL Logistics Uganda",
+"e": "Pacific International Lines",
+"v": "",
+"c": [
+"ug"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://careers.pilship.com/job/Head-of-Entity-PIL-Logistics-Uganda/61410644/",
+"g": "e"
+},
+{
+"t": "Head of Entity, Logistics (Tanzania)",
+"e": "Pacific International Lines",
+"v": "",
+"c": [
+"tz"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://careers.pilship.com/job/Head-of-Entity%2C-Logistics-%28Tanzania%29/50680744/",
+"g": "e"
+},
+{
+"t": "Country Safeguarding and PSHEA Manager",
+"e": "Plan International",
+"v": "",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://jobs.plan-international.org/job/Abuja-Country-Safeguarding-and-PSHEA-Manager/1461220033/",
+"g": "e"
+},
+{
+"t": "Community Program Coordinator",
+"e": "Plan International",
+"v": "",
+"c": [
+"tz"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://jobs.plan-international.org/job/Geita-Community-Program-Coordinator/1467217633/",
+"g": "e"
+},
+{
+"t": "Nutrition Officer",
+"e": "Plan International",
+"v": "",
+"c": [
+"et"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://jobs.plan-international.org/job/Zalanbesa-Nutrition-Officer/1468987133/",
+"g": "e"
+},
+{
+"t": "Project Coordinator",
+"e": "Plan International",
+"v": "",
+"c": [
+"et"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://jobs.plan-international.org/job/Borena%2C-Yabello-Project-Coordinator/1468495433/",
+"g": "e"
+},
+{
+"t": "Senior TSFP Technical Facilitator",
+"e": "Plan International",
+"v": "",
+"c": [
+"et"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://jobs.plan-international.org/job/Different-Woreda-Senior-TSFP-Technical-Facilitator/1467973933/",
+"g": "e"
+},
+{
+"t": "MEAL Specialist for HIBRET Project",
+"e": "Plan International",
+"v": "",
+"c": [
+"et"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://jobs.plan-international.org/job/Addis-Ababa-MEAL-Specialist-for-HIBRET-Project/1467980633/",
+"g": "e"
+},
+{
+"t": "Senior Manager, ITTS Advisory",
+"e": "EY",
+"v": "Lagos",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://careers.ey.com/ey/job/Lagos-Senior-Manager%2C-ITTS-Advisory/1377385533/",
+"g": "e"
+},
+{
+"t": "Manager, ITTS-Advisory",
+"e": "EY",
+"v": "Lagos",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://careers.ey.com/ey/job/Lagos-Manager%2C-ITTS-Advisory/1377384633/",
+"g": "e"
+},
+{
+"t": "Senior, FAAS",
+"e": "EY",
+"v": "Lagos",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://careers.ey.com/ey/job/Lagos-Senior%2C-FAAS/1454633133/",
+"g": "e"
+},
+{
+"t": "Financial Services Risk Management (Risk Consulting)- Senior",
+"e": "EY",
+"v": "Accra",
+"c": [
+"gh"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://careers.ey.com/ey/job/ACCRA-Financial-Services-Risk-Management-%28Risk-Consulting%29-Senior/1465836033/",
+"g": "e"
+},
+{
+"t": "Internal Audit & Controls (Risk Consulting)- Senior",
+"e": "EY",
+"v": "Accra",
+"c": [
+"gh"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://careers.ey.com/ey/job/ACCRA-Internal-Audit-&-Controls-%28Risk-Consulting%29-Senior/1465843533/",
+"g": "e"
+},
+{
+"t": "Tax Advisor - Indirect Taxes",
+"e": "EY",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://careers.ey.com/ey/job/Nairobi-Tax-Advisor-Indirect-Taxes-00100/1467084333/",
+"g": "e"
+},
+{
+"t": "Senior Tax Advisor - Indirect Taxes",
+"e": "EY",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://careers.ey.com/ey/job/Nairobi-Senior-Tax-Advisor-Indirect-Taxes-00100/1467096833/",
+"g": "e"
+},
+{
+"t": "Tax Manager-Rwanda",
+"e": "EY",
+"v": "Kigali",
+"c": [
+"rw"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://careers.ey.com/ey/job/Kigali-Tax-Manager-Rwanda/1465457333/",
+"g": "e"
+},
+{
+"t": "Tax Legal Associate - Kampala Uganda",
+"e": "EY",
+"v": "Kampala",
+"c": [
+"ug"
+],
+"f": "Juridique et conformité",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://careers.ey.com/ey/job/Kampala-Tax-Legal-Associate-Kampala-Uganda/1467567233/",
+"g": "e"
+},
+{
+"t": "Turnaround & Restructuring Strategy Manager/Senior Manager, Cairo",
+"e": "EY",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://careers.ey.com/ey/job/Cairo-Turnaround-&-Restructuring-Strategy-ManagerSenior-Manager%2C-Cairo/1435961133/",
+"g": "e"
+},
+{
+"t": "Sales and Service Advisor",
+"e": "Nedbank",
+"v": "Milnerton",
+"c": [
+"za"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://jobs.nedbank.co.za/job/Milnerton-Sales-and-Service-Advisor/1469046533/",
+"g": "e"
+},
+{
+"t": "Service Consultant Limpopo Mall",
+"e": "Nedbank",
+"v": "Polokwane",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://jobs.nedbank.co.za/job/Polokwane-Service-Consultant-Limpopo-Mall/1469035033/",
+"g": "e"
+},
+{
+"t": "Asset Management: Multi Management Investment Analyst (Cape Town)",
+"e": "Nedbank",
 "v": "Le Cap",
 "c": [
 "za"
@@ -1273,34 +1893,284 @@
 "f": "Finance et risque",
 "n": "c",
 "d": "2026-12-23",
-"u": "https://crossboundary.applytojob.com/apply/DmVLnkIGXq/Finance-Operations-Manager",
-"l": "2027-02-04",
+"u": "https://jobs.nedbank.co.za/job/Cape-Town-Asset-Management-Multi-Management-Investment-Analyst-%28Cape-Town%29/1469036233/",
 "g": "e"
 },
 {
-"t": "AP Creditors Controller (x2) (Fixed Term Contract)",
-"e": "Vivo Energy",
+"t": "Talent & Acquisition Specialist",
+"e": "Engie",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://jobs.engie.com/job/Talent-&amp;-Acquisition-Specialist/72163-en_US/",
+"g": "e"
+},
+{
+"t": "Market Analyst (SEM)",
+"e": "Engie",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://jobs.engie.com/job/Market-Analyst-%28SEM%29/75654-en_US/",
+"g": "e"
+},
+{
+"t": "Project Manager",
+"e": "Engie",
 "v": "Le Cap",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://jobs.engie.com/job/Project-Manager/74762-en_US/",
+"g": "e"
+},
+{
+"t": "Lead Engineer",
+"e": "Engie",
+"v": "Jubail",
+"c": [
+"ss"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://jobs.engie.com/job/Lead-Engineer/50537-en_US/",
+"g": "e"
+},
+{
+"t": "RE-ADVERTISEMENT: Risk & Compliance Analyst, Juba, South Sudan, P-2",
+"e": "UNFPA",
+"v": "Juba",
+"c": [
+"ss"
+],
+"f": "Juridique et conformité",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2003/job/38783",
+"l": "2027-01-13",
+"g": "e"
+},
+{
+"t": "Health Project Officer",
+"e": "Save the Children",
+"v": "",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17312",
+"g": "e"
+},
+{
+"t": "Health Senior Officer",
+"e": "Save the Children",
+"v": "",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17314",
+"g": "e"
+},
+{
+"t": "Medical Claims Coordinator",
+"e": "Save the Children",
+"v": "",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17882",
+"g": "e"
+},
+{
+"t": "Senior Medical Claims Officer",
+"e": "Save the Children",
+"v": "",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18019",
+"g": "e"
+},
+{
+"t": "Senior Technical Advisor - Pre-strip Trucks",
+"e": "Barrick",
+"v": "Kalumbila",
+"c": [
+"zm"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243698",
+"g": "e"
+},
+{
+"t": "Senior Technical Advisor - Pre-strip Shovels",
+"e": "Barrick",
+"v": "Kalumbila",
+"c": [
+"zm"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243699",
+"g": "e"
+},
+{
+"t": "Area Business Manager, Kilibo",
+"e": "Sun King",
+"v": "Benin Republic",
+"c": [
+"bj"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://sunking.pinpointhq.com/en/postings/78aeff67-2693-4d16-820f-b744abe904b3",
+"g": "e"
+},
+{
+"t": "Area Business Manager, Kouande",
+"e": "Sun King",
+"v": "Benin Republic",
+"c": [
+"bj"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://sunking.pinpointhq.com/en/postings/5712bad1-a68a-4911-a70b-8be60d6ca0a3",
+"g": "e"
+},
+{
+"t": "Area Business Manager, Tchatchou",
+"e": "Sun King",
+"v": "Benin Republic",
+"c": [
+"bj"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://sunking.pinpointhq.com/en/postings/a4f760d1-db8a-49fa-a393-1236bfb649ff",
+"g": "e"
+},
+{
+"t": "Regional Store Coordinator, Atlantique (Benin Republic)",
+"e": "Sun King",
+"v": "Benin Republic",
+"c": [
+"bj"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://sunking.pinpointhq.com/en/postings/fa28c9e4-46f6-47c3-a3d5-ff1ae073e8a7",
+"g": "e"
+},
+{
+"t": "Social Performance Specialist",
+"e": "Globeleq",
+"v": "",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://globeleq.pinpointhq.com/en/postings/8bb1b20e-89bb-4c32-b0f9-75e2c69ec907",
+"l": "2026-12-24",
+"g": "e"
+},
+{
+"t": "Financial Accountant",
+"e": "Globeleq",
+"v": "",
 "c": [
 "za"
 ],
 "f": "Finance et risque",
 "n": "j",
 "d": "2026-12-23",
-"u": "https://apply.workable.com/j/EC4C432E3A",
+"u": "https://globeleq.pinpointhq.com/en/postings/14fe5b42-15f1-478e-8614-b255f6b070c4",
+"l": "2027-01-10",
 "g": "e"
 },
 {
-"t": "Treasurer & Credit Controller",
-"e": "Vivo Energy",
-"v": "Maputo",
+"t": "Asset Finance Manager- Logbook and Asset Financing",
+"e": "Umba",
+"v": "Nairobi",
 "c": [
-"mz"
+"ke"
 ],
 "f": "Finance et risque",
 "n": "c",
 "d": "2026-12-23",
-"u": "https://apply.workable.com/j/6C8FE0A203",
+"u": "https://umba.applytojob.com/apply/lCnlNfLfLw/Asset-Finance-Manager-Logbook-And-Asset-Financing",
+"g": "e"
+},
+{
+"t": "Deposit Mobilization Relationship Manager",
+"e": "Umba",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://umba.applytojob.com/apply/fjqYR7YOHh/Deposit-Mobilization-Relationship-Manager",
+"g": "e"
+},
+{
+"t": "Head of Payments",
+"e": "Umba",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://umba.applytojob.com/apply/bbcNm6kKCR/Head-Of-Payments",
+"l": "2027-03-07",
+"g": "e"
+},
+{
+"t": "Senior Backend Engineer (AI-Native)- Remote",
+"e": "Umba",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-23",
+"u": "https://umba.applytojob.com/apply/2xd8XbYRID/Senior-Backend-Engineer-AINative-Remote",
 "g": "e"
 },
 {
@@ -1373,16 +2243,16 @@
 "g": "e"
 },
 {
-"t": "Parts Manager",
-"e": "CFAO",
-"v": "",
+"t": "Inspection center coordinator",
+"e": "SGS",
+"v": "Sandton",
 "c": [
 "za"
 ],
 "f": "Opérations et logistique",
-"n": "c",
+"n": "j",
 "d": "2026-12-22",
-"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-parts-manager-m-f_4480.aspx",
+"u": "https://jobs.smartrecruiters.com/sgs/744000168491039",
 "g": "e"
 },
 {
@@ -1397,45 +2267,6 @@
 "d": "2026-12-22",
 "u": "https://jobs.vinci.com/en/job/kampala/responsable-qhse-regional-f-h/1440/47999924416",
 "g": "f"
-},
-{
-"t": "AMECA Future Track - Quality Engineering Graduate",
-"e": "Alstom",
-"v": "Le Caire",
-"c": [
-"eg"
-],
-"f": "Opérations et logistique",
-"n": "j",
-"d": "2026-12-22",
-"u": "https://jobsearch.alstom.com/job/Cairo-AMECA-Future-Track-Quality-Engineering-Graduate/1468832833/",
-"g": "e"
-},
-{
-"t": "AMECA Future Track - PMO Engineering Graduate",
-"e": "Alstom",
-"v": "Le Caire",
-"c": [
-"eg"
-],
-"f": "Opérations et logistique",
-"n": "j",
-"d": "2026-12-22",
-"u": "https://jobsearch.alstom.com/job/Cairo-AMECA-Future-Track-PMO-Engineering-Graduate/1468833033/",
-"g": "e"
-},
-{
-"t": "AMECA Future Track - Operations Control Center Engineering Graduate",
-"e": "Alstom",
-"v": "Le Caire",
-"c": [
-"eg"
-],
-"f": "Opérations et logistique",
-"n": "j",
-"d": "2026-12-22",
-"u": "https://jobsearch.alstom.com/job/Cairo-AMECA-Future-Track-Operations-Control-Center-Engineering-Graduate/1468832433/",
-"g": "e"
 },
 {
 "t": "Specialist - Branded Retail Channel",
@@ -1524,6 +2355,177 @@
 "u": "https://ekhw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396"
 },
 {
+"t": "Political affairs officer, p3",
+"e": "ONU",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://careers.un.org/jobSearchDescription/290887?language=en",
+"l": "2026-12-29",
+"g": "f"
+},
+{
+"t": "Associate Humanitarian Affairs Officer, P2",
+"e": "ONU",
+"v": "Addis-Abeba",
+"c": [
+"et"
+],
+"f": "Ressources humaines",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://careers.un.org/jobSearchDescription/290831?language=en",
+"l": "2027-01-21",
+"g": "f"
+},
+{
+"t": "Le/la responsable de la protection des personnes et de l'inclusion(ré-ouverture)",
+"e": "Médecins Sans Frontières (Abidjan)",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-22",
+"u": "https://medecinssansfrontiereswaca.recruitee.com/o/lela-responsable-de-la-protection-des-personnes-et-de-linclusionre-ouverture",
+"l": "2027-01-15",
+"g": "f"
+},
+{
+"t": "Directeur adjoint de la chaîne d'approvisionnement",
+"e": "B2Gold",
+"v": "Bamako",
+"c": [
+"ml"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-22",
+"u": "https://careers.b2gold.com/job/Bamako-Directeur-adjoint-de-la-cha%C3%AEne-d&apos;approvisionnement/609203317/",
+"g": "f"
+},
+{
+"t": "Géologue principal de la Mine souterraine",
+"e": "B2Gold",
+"v": "Bamako",
+"c": [
+"ml"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-22",
+"u": "https://careers.b2gold.com/job/Bamako-G%C3%A9ologue-principal-de-la-Mine-souterraine/609203417/",
+"g": "f"
+},
+{
+"t": "Recoveries and Collections Specialist",
+"e": "Nedbank",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://jobs.nedbank.co.za/job/Johannesburg-Recoveries-and-Collections-Specialist/1468480333/",
+"g": "e"
+},
+{
+"t": "Service Consultant - Bothaville",
+"e": "Nedbank",
+"v": "Welkom",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://jobs.nedbank.co.za/job/Welkom-Service-Consultant-Bothaville/1468626933/",
+"g": "e"
+},
+{
+"t": "Field Manager CAR Kaga Bandoro",
+"e": "Norwegian Refugee Council",
+"v": "Kaga Bandoro",
+"c": [
+"cf"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-22",
+"u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22272",
+"g": "f"
+},
+{
+"t": "Protection From Violence Project Manager CAR Bouar",
+"e": "Norwegian Refugee Council",
+"v": "Bouar",
+"c": [
+"cf"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-22",
+"u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22316",
+"g": "f"
+},
+{
+"t": "Senior Program Controls Specialist",
+"e": "Honeywell",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-22",
+"u": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163938",
+"g": "e"
+},
+{
+"t": "Program Specialist II",
+"e": "Honeywell",
+"v": "",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/164013",
+"g": "e"
+},
+{
+"t": "Coordinateur Sûreté",
+"e": "AXIAN Group",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6082?c=axian-group"
+},
+{
+"t": "Coordinateur administratif",
+"e": "AXIAN Group",
+"v": "",
+"c": [
+"mg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6079?c=axian-group",
+"g": "f"
+},
+{
 "t": "Head, Realty Services Unit",
 "e": "Ecobank",
 "v": "",
@@ -1576,6 +2578,19 @@
 "g": "e"
 },
 {
+"t": "Reliability Engineer",
+"e": "AGL",
+"v": "Kribi",
+"c": [
+"cm"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-reliability-engineer-h-f_10802.aspx",
+"g": "f"
+},
+{
 "t": "Operational Key Account Manager",
 "e": "DHL",
 "v": "Port-Gentil",
@@ -1587,6 +2602,19 @@
 "d": "2026-12-21",
 "u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV393457ENGLOBALEXTERNAL/",
 "g": "f"
+},
+{
+"t": "CFO DGF Angola",
+"e": "DHL",
+"v": "Luanda",
+"c": [
+"ao"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV398131ENGLOBALEXTERNAL/",
+"g": "e"
 },
 {
 "t": "Contrôleur qualité équipement dépôt",
@@ -1628,6 +2656,392 @@
 "g": "f"
 },
 {
+"t": "Assistant Finance Manager",
+"e": "Solevo",
+"v": "Germiston",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://solevo-1695109387.teamtailor.com/jobs/8917159-assistant-finance-manager",
+"g": "e"
+},
+{
+"t": "Chargé(e) d’applications métier (Sage X3) - Sandiara",
+"e": "Laiterie Du Berger SA",
+"v": "Thiès",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://sociumjob.com/jobs/charge(e)-d'applications-metier-(sage-x3)-sandiara-laiterie-du-berger-sa-1797841496474",
+"l": "2027-01-31",
+"g": "f"
+},
+{
+"t": "VIE – Ingénieur Méthodes – République du Congo",
+"e": "TotalEnergies",
+"v": "",
+"c": [
+"cg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/VIE-Ing-nieur-M-thodes-H-F-R-publique-du-Congo/88494",
+"g": "f"
+},
+{
+"t": "Ingenieur lubrifiants",
+"e": "TotalEnergies",
+"v": "",
+"c": [
+"cd"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/INGENIEUR-LUBRIFIANTS-H-F/86657",
+"g": "f"
+},
+{
+"t": "Senior disarmament, demobilization and reintegration officer, p5",
+"e": "ONU",
+"v": "Kinshasa",
+"c": [
+"cd"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://careers.un.org/jobSearchDescription/290845?language=en",
+"l": "2026-12-28",
+"g": "f"
+},
+{
+"t": "Internal Control Associate",
+"e": "Cauridor",
+"v": "",
+"c": [
+"sn",
+"gn",
+"sl"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://www.cauridor.com/job/internal-control-associate/",
+"g": "e"
+},
+{
+"t": "FP&A Director",
+"e": "Cauridor",
+"v": "",
+"c": [
+"sn"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://www.cauridor.com/job/fpa-director-senegal/",
+"g": "f"
+},
+{
+"t": "Senior Merchant & Partner Growth Associate (B2B BDO)",
+"e": "Cauridor",
+"v": "",
+"c": [
+"gn"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://www.cauridor.com/job/senior-merchant-partner-growth-associate/",
+"g": "f"
+},
+{
+"t": "Ingénieur de Production – SUCRIVOIRE",
+"e": "SIFCA",
+"v": "Zuénoula au centre-ouest",
+"c": [
+"ci"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://groupesifca.com/recrutement/ingenieur-de-production-sucrivoire-2/",
+"l": "2026-12-29",
+"g": "f"
+},
+{
+"t": "Chargé.e de Communication Junior",
+"e": "Investisseurs & Partenaires",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://www.ietp.com/fr/a-propos/recrutement/charge-e-de-communication-junior/",
+"g": "f"
+},
+{
+"t": "Consultant/Cabinet international pour la réalisation de l'état des lieux du contrat entre Etat-ESCOM",
+"e": "Expertise France",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://expertise-france.gestmax.fr/16975/1/consultant-cabinet-international-pour-la-realisation-de-l-etat-des-lieux-du-contrat-entre-etat-escom/fr_FR",
+"l": "2027-01-20",
+"g": "f"
+},
+{
+"t": "Cybersecurity Key Expert - SDBA West Africa",
+"e": "Expertise France",
+"v": "",
+"c": [
+"ng"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://expertise-france.gestmax.fr/16968/1/cybersecurity-key-expert-sdba-west-africa-h-f/fr_FR",
+"l": "2027-01-20",
+"g": "e"
+},
+{
+"t": "Project Manager - SDBA West Africa",
+"e": "Expertise France",
+"v": "",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://expertise-france.gestmax.fr/16967/1/project-manager-sdba-west-africa-h-f/fr_FR",
+"l": "2027-01-20",
+"g": "f"
+},
+{
+"t": "Coordinateur-trice supply- pool d’urgence",
+"e": "Médecins Sans Frontières (Abidjan)",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://medecinssansfrontiereswaca.recruitee.com/o/coordinateur-trice-supply-pool-durgence",
+"g": "f"
+},
+{
+"t": "Responsable des activites de sante mentale- pool d’urgence",
+"e": "Médecins Sans Frontières (Abidjan)",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://medecinssansfrontiereswaca.recruitee.com/o/responsable-des-activites-de-sante-mentale-pool-durgence",
+"l": "2027-01-11",
+"g": "f"
+},
+{
+"t": "Responsable de la pharmacie projet",
+"e": "Médecins Sans Frontières (Abidjan)",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://medecinssansfrontiereswaca.recruitee.com/o/responsable-de-la-pharmacie-projet",
+"l": "2027-01-11",
+"g": "f"
+},
+{
+"t": "Assistant Finance Manager",
+"e": "Olam Agri",
+"v": "Ng",
+"c": [
+"ng"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://careers.olamagri.com/job/Assistant-Finance-Manager/58792144/",
+"g": "e"
+},
+{
+"t": "Client Advisor",
+"e": "Nedbank",
+"v": "Worcester",
+"c": [
+"za"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://jobs.nedbank.co.za/job/Worcester-Client-Advisor/1468315533/",
+"g": "e"
+},
+{
+"t": "Relationship Banker: SBS",
+"e": "Nedbank",
+"v": "Vryburg",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://jobs.nedbank.co.za/job/Vryburg-Relationship-Banker-SBS/1468067933/",
+"g": "e"
+},
+{
+"t": "HR & Administration Manager Cameroon&CAR",
+"e": "Norwegian Refugee Council",
+"v": "Yaoundé",
+"c": [
+"cm"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22271",
+"g": "f"
+},
+{
+"t": "Risk and Compliance Coordinator CAR Bouar",
+"e": "Norwegian Refugee Council",
+"v": "Bouar",
+"c": [
+"cf"
+],
+"f": "Juridique et conformité",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22348",
+"g": "f"
+},
+{
+"t": "Procurement Technical Officer Mozambique Pemba",
+"e": "Norwegian Refugee Council",
+"v": "Pemba",
+"c": [
+"mz"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22338",
+"g": "e"
+},
+{
+"t": "Finance Coordinator Kenya Nairobi",
+"e": "Norwegian Refugee Council",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22349",
+"g": "e"
+},
+{
+"t": "Head of New Business Development -SCI Malawi-Zimbabwe Cluster",
+"e": "Save the Children",
+"v": "",
+"c": [
+"mw"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17705"
+},
+{
+"t": "Pharmaceutical and Medical Products Manager, Niger",
+"e": "Catholic Relief Services",
+"v": "",
+"c": [
+"ne"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003221",
+"g": "f"
+},
+{
+"t": "Project Officer - CORE Group Partners Project - Turkana, Kenya",
+"e": "Catholic Relief Services",
+"v": "Turkana",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003198",
+"g": "e"
+},
+{
+"t": "Lead Process Engineer - Tanzania",
+"e": "Barrick",
+"v": "Tarime",
+"c": [
+"tz"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243697",
+"g": "e"
+},
+{
+"t": "Systems Engineer I",
+"e": "Honeywell",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/164061",
+"g": "e"
+},
+{
+"t": "Environmental Associate",
+"e": "Genser Energy",
+"v": "Chirano",
+"c": [
+"gh"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://genserenergy.bamboohr.com/careers/225",
+"g": "e"
+},
+{
 "t": "Marketing Manager",
 "e": "Ozow",
 "v": "Le Cap",
@@ -1665,6 +3079,97 @@
 "d": "2026-12-20",
 "u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-responsable-metier-printing_4082.aspx",
 "g": "f"
+},
+{
+"t": "Country Director, DR Congo",
+"e": "Norwegian Refugee Council",
+"v": "Kinshasa",
+"c": [
+"cd"
+],
+"f": "Direction générale",
+"n": "c",
+"d": "2026-12-20",
+"u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/21586",
+"g": "e"
+},
+{
+"t": "Sales Manager (Based in Cairo)",
+"e": "Hilton",
+"v": "Alexandria",
+"c": [
+"eg"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-20",
+"u": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/229751",
+"g": "e"
+},
+{
+"t": "Corporate Sales Manager",
+"e": "Hilton",
+"v": "",
+"c": [
+"eg"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-20",
+"u": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236055",
+"g": "e"
+},
+{
+"t": "Shift Engineer",
+"e": "Hilton",
+"v": "",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-20",
+"u": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236056",
+"g": "e"
+},
+{
+"t": "Group, Conference, and Events Sales Coordinator",
+"e": "Hilton",
+"v": "Alexandria",
+"c": [
+"eg"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-12-20",
+"u": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236060",
+"g": "e"
+},
+{
+"t": "Quality Health and Safety Stream Manager",
+"e": "Nokia",
+"v": "",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-20",
+"u": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41981",
+"g": "e"
+},
+{
+"t": "Maintenance Manager",
+"e": "ofi",
+"v": "Lagos",
+"c": [
+"ng"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-19",
+"u": "https://careers.ofi.com/job/Lagos-Maintenance-Manager/1460170300/",
+"g": "e"
 },
 {
 "t": "General Manager - Fairmont Mount Kenya Safari Club",
@@ -1719,6 +3224,109 @@
 "g": "f"
 },
 {
+"t": "System Interface Engineer",
+"e": "Alstom",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-19",
+"u": "https://jobsearch.alstom.com/job/Abidjan-System-Interface-Engineer/1459218733/",
+"g": "f"
+},
+{
+"t": "Manager: Master & Reference Data Management",
+"e": "Nedbank",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-19",
+"u": "https://jobs.nedbank.co.za/job/Johannesburg-Manager-Master-&-Reference-Data-Management/1418818133/",
+"g": "e"
+},
+{
+"t": "Asset Management: Senior Learning and Development Manager (Cape Town)",
+"e": "Nedbank",
+"v": "Le Cap",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-19",
+"u": "https://jobs.nedbank.co.za/job/Cape-Town-Asset-Management-Senior-Learning-and-Development-Manager-%28Cape-Town%29/1455107233/",
+"g": "e"
+},
+{
+"t": "Heavy Mobile Equipment Manager - Ultra Class",
+"e": "Barrick",
+"v": "Kalumbila",
+"c": [
+"zm"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-19",
+"u": "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243679",
+"g": "e"
+},
+{
+"t": "Human Resources Manager",
+"e": "Hilton",
+"v": "",
+"c": [
+"ng"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-12-19",
+"u": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236041",
+"g": "e"
+},
+{
+"t": "Commercial Manager",
+"e": "Hilton",
+"v": "",
+"c": [
+"ng"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-19",
+"u": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236043",
+"g": "e"
+},
+{
+"t": "Chief Engineer",
+"e": "Hilton",
+"v": "",
+"c": [
+"ng"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-19",
+"u": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236044",
+"g": "e"
+},
+{
+"t": "Data Engineer",
+"e": "AXIAN Group",
+"v": "",
+"c": [
+"mg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6076?c=axian-group"
+},
+{
 "t": "Responsable de l’Analyse et du Pilotage de Portefeuille",
 "e": "Ecobank",
 "v": "",
@@ -1745,6 +3353,19 @@
 "g": "e"
 },
 {
+"t": "Communication Designer – Extension",
+"e": "One Acre Fund",
+"v": "Kigali",
+"c": [
+"rw"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8500141",
+"g": "e"
+},
+{
 "t": "Director, Aviation Regulatory Affairs, Africa",
 "e": "Zipline",
 "v": "",
@@ -1762,6 +3383,19 @@
 "g": "e"
 },
 {
+"t": "AI and Technical Support Manager, Merchant Experience",
+"e": "Ozow",
+"v": "Le Cap",
+"c": [
+"za"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://jobs.ashbyhq.com/ozow/51331b37-ab32-438c-b69b-433b2993c35f",
+"g": "e"
+},
+{
 "t": "Responsable IA",
 "e": "AGL",
 "v": "",
@@ -1772,6 +3406,19 @@
 "n": "c",
 "d": "2026-12-18",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-ia_10797.aspx",
+"g": "f"
+},
+{
+"t": "Chef de projet déploiement data & IA",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-chef-de-projet-deploiement-data-ia_10794.aspx",
 "g": "f"
 },
 {
@@ -1892,6 +3539,45 @@
 "g": "e"
 },
 {
+"t": "VIE - Ingénieur essais et mise en service Telecom/IT - Projet Abidjan",
+"e": "Alstom",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://jobsearch.alstom.com/job/Abidjan-VIE-Ing%C3%A9nieur-essais-et-mise-en-service-TelecomIT-Projet-Abidjan-%28mf%29/1442506433/",
+"g": "f"
+},
+{
+"t": "Engineer - Benchmark and Measurement",
+"e": "MTN",
+"v": "Lagos",
+"c": [
+"ng"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8032",
+"g": "e"
+},
+{
+"t": "Coordinator - Scrum Master",
+"e": "MTN",
+"v": "Lagos",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8050",
+"g": "e"
+},
+{
 "t": "Project Manager",
 "e": "PUR",
 "v": "Abidjan",
@@ -1903,6 +3589,376 @@
 "d": "2026-12-18",
 "u": "https://pur.recruitee.com/o/project-manager-2027",
 "g": "f"
+},
+{
+"t": "Field coordinator",
+"e": "PUR",
+"v": "Man",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://pur.recruitee.com/o/field-coordinator-4",
+"g": "f"
+},
+{
+"t": "Offre Ingénieur Travaux / URGENT",
+"e": "TotalEnergies",
+"v": "",
+"c": [
+"cm"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Offre-Ing-nieur-Travaux-H-F-Urgent/88323",
+"g": "f"
+},
+{
+"t": "Accounts Receivable Controller",
+"e": "TotalEnergies",
+"v": "Afrique du Sud",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Accounts-Receivable-Controller/88283",
+"g": "e"
+},
+{
+"t": "Industrial Area Project Contract Engineer",
+"e": "TotalEnergies",
+"v": "Ouganda",
+"c": [
+"ug"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Industrial-Area-Project-Contract-Engineer/88243",
+"g": "e"
+},
+{
+"t": "Head of DW Methods & Digital",
+"e": "TotalEnergies",
+"v": "Ouganda",
+"c": [
+"ug"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Head-of-DW-Methods-Digital/88241",
+"g": "e"
+},
+{
+"t": "Senior Integrated Operations Planner",
+"e": "TotalEnergies",
+"v": "Ouganda",
+"c": [
+"ug"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Senior-Integrated-Operations-Planner/88240",
+"g": "e"
+},
+{
+"t": "Budget & Reporting Analyst",
+"e": "TotalEnergies",
+"v": "Ouganda",
+"c": [
+"ug"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Budget-Reporting-Analyst/88101",
+"g": "e"
+},
+{
+"t": "Innovation & Digital Lead",
+"e": "TotalEnergies",
+"v": "Afrique du Sud",
+"c": [
+"za"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Innovation-Digital-Lead/86363",
+"g": "e"
+},
+{
+"t": "Information systems officer, p3",
+"e": "ONU",
+"v": "Kinshasa",
+"c": [
+"cd"
+],
+"f": "Ressources humaines",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://careers.un.org/jobSearchDescription/288163?language=en",
+"l": "2027-01-17",
+"g": "f"
+},
+{
+"t": "INFORMATION SYSTEMS OFFICER (Temporary Job Opening), P3",
+"e": "ONU",
+"v": "Lusaka",
+"c": [
+"zm"
+],
+"f": "Ressources humaines",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://careers.un.org/jobSearchDescription/290716?language=en",
+"l": "2026-12-25",
+"g": "f"
+},
+{
+"t": "Ingénieur Process Margarine – SANIA",
+"e": "SIFCA",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://groupesifca.com/recrutement/ingenieur-process-margarine-sania/",
+"l": "2026-12-31",
+"g": "f"
+},
+{
+"t": "Evaluateur 4 - Expert.e en Environnement, Evaluation MAPS module Achats Publics Durables, Sénégal (",
+"e": "Expertise France",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://expertise-france.gestmax.fr/16958/1/evaluateur-4-expert-e-en-environnement-evaluation-maps-module-achats-publics-durables-senegal/fr_FR",
+"l": "2027-01-17",
+"g": "f"
+},
+{
+"t": "Evaluateur 3 - Expert.e en Marchés Publics, Evaluation MAPS module Achats Publics Durables, Sénégal",
+"e": "Expertise France",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://expertise-france.gestmax.fr/16956/1/evaluateur-3-expert-e-en-marches-publics-evaluation-maps-module-achats-publics-durables-senegal/fr_FR",
+"l": "2027-01-17",
+"g": "f"
+},
+{
+"t": "Expert.e en finance durable et accompagnement institutionnel régional - WASOP SBE",
+"e": "Expertise France",
+"v": "",
+"c": [
+"tg"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://expertise-france.gestmax.fr/16955/1/expert-e-en-finance-durable-et-accompagnement-institutionnel-regional-wasop-sbe-h-f/fr_FR",
+"l": "2027-01-17",
+"g": "f"
+},
+{
+"t": "Evaluateur 2 - Expert.e en Achats Publics Durables, Evaluation MAPS module APD, Sénégal",
+"e": "Expertise France",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://expertise-france.gestmax.fr/16948/1/evaluateur-2-expert-e-en-achats-publics-durables-evaluation-maps-module-apd-senegal-h-f/fr_FR",
+"l": "2027-01-17",
+"g": "f"
+},
+{
+"t": "Chargé.e de subventions Bilingue projet (AEYA)",
+"e": "Expertise France",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://expertise-france.gestmax.fr/16943/1/charge-e-de-subventions-bilingue-projet-aeya-h-f/fr_FR",
+"l": "2027-01-17",
+"g": "f"
+},
+{
+"t": "Sales Support Manager : SME",
+"e": "Nedbank",
+"v": "Nelspruit",
+"c": [
+"za"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://jobs.nedbank.co.za/job/Nelspruit-Sales-Support-Manager-SME/1467559333/",
+"g": "e"
+},
+{
+"t": "Ingénieur(e) Asocié(e) en génie civil",
+"e": "PNUD",
+"v": "Kisangani",
+"c": [
+"cd"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38704"
+},
+{
+"t": "Investigation Specialist (Investigator - Sexual misconduct)-[Open to all applicants]",
+"e": "PNUD",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38185"
+},
+{
+"t": "UN Women JPO - Programme Analyst - Peace and Security, Humanitarian Action",
+"e": "PNUD",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Ressources humaines",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38700"
+},
+{
+"t": "L&D Superintendent - Administrative Services & Technology",
+"e": "Barrick",
+"v": "Kalumbila",
+"c": [
+"zm"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243361",
+"g": "e"
+},
+{
+"t": "Superintendent - Operational Readiness",
+"e": "Barrick",
+"v": "Kalumbila",
+"c": [
+"zm"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243633",
+"g": "e"
+},
+{
+"t": "Coordinator - Dumps",
+"e": "Barrick",
+"v": "Kalumbila",
+"c": [
+"zm"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243634",
+"g": "e"
+},
+{
+"t": "Specialist – Education (Citizens of the Future Programme) -Fixed Term Contract",
+"e": "Safaricom",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://egjd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1599",
+"g": "e"
+},
+{
+"t": "Accounting Associate (Accounts Payable)",
+"e": "Genser Energy",
+"v": "Takoradi",
+"c": [
+"gh"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-18",
+"u": "https://genserenergy.bamboohr.com/careers/223",
+"g": "e"
+},
+{
+"t": "Monitoring, Evaluation, Learning and Knowledge Management (MEL/KM) Specialist",
+"e": "Management Sciences for Health",
+"v": "Kampala",
+"c": [
+"ug"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://msh.wd503.myworkdayjobs.com/External/job/Uganda-Kampala/Monitoring--Evaluation--Learning-and-Knowledge-Management--MEL-KM--Specialist_R5368",
+"g": "e"
+},
+{
+"t": "Accountant",
+"e": "Management Sciences for Health",
+"v": "Kampala",
+"c": [
+"ug"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://msh.wd503.myworkdayjobs.com/External/job/Uganda-Kampala/Accountant_R5366",
+"g": "e"
+},
+{
+"t": "Senior Procurement Specialist",
+"e": "Management Sciences for Health",
+"v": "Abuja",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Senior-Procurement-Specialist_R5367",
+"l": "2026-12-25",
+"g": "e"
 },
 {
 "t": "CASA Manager",
@@ -1970,6 +4026,32 @@
 "g": "f"
 },
 {
+"t": "Assistant Manager, Quality Assurance \"Co-Man\"",
+"e": "Nestlé",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://jobdetails.nestle.com/job/Cairo-Assistant-Manager%2C-Quality-Assurance-Co-Man/1452490733/",
+"g": "e"
+},
+{
+"t": "Chief Engineer",
+"e": "Accor",
+"v": "Kigali",
+"c": [
+"rw"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://jobs.smartrecruiters.com/accorhotel/744000167703340",
+"g": "e"
+},
+{
 "t": "Senior People Partner – Product & Functions",
 "e": "M-KOPA",
 "v": "",
@@ -1996,58 +4078,6 @@
 "g": "e"
 },
 {
-"t": "Sr Security Consultant",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588804EXTERNALFRFR/",
-"g": "e"
-},
-{
-"t": "Security Analyst & Auditor",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Finance et risque",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM589627EXTERNALFRFR/",
-"g": "e"
-},
-{
-"t": "Senior Security & Compliance Presales Consultant",
-"e": "Orange",
-"v": "Heliopolis",
-"c": [
-"eg"
-],
-"f": "Juridique et conformité",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://orange.jobs/fr/fr/job/OYVOCZGBICM588792EXTERNALFRFR/",
-"g": "e"
-},
-{
-"t": "National Customer Manager",
-"e": "DHL",
-"v": "Johannesburg",
-"c": [
-"za"
-],
-"f": "Commercial et marketing",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV354980ENGLOBALEXTERNAL/",
-"g": "e"
-},
-{
 "t": "Manager - Technology Operations",
 "e": "MTN",
 "v": "",
@@ -2071,19 +4101,6 @@
 "n": "c",
 "d": "2026-12-17",
 "u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7265",
-"g": "e"
-},
-{
-"t": "Senior Manager - Public Policy and Research",
-"e": "MTN",
-"v": "Roodepoort",
-"c": [
-"za"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-17",
-"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7510",
 "g": "e"
 },
 {
@@ -2124,6 +4141,176 @@
 "d": "2026-12-17",
 "u": "https://apply.workable.com/j/30049F628F",
 "g": "f"
+},
+{
+"t": "Chargé.e de Finance pour l'Afrque Centrale, basé.e à Bangui ou Dakar (Candidats Externes)",
+"e": "IMPACT Initiatives",
+"v": "",
+"c": [
+"cf",
+"sn"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://impactinitiatives.teamtailor.com/jobs/8905923-charge-e-de-finance-pour-l-afrque-centrale-base-e-a-bangui-ou-dakar-candidats-externes",
+"g": "f"
+},
+{
+"t": "Chargé.e de Finance pour l'Afrque Centrale, basé.e à Bangui ou Dakar (Candidats Internes)",
+"e": "IMPACT Initiatives",
+"v": "",
+"c": [
+"cf",
+"sn"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://impactinitiatives.teamtailor.com/jobs/8905866-charge-e-de-finance-pour-l-afrque-centrale-base-e-a-bangui-ou-dakar-candidats-internes",
+"g": "f"
+},
+{
+"t": "Broodstock Manager",
+"e": "Olam Agri",
+"v": "Ng",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://careers.olamagri.com/job/Broodstock-Manager/61655244/",
+"g": "e"
+},
+{
+"t": "Procurement Officer - Indirect",
+"e": "Yara",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://jobs.yara.com/job/Johannesburg-Procurement-Officer-Indirect/1467123133/",
+"g": "e"
+},
+{
+"t": "Recruitment Associate [OPEN TO AFFECTED GSSC STAFF ONLY]",
+"e": "PNUD",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Ressources humaines",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38682"
+},
+{
+"t": "Consultant(e) expert(e) international(e) chargé(e) de monter un dossier d'appel d'offres (dao) pour la selection d'une firme de gestion des ressources humaines (recrutement, suivi des presences et paie)",
+"e": "UNFPA",
+"v": "Kinshasa",
+"c": [
+"cd"
+],
+"f": "Ressources humaines",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2003/job/38610",
+"l": "2026-12-23"
+},
+{
+"t": "Information, Counselling and Legal Assistance (ICLA) Project Manager Chad Iriba (national only)",
+"e": "Norwegian Refugee Council",
+"v": "Iriba",
+"c": [
+"td"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22298",
+"g": "f"
+},
+{
+"t": "Manager, Transformation Project Management – HR Data Quality",
+"e": "Save the Children",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18460",
+"g": "f"
+},
+{
+"t": "Head of Results and Resource Centre",
+"e": "Save the Children",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18465",
+"g": "f"
+},
+{
+"t": "International Supply Chain Senior Officer",
+"e": "Save the Children",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18478",
+"g": "e"
+},
+{
+"t": "Business Development Manager",
+"e": "Save the Children",
+"v": "South Sudan",
+"c": [
+"ss"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18486",
+"g": "e"
+},
+{
+"t": "Social Media and Marketing Co-ordinator",
+"e": "Hilton",
+"v": "",
+"c": [
+"za"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/230932",
+"g": "e"
+},
+{
+"t": "General Manager - Hilton Cairo Grand Nile",
+"e": "Hilton",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Direction générale",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235803",
+"g": "e"
 },
 {
 "t": "Sales Manager Fixed Broadband (Fibre & FWA)",
@@ -2190,6 +4377,18 @@
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6054?c=axian-group"
 },
 {
+"t": "Engineer BigData/FullStack",
+"e": "AXIAN Group",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-16",
+"u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6053?c=axian-group"
+},
+{
 "t": "Associate Manager, Sales (Minya On-site)",
 "e": "Nestlé",
 "v": "Le Caire",
@@ -2226,6 +4425,49 @@
 "n": "c",
 "d": "2026-12-16",
 "u": "https://job-boards.eu.greenhouse.io/jumia/jobs/5077838101",
+"g": "e"
+},
+{
+"t": "Ethiopia Regional Tree Field Operations Lead",
+"e": "One Acre Fund",
+"v": "Addis-Abeba",
+"c": [
+"et"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-16",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8492530",
+"g": "e"
+},
+{
+"t": "Marketing Coordinator",
+"e": "Accor",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-16",
+"u": "https://jobs.smartrecruiters.com/accorhotel/744000167359519",
+"g": "e"
+},
+{
+"t": "Lead Security Engineer",
+"e": "M-KOPA",
+"v": "",
+"c": [
+"ke",
+"za",
+"ng",
+"ug",
+"gh"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-16",
+"u": "https://jobs.ashbyhq.com/M-KOPA/b363ffb3-3635-461c-9bb0-e7ab663d15e2",
 "g": "e"
 },
 {
@@ -2388,7 +4630,7 @@
 "g": "e"
 },
 {
-"t": "YAFEN and Country Liaison Officer",
+"t": "REAP Provincial Coordinator (6 Positions)",
 "e": "IITA",
 "v": "Lusaka",
 "c": [
@@ -2397,8 +4639,151 @@
 "f": "Opérations et logistique",
 "n": "j",
 "d": "2026-12-16",
-"u": "https://apply.workable.com/j/0E2DF8B228",
+"u": "https://apply.workable.com/j/38DD715005",
 "g": "e"
+},
+{
+"t": "Senior Business Developer",
+"e": "Djamo",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-16",
+"u": "https://djamo.breezy.hr/p/baeb7eeec52c-senior-business-developer",
+"g": "f"
+},
+{
+"t": "Chef de departement innovation & communication",
+"e": "Petro Ivoire",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-16",
+"u": "https://sociumjob.com/jobs/chef-de-departement-communication-and-strategie-petro-ivoire-1760539405387",
+"l": "2026-12-31",
+"g": "f"
+},
+{
+"t": "Public information officer, p4",
+"e": "ONU",
+"v": "Libreville",
+"c": [
+"ga"
+],
+"f": "Ressources humaines",
+"n": "j",
+"d": "2026-12-16",
+"u": "https://careers.un.org/jobSearchDescription/289863?language=en",
+"l": "2026-12-29",
+"g": "f"
+},
+{
+"t": "Ingénieur(e) en Genie Civil",
+"e": "PNUD",
+"v": "Kinshasa",
+"c": [
+"cd"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-16",
+"u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38627"
+},
+{
+"t": "Project Manager - CBIT II [Open to all applicants]",
+"e": "PNUD",
+"v": "Addis-Abeba",
+"c": [
+"et"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-16",
+"u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38391"
+},
+{
+"t": "In-Country Grants Officer - Ghana",
+"e": "AGRA",
+"v": "",
+"c": [
+"gh"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-16",
+"u": "https://ekjd.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/83",
+"g": "e"
+},
+{
+"t": "Senior Purchasing Associate",
+"e": "Genser Energy",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-16",
+"u": "https://genserenergy.bamboohr.com/careers/221",
+"g": "f"
+},
+{
+"t": "Senior Management Information System (MIS) Associate",
+"e": "Genser Energy",
+"v": "Accra",
+"c": [
+"gh"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-12-16",
+"u": "https://genserenergy.bamboohr.com/careers/222",
+"g": "e"
+},
+{
+"t": "Finance and Operations Manager",
+"e": "Management Sciences for Health",
+"v": "Kampala",
+"c": [
+"ug"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-16",
+"u": "https://msh.wd503.myworkdayjobs.com/External/job/Uganda-Kampala/Finance-and-Operations-Manager_R5365",
+"g": "e"
+},
+{
+"t": "Operations Manager",
+"e": "Management Sciences for Health",
+"v": "Abuja",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-16",
+"u": "https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Operations-Manager_R5364",
+"l": "2026-12-25",
+"g": "e"
+},
+{
+"t": "Site Central Quality Specialist",
+"e": "Procter & Gamble",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-16",
+"u": "https://pg.wd5.myworkdayjobs.com/1000/job/CAIRO-OCT-VI-PLANT/Site-Central-Quality-Specialist_R000164764"
 },
 {
 "t": "Financial Controller",
@@ -2451,6 +4836,19 @@
 "g": "f"
 },
 {
+"t": "Responsable Maintenance",
+"e": "ofi",
+"v": "Anyama",
+"c": [
+"ci"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-15",
+"u": "https://careers.ofi.com/job/Anyama-Responsable-Maintenance/1458682000/",
+"g": "e"
+},
+{
 "t": "Logistics Network & Operations Manager",
 "e": "Jumia",
 "v": "",
@@ -2464,55 +4862,43 @@
 "g": "e"
 },
 {
-"t": "Director of Marketing",
-"e": "Accor",
-"v": "Le Caire",
+"t": "Chief Information Security Officer, TeamApt Limited",
+"e": "Moniepoint",
+"v": "Lagos",
 "c": [
-"eg"
-],
-"f": "Commercial et marketing",
-"n": "c",
-"d": "2026-12-15",
-"u": "https://jobs.smartrecruiters.com/accorhotel/744000167115049",
-"g": "e"
-},
-{
-"t": "Director of P&C",
-"e": "Accor",
-"v": "Sharm",
-"c": [
-"eg"
+"ng"
 ],
 "f": "Ressources humaines",
 "n": "c",
 "d": "2026-12-15",
-"u": "https://jobs.smartrecruiters.com/accorhotel/744000167100097",
+"u": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4034390101",
 "g": "e"
 },
 {
-"t": "General Manager - Data and Insight",
-"e": "MTN",
-"v": "Roodepoort",
-"c": [
-"za"
-],
-"f": "Direction générale",
-"n": "c",
-"d": "2026-12-15",
-"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8046",
-"g": "e"
-},
-{
-"t": "Specialist - Regional Channel Employee Connect",
-"e": "MTN",
-"v": "Bloemfontein",
+"t": "Site Manager (Northern Cape - Kathu)",
+"e": "SGS",
+"v": "Kathu",
 "c": [
 "za"
 ],
 "f": "Opérations et logistique",
 "n": "j",
 "d": "2026-12-15",
-"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8051"
+"u": "https://jobs.smartrecruiters.com/sgs/744000167105449",
+"g": "e"
+},
+{
+"t": "Architect - System and Solution",
+"e": "MTN",
+"v": "Cotonou",
+"c": [
+"bj"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-15",
+"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8040",
+"g": "e"
 },
 {
 "t": "Chargé marketing et communication",
@@ -2525,6 +4911,19 @@
 "n": "j",
 "d": "2026-12-15",
 "u": "https://ekhw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/385"
+},
+{
+"t": "Planning Budgeting & Forecasting Manager",
+"e": "Vivo Energy",
+"v": "Le Cap",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-15",
+"u": "https://apply.workable.com/j/A322FC43CF",
+"g": "e"
 },
 {
 "t": "Credit Controller",
@@ -2540,16 +4939,137 @@
 "g": "e"
 },
 {
-"t": "Planning Budgeting & Forecasting Manager",
-"e": "Vivo Energy",
-"v": "Le Cap",
+"t": "Responsable Application Sage X3 ET Gestion des Projets Applicatifs",
+"e": "Auchan Sénégal",
+"v": "Dakar",
 "c": [
-"za"
+"sn"
 ],
 "f": "Opérations et logistique",
 "n": "c",
 "d": "2026-12-15",
-"u": "https://apply.workable.com/j/A322FC43CF",
+"u": "https://sociumjob.com/jobs/responsable-application-sage-x3-et-gestion-des-projets-applicatifs-auchan-senegal-1797338460493",
+"l": "2026-12-30",
+"g": "f"
+},
+{
+"t": "Chef de service recouvrement creances douteuses et litigieuses",
+"e": "BANQUE NATIONALE D'INVESTISSEMENT (BNI)",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-15",
+"u": "https://sociumjob.com/jobs/chef-de-service-recouvrement-des-creances-douteuses-et-litigieuses-(cdl)-banque-nationale-d'investissement-(bni)-1797264181226",
+"l": "2027-01-01",
+"g": "f"
+},
+{
+"t": "Analyste credit (direction de la clientele des particuliers et du reseau)",
+"e": "BANQUE NATIONALE D'INVESTISSEMENT (BNI)",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-15",
+"u": "https://sociumjob.com/jobs/analyste-credit-(direction-de-la-clientele-des-particuliers-et-du-reseau)-banque-nationale-d'investissement-(bni)-1797258997382",
+"l": "2027-01-01",
+"g": "f"
+},
+{
+"t": "Acheteur senior",
+"e": "BANQUE NATIONALE D'INVESTISSEMENT (BNI)",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-15",
+"u": "https://sociumjob.com/jobs/acheteur-senior-banque-nationale-d'investissement-(bni)-1797000779048",
+"l": "2027-01-01",
+"g": "f"
+},
+{
+"t": "Monitoring and Evaluation Officer CAR Kaga Bandoro",
+"e": "Norwegian Refugee Council",
+"v": "Kaga Bandoro",
+"c": [
+"cf"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-15",
+"u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22283",
+"g": "f"
+},
+{
+"t": "WASH Coordinator CAR Kaga Bandoro",
+"e": "Norwegian Refugee Council",
+"v": "Kaga Bandoro",
+"c": [
+"cf"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-15",
+"u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22285",
+"g": "f"
+},
+{
+"t": "Senior Lead, WCA Programme Operations",
+"e": "Save the Children",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-15",
+"u": "https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18418",
+"g": "f"
+},
+{
+"t": "Supply Chain Manager",
+"e": "Catholic Relief Services",
+"v": "Kinshasa",
+"c": [
+"cd"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-15",
+"u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003183",
+"g": "e"
+},
+{
+"t": "Senior Learning & Development Officer - Technology",
+"e": "Barrick",
+"v": "Shinyanga",
+"c": [
+"tz"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-15",
+"u": "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243613",
+"g": "e"
+},
+{
+"t": "Director of Engineering",
+"e": "Hilton",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-15",
+"u": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/235429",
 "g": "e"
 },
 {
@@ -2576,6 +5096,19 @@
 "d": "2026-12-14",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6032?c=axian-group",
 "l": "2027-05-14"
+},
+{
+"t": "Directeur Juridique et Secrétaire Général - Ecobank MALI",
+"e": "Ecobank",
+"v": "",
+"c": [
+"ml"
+],
+"f": "Juridique et conformité",
+"n": "c",
+"d": "2026-12-14",
+"u": "https://fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/1568",
+"g": "f"
 },
 {
 "t": "Economist",
@@ -2659,16 +5192,139 @@
 "g": "e"
 },
 {
-"t": "Account Manager - Account Manager",
-"e": "MTN",
-"v": "Bloemfontein",
+"t": "Logistics officer, p4",
+"e": "ONU",
+"v": "Goma",
 "c": [
-"za"
+"cd"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-14",
+"u": "https://careers.un.org/jobSearchDescription/290363?language=en",
+"l": "2026-12-29",
+"g": "f"
+},
+{
+"t": "Security coordination officer, p3",
+"e": "ONU",
+"v": "Goma",
+"c": [
+"cd"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-14",
+"u": "https://careers.un.org/jobSearchDescription/290341?language=en",
+"l": "2026-12-29",
+"g": "f"
+},
+{
+"t": "Regional Facilities Manager - Guinea or Francophone",
+"e": "Cauridor",
+"v": "",
+"c": [
+"gn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-14",
+"u": "https://www.cauridor.com/job/regional-facilities-manager-guinea-or-francophone/",
+"g": "f"
+},
+{
+"t": "Collections Team Lead - LB",
+"e": "Cauridor",
+"v": "Liberia onsite",
+"c": [
+"lr"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-14",
+"u": "https://www.cauridor.com/job/collections-team-lead-lb/",
+"g": "e"
+},
+{
+"t": "Senior Collections Associate - Liberia onsite",
+"e": "Cauridor",
+"v": "Liberia onsite",
+"c": [
+"lr"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-14",
+"u": "https://www.cauridor.com/job/senior-collections-associate-liberia-onsite/",
+"g": "e"
+},
+{
+"t": "Business Development Manager - Sierra Leone",
+"e": "Cauridor",
+"v": "",
+"c": [
+"ng",
+"sl"
 ],
 "f": "Commercial et marketing",
 "n": "c",
 "d": "2026-12-14",
-"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8043"
+"u": "https://www.cauridor.com/job/business-development-manager-sierra-leone/",
+"g": "e"
+},
+{
+"t": "Workshop Head",
+"e": "Olam Agri",
+"v": "Ci",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-14",
+"u": "https://careers.olamagri.com/job/Workshop-Head/62337544/",
+"g": "e"
+},
+{
+"t": "Consultant ( Analyse des politiques educatives)",
+"e": "UNESCO",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-14",
+"u": "https://careers.unesco.org/job/Dakar-Consultant-%28-Analyse-des-politiques-educatives%29/1380018857/",
+"g": "f"
+},
+{
+"t": "Senior Accountant II",
+"e": "Management Sciences for Health",
+"v": "Abuja",
+"c": [
+"ng"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-14",
+"u": "https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Senior-Accountant-II_R5301",
+"l": "2026-12-25",
+"g": "e"
+},
+{
+"t": "Finance Manager",
+"e": "Management Sciences for Health",
+"v": "Abuja",
+"c": [
+"ng"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-14",
+"u": "https://msh.wd503.myworkdayjobs.com/External/job/Nigeria-Abuja/Senior-Finance-Manager_R5335",
+"l": "2026-12-25",
+"g": "e"
 },
 {
 "t": "Regional Brand Manager - Commercial",
@@ -2695,6 +5351,19 @@
 "d": "2026-12-13",
 "u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-adjoint-au-responsable-comptable-h-f_4358.aspx",
 "g": "f"
+},
+{
+"t": "Non-Commodity Procurement Manager",
+"e": "Olam Agri",
+"v": "Ng",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-13",
+"u": "https://careers.olamagri.com/job/Non-Commodity-Procurement-Manager/58984844/",
+"g": "e"
 },
 {
 "t": "Comptable",
@@ -2780,6 +5449,45 @@
 "g": "e"
 },
 {
+"t": "Direction travaux maritimes & terrestres",
+"e": "AGL",
+"v": "",
+"c": [
+"gn"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-11",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-direction-travaux-maritimes-terrestres_8105.aspx",
+"g": "f"
+},
+{
+"t": "Chef de departement contrôle de gestion",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-11",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-chef-de-departement-controle-de-gestion-h-f_10750.aspx",
+"g": "f"
+},
+{
+"t": "T&C Planning Engineer",
+"e": "Alstom",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-11",
+"u": "https://jobsearch.alstom.com/job/Abidjan-T&C-Planning-Engineer/1386558433/",
+"g": "e"
+},
+{
 "t": "Chief Financial Officer - Uganda",
 "e": "Standard Chartered",
 "v": "Kampala",
@@ -2806,6 +5514,178 @@
 "g": "e"
 },
 {
+"t": "Responsable middle office",
+"e": "Societe Ivoirienne de Banque",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-11",
+"u": "https://sociumjob.com/jobs/responsable-middle-office-(hf)-societe-ivoirienne-de-banque-1793296128926",
+"l": "2026-12-25",
+"g": "f"
+},
+{
+"t": "Human rights officer, p3",
+"e": "ONU",
+"v": "Goma",
+"c": [
+"cd"
+],
+"f": "Ressources humaines",
+"n": "j",
+"d": "2026-12-11",
+"u": "https://careers.un.org/jobSearchDescription/290285?language=en",
+"l": "2026-12-26",
+"g": "f"
+},
+{
+"t": "Chef de service planification et déploiement ftth",
+"e": "Moov Africa",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-11",
+"u": "https://www.moov-africa.ci/carriere/chef-de-service-planification-et-deploiement-ftth/",
+"l": "2026-12-31",
+"g": "f"
+},
+{
+"t": "Technical Advisor I",
+"e": "Catholic Relief Services",
+"v": "",
+"c": [
+"gn"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-11",
+"u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003175",
+"g": "f"
+},
+{
+"t": "Deputy Chief of Party I",
+"e": "Catholic Relief Services",
+"v": "",
+"c": [
+"gn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-11",
+"u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003177",
+"g": "f"
+},
+{
+"t": "Project/Grant Accountant - (Field Only)",
+"e": "Catholic Relief Services",
+"v": "",
+"c": [
+"gn"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-11",
+"u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003178",
+"g": "e"
+},
+{
+"t": "Program Manager I",
+"e": "Catholic Relief Services",
+"v": "",
+"c": [
+"gn"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-11",
+"u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003179",
+"g": "f"
+},
+{
+"t": "Warehouse Manager - (Field Only)",
+"e": "Catholic Relief Services",
+"v": "",
+"c": [
+"gn"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-11",
+"u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003181",
+"g": "f"
+},
+{
+"t": "Project Officer",
+"e": "Catholic Relief Services",
+"v": "",
+"c": [
+"gn"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-11",
+"u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003182",
+"g": "f"
+},
+{
+"t": "Chief of Party I",
+"e": "Catholic Relief Services",
+"v": "",
+"c": [
+"gn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-11",
+"u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003165",
+"g": "f"
+},
+{
+"t": "M-Pesa Africa: Service Operations Manager",
+"e": "Safaricom",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-11",
+"u": "https://egjd.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/1654",
+"g": "e"
+},
+{
+"t": "Senior Account Manager",
+"e": "Honeywell",
+"v": "Lagos",
+"c": [
+"ng"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-11",
+"u": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163377",
+"g": "e"
+},
+{
+"t": "Intermediate Software Developer",
+"e": "Ria",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-11",
+"u": "https://jobs.ashbyhq.com/ria-money-transfer/809391b1-a829-407c-90f7-0b140e8ac789",
+"g": "e"
+},
+{
 "t": "Key Account Manager",
 "e": "AXIAN Group",
 "v": "",
@@ -2817,6 +5697,19 @@
 "d": "2026-12-10",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6030?c=axian-group",
 "l": "2027-02-28",
+"g": "f"
+},
+{
+"t": "Food Safety Coordinator",
+"e": "Nestlé",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-10",
+"u": "https://jobdetails.nestle.com/job/Abidjan-Food-Safety-Coordinator-9999/1465246033/",
 "g": "f"
 },
 {
@@ -2978,6 +5871,125 @@
 "g": "e"
 },
 {
+"t": "Learning & Development Coordinator",
+"e": "TotalEnergies",
+"v": "",
+"c": [
+"mz"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-10",
+"u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Learning-Development-Coordinator/87422",
+"g": "f"
+},
+{
+"t": "Information management officer, p3",
+"e": "ONU",
+"v": "Kinshasa",
+"c": [
+"cd"
+],
+"f": "Ressources humaines",
+"n": "j",
+"d": "2026-12-10",
+"u": "https://careers.un.org/jobSearchDescription/290186?language=en",
+"l": "2026-12-25",
+"g": "f"
+},
+{
+"t": "Responsable de Recherche pour la République Démocratique de Congo, basé.e à Goma (Candidats Externes)",
+"e": "IMPACT Initiatives",
+"v": "Goma",
+"c": [
+"cd"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-10",
+"u": "https://impactinitiatives.teamtailor.com/jobs/8869607-responsable-de-recherche-pour-la-republique-democratique-de-congo-base-e-a-goma-candidats-externes",
+"g": "f"
+},
+{
+"t": "Responsable de Recherche pour la République Démocratique de Congo, basé.e à Goma (Candidats Internes)",
+"e": "IMPACT Initiatives",
+"v": "Goma",
+"c": [
+"cd"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-10",
+"u": "https://impactinitiatives.teamtailor.com/jobs/8869594-responsable-de-recherche-pour-la-republique-democratique-de-congo-base-e-a-goma-candidats-internes",
+"g": "f"
+},
+{
+"t": "Intersectional Procurement Advisor - Abidjan",
+"e": "Médecins Sans Frontières",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-10",
+"u": "https://msf.recruitee.com/o/intersectional-procurement-advisor-abidjan-1",
+"l": "2026-12-27",
+"g": "f"
+},
+{
+"t": "Chargé(e) de Gestion Financière et RH (Contrat national)",
+"e": "Humanité & Inclusion",
+"v": "Baga Sola",
+"c": [
+"td"
+],
+"f": "Ressources humaines",
+"n": "j",
+"d": "2026-12-10",
+"u": "https://apply.workable.com/j/F31127D6D1",
+"g": "f"
+},
+{
+"t": "UNE/UN RESPONSABLE LOGISTIQUE - BAMAKO (Contrat national)",
+"e": "Humanité & Inclusion",
+"v": "Bamako",
+"c": [
+"ml"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-10",
+"u": "https://apply.workable.com/j/8F17910125",
+"g": "f"
+},
+{
+"t": "Project Liaison Officer",
+"e": "UNESCO",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-10",
+"u": "https://careers.unesco.org/job/Dakar-Project-Liaison-Officer/1379814157/",
+"g": "f"
+},
+{
+"t": "Advanced Project Engineer",
+"e": "Honeywell",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-10",
+"u": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/162771",
+"g": "e"
+},
+{
 "t": "People Engagement & Culture Lead",
 "e": "AXIAN Group",
 "v": "Antananarivo",
@@ -3083,6 +6095,19 @@
 "g": "f"
 },
 {
+"t": "Lead Ingénieur Essais Enclenchement - Projet Abidjan",
+"e": "Alstom",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-09",
+"u": "https://jobsearch.alstom.com/job/Abidjan-Lead-Ing%C3%A9nieur-Essais-Enclenchement-Projet-Abidjan-%28HF%29/1395535333/",
+"g": "f"
+},
+{
 "t": "Principal, Digital Channel Solutions",
 "e": "Standard Chartered",
 "v": "Johannesburg",
@@ -3096,7 +6121,34 @@
 "g": "e"
 },
 {
-"t": "Charge des operations commerciales toliara",
+"t": "Comptable Senior PNR",
+"e": "DigiPay Congo SA",
+"v": "Pointe-Noire",
+"c": [
+"cg"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-09",
+"u": "https://sociumjob.com/jobs/comptable-senior-pnr-digipay-congo-sa-1796919073707",
+"l": "2027-02-11",
+"g": "f"
+},
+{
+"t": "Quantification and Data Use Advisor",
+"e": "Management Sciences for Health",
+"v": "Kampala",
+"c": [
+"ug"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-12-09",
+"u": "https://msh.wd503.myworkdayjobs.com/External/job/Uganda-Kampala/Quantification-and-Data-Use-Advisor_R5357",
+"g": "e"
+},
+{
+"t": "Chargé des opérations commerciales toliara",
 "e": "AXIAN Group",
 "v": "",
 "c": [
@@ -3106,19 +6158,6 @@
 "n": "j",
 "d": "2026-12-08",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6019?c=axian-group"
-},
-{
-"t": "Sales Account Manager",
-"e": "Accor",
-"v": "Nairobi",
-"c": [
-"ke"
-],
-"f": "Commercial et marketing",
-"n": "j",
-"d": "2026-12-08",
-"u": "https://jobs.smartrecruiters.com/accorhotel/744000165994292",
-"g": "e"
 },
 {
 "t": "Senior Accountant",
@@ -3215,6 +6254,122 @@
 "g": "e"
 },
 {
+"t": "HSE Site Manager (FTC) - Sutherland and Matjiesfontein",
+"e": "TotalEnergies",
+"v": "Afrique du Sud",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-08",
+"u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/HSE-Site-Manager-FTC-Sutherland-and-Matjiesfontein/87338",
+"g": "e"
+},
+{
+"t": "Ingenieur roaming & interconnexion",
+"e": "Moov Africa",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-08",
+"u": "https://www.moov-africa.ci/carriere/ingenieur-roaming-interconnexion/",
+"g": "f"
+},
+{
+"t": "Ingenieur business intelligence",
+"e": "Moov Africa",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-08",
+"u": "https://www.moov-africa.ci/carriere/ingenieur-business-intelligence/",
+"g": "f"
+},
+{
+"t": "Consultant",
+"e": "UNESCO",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-08",
+"u": "https://careers.unesco.org/job/Dakar-Consultant/1366810157/",
+"g": "e"
+},
+{
+"t": "Consultant - Development of a Guide for the Planning of Curriculum Transformation",
+"e": "UNESCO",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-12-08",
+"u": "https://careers.unesco.org/job/Dakar-Consultant-Development-of-a-Guide-for-the-Planning-of-Curriculum-Transformation/1366810057/",
+"g": "f"
+},
+{
+"t": "Project Associate UNIPOD Madagascar",
+"e": "PNUD",
+"v": "Antananarivo",
+"c": [
+"mg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-08",
+"u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/37902"
+},
+{
+"t": "Senior Environmental Consultant",
+"e": "WSP",
+"v": "Midrand",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-08",
+"u": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/93878",
+"g": "f"
+},
+{
+"t": "Senior Finance Manager",
+"e": "Honeywell",
+"v": "Lagos",
+"c": [
+"ng"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-08",
+"u": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/163463",
+"g": "e"
+},
+{
+"t": "Quality Assurance Analyst",
+"e": "Ria",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-08",
+"u": "https://jobs.ashbyhq.com/ria-money-transfer/177eaa98-1313-45c2-8a7a-51102632a689",
+"g": "e"
+},
+{
 "t": "Conseiller client",
 "e": "AXIAN Group",
 "v": "",
@@ -3267,6 +6422,19 @@
 "g": "e"
 },
 {
+"t": "Lean Engineer",
+"e": "Lesaffre",
+"v": "An Nubariyah",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-07",
+"u": "https://jobs.smartrecruiters.com/lesaffre/744000165728339",
+"g": "e"
+},
+{
 "t": "O2C AR Accountant (Arabic Speaker)",
 "e": "SGS",
 "v": "Nairobi",
@@ -3278,6 +6446,32 @@
 "d": "2026-12-07",
 "u": "https://jobs.smartrecruiters.com/sgs/744000165704980",
 "g": "e"
+},
+{
+"t": "Ingénieur topographe",
+"e": "VINCI",
+"v": "Conakry",
+"c": [
+"gn"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-07",
+"u": "https://jobs.vinci.com/en/job/conakry/ingenieur-topographe-f-h/1440/47574299264",
+"g": "f"
+},
+{
+"t": "Ingénieur qualité SMI Chantier",
+"e": "VINCI",
+"v": "N'Djamena",
+"c": [
+"td"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-07",
+"u": "https://jobs.vinci.com/en/job/n-djamena/ingenieur-qualite-smi-chantier-f-h/1440/47574299008",
+"g": "f"
 },
 {
 "t": "Business Development Manager - Kampala",
@@ -3306,7 +6500,34 @@
 "g": "f"
 },
 {
-"t": "Charge d'operations ume",
+"t": "Responsable Gestionnaire Locatif",
+"e": "Koffi & Diabaté Group",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-07",
+"u": "https://sociumjob.com/jobs/responsable-gestionnaire-locatif-koffi-and-diabate-group-1796662116644",
+"l": "2027-01-31",
+"g": "f"
+},
+{
+"t": "Shift Leader",
+"e": "Yara",
+"v": "Al Mansurah",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-07",
+"u": "https://jobs.yara.com/job/Al-Mansurah-Shift-Leader/1415244733/",
+"g": "e"
+},
+{
+"t": "Chargé d'opérations ume",
 "e": "AXIAN Group",
 "v": "",
 "c": [
@@ -3357,6 +6578,32 @@
 "g": "e"
 },
 {
+"t": "Process Engineer (M/W) (V.I.E Contract)",
+"e": "Lesaffre",
+"v": "Gweru",
+"c": [
+"zw"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-04",
+"u": "https://jobs.smartrecruiters.com/lesaffre/744000165196710",
+"g": "e"
+},
+{
+"t": "Quality Assurance - Test Engineer",
+"e": "SGS",
+"v": "Maputo",
+"c": [
+"mz"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-04",
+"u": "https://jobs.smartrecruiters.com/sgs/744000165198869",
+"g": "e"
+},
+{
 "t": "Legal Counsel",
 "e": "Luno",
 "v": "",
@@ -3368,6 +6615,32 @@
 "d": "2026-12-04",
 "u": "https://job-boards.greenhouse.io/luno/jobs/8445397",
 "g": "e"
+},
+{
+"t": "Senior DevSecOps Engineer",
+"e": "Luno",
+"v": "Le Cap",
+"c": [
+"za"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-04",
+"u": "https://job-boards.greenhouse.io/luno/jobs/8446120",
+"g": "e"
+},
+{
+"t": "Chef de Service Paie & Administration du personnel",
+"e": "AGL",
+"v": "",
+"c": [
+"gn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-04",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-chef-de-service-paie-administration-du-personnel-h-f_10737.aspx",
+"g": "f"
 },
 {
 "t": "Manager Solutions Logistiques",
@@ -3409,6 +6682,45 @@
 "g": "f"
 },
 {
+"t": "Expert solution (solex)",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-04",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-expert-solution-solex-h-f_10732.aspx",
+"g": "f"
+},
+{
+"t": "Ingénieur Electricien",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-04",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-ingenieur-electricien-h-f_10664.aspx",
+"g": "f"
+},
+{
+"t": "Chef de Projet Batiment",
+"e": "AGL",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-04",
+"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-chef-de-projet-batiment-h-f_10517.aspx",
+"g": "f"
+},
+{
 "t": "Responsable Project Management",
 "e": "AGL",
 "v": "",
@@ -3428,11 +6740,63 @@
 "c": [
 "ci"
 ],
-"f": "Finance et risque",
+"f": "Ingénierie et technique",
 "n": "j",
 "d": "2026-12-04",
 "u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-controleur-etudes-et-travaux-h-f_9983.aspx",
 "g": "f"
+},
+{
+"t": "Research Officer - Needs Analysis Working Group for South Sudan, based in Juba (External Applicants)",
+"e": "IMPACT Initiatives",
+"v": "Juba",
+"c": [
+"ss"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-04",
+"u": "https://impactinitiatives.teamtailor.com/jobs/8843408-research-officer-needs-analysis-working-group-for-south-sudan-based-in-juba-external-applicants",
+"g": "e"
+},
+{
+"t": "Directeur-trice ONGI Forum - RDC",
+"e": "Humanité & Inclusion",
+"v": "Kinshasa",
+"c": [
+"cd"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-04",
+"u": "https://apply.workable.com/j/1A06163870",
+"g": "f"
+},
+{
+"t": "Principal Thermal Engineer (Gas-to-Power)",
+"e": "WSP",
+"v": "Midrand",
+"c": [
+"za"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-04",
+"u": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100555",
+"g": "e"
+},
+{
+"t": "NPO Engineer",
+"e": "Nokia",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-04",
+"u": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42276",
+"g": "e"
 },
 {
 "t": "Manager, Quality Management",
@@ -3487,95 +6851,17 @@
 "g": "e"
 },
 {
-"t": "Contrôleur de gestion",
-"e": "AGL",
-"v": "Abidjan",
+"t": "Technical Support Engineer",
+"e": "Ozow",
+"v": "Le Cap",
 "c": [
-"ci"
+"za"
 ],
-"f": "Finance et risque",
+"f": "Ingénierie et technique",
 "n": "j",
 "d": "2026-12-03",
-"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi--controleur-de-gestion-h-f_10730.aspx",
-"g": "f"
-},
-{
-"t": "Chargé pricing aérien",
-"e": "AGL",
-"v": "",
-"c": [
-"ci"
-],
-"f": "Opérations et logistique",
-"n": "j",
-"d": "2026-12-03",
-"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-pricing-aerien_10724.aspx",
-"g": "f"
-},
-{
-"t": "Responsable Service Clients",
-"e": "AGL",
-"v": "",
-"c": [
-"ga"
-],
-"f": "Commercial et marketing",
-"n": "c",
-"d": "2026-12-03",
-"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-service-clients-h-f_10722.aspx",
-"g": "f"
-},
-{
-"t": "Responsable change & développement des talents",
-"e": "AGL",
-"v": "",
-"c": [
-"ci"
-],
-"f": "Ressources humaines",
-"n": "c",
-"d": "2026-12-03",
-"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-change-developpement-des-talents_10709.aspx",
-"g": "f"
-},
-{
-"t": "Chargé(e) des opérations",
-"e": "AGL",
-"v": "",
-"c": [
-"ci"
-],
-"f": "Opérations et logistique",
-"n": "j",
-"d": "2026-12-03",
-"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-e-des-operations-_10691.aspx",
-"g": "f"
-},
-{
-"t": "Chargé(e) gestion des contrats",
-"e": "AGL",
-"v": "",
-"c": [
-"ci"
-],
-"f": "Opérations et logistique",
-"n": "j",
-"d": "2026-12-03",
-"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-charge-e-gestion-des-contrats_10569.aspx",
-"g": "f"
-},
-{
-"t": "Responsable développement offre PME",
-"e": "AGL",
-"v": "",
-"c": [
-"ci"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-03",
-"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-developpement-offre-pme-_10370.aspx",
-"g": "f"
+"u": "https://jobs.ashbyhq.com/ozow/30183a32-f758-4d22-8a86-b7d94dcda0d0",
+"g": "e"
 },
 {
 "t": "Credit Control Specialist",
@@ -3591,6 +6877,46 @@
 "g": "f"
 },
 {
+"t": "Un (e) juriste référent (e)",
+"e": "Médecins Sans Frontières (Abidjan)",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Juridique et conformité",
+"n": "c",
+"d": "2026-12-03",
+"u": "https://medecinssansfrontiereswaca.recruitee.com/o/un-e-juriste-referent-e",
+"l": "2027-01-15",
+"g": "f"
+},
+{
+"t": "Engineering Manager - Integrated Feed & Protein",
+"e": "Olam Agri",
+"v": "Ng",
+"c": [
+"ng"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-03",
+"u": "https://careers.olamagri.com/job/Engineering-Manager-Integrated-Feed-&-Protein/59553844/",
+"g": "e"
+},
+{
+"t": "Senior Pre-Sales Engineer - Building Automation",
+"e": "Honeywell",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-03",
+"u": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/162775",
+"g": "e"
+},
+{
 "t": "Fraud Analyst",
 "e": "AXIAN Group",
 "v": "",
@@ -3602,46 +6928,6 @@
 "d": "2026-12-02",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5992?c=axian-group",
 "l": "2027-03-31",
-"g": "f"
-},
-{
-"t": "Analyste Flux",
-"e": "AXIAN Group",
-"v": "",
-"c": [
-"mg"
-],
-"f": "Données et produit",
-"n": "j",
-"d": "2026-12-02",
-"u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5991?c=axian-group",
-"l": "2027-01-01",
-"g": "f"
-},
-{
-"t": "Sales Area Manager junior",
-"e": "AXIAN Group",
-"v": "Antananarivo",
-"c": [
-"mg"
-],
-"f": "Commercial et marketing",
-"n": "c",
-"d": "2026-12-02",
-"u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5990?c=axian-group"
-},
-{
-"t": "Head of Transformation & Business Efficiency",
-"e": "AXIAN Group",
-"v": "",
-"c": [
-"mg"
-],
-"f": "Ressources humaines",
-"n": "c",
-"d": "2026-12-02",
-"u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5988?c=axian-group",
-"l": "2027-02-01",
 "g": "f"
 },
 {
@@ -3671,17 +6957,115 @@
 "g": "f"
 },
 {
-"t": "Délégué conformité / éthique pays",
-"e": "AGL",
-"v": "",
+"t": "Chargé(e) des ressources humaines",
+"e": "Koffi & Diabaté Group",
+"v": "Abidjan",
 "c": [
-"ga"
+"ci"
+],
+"f": "Ressources humaines",
+"n": "j",
+"d": "2026-12-02",
+"u": "https://sociumjob.com/jobs/charge(e)-des-ressources-humaines-koffi-and-diabate-group-1796211692736",
+"l": "2026-12-31",
+"g": "f"
+},
+{
+"t": "Ingénieur (e) Fluides",
+"e": "Koffi & Diabaté Group",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-02",
+"u": "https://sociumjob.com/jobs/ingenieur-(e)-fluides-koffi-and-diabate-group-1796209965288",
+"l": "2026-12-31",
+"g": "f"
+},
+{
+"t": "Ingénieur (e) Génie civil GO, VRD & Paysage",
+"e": "Koffi & Diabaté Group",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-12-02",
+"u": "https://sociumjob.com/jobs/ingenieur-(e)-genie-civil-go-vrd-and-paysage-koffi-and-diabate-group-1796207838377",
+"l": "2026-12-31",
+"g": "f"
+},
+{
+"t": "KeysFinance - Back Office & Comptable d'OPC",
+"e": "KeysFinance Partners",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-02",
+"u": "https://sociumjob.com/jobs/keysfinance-partners-asset-management-back-office-and-comptable-d'opc-keys-finance-partners-1796225978904",
+"l": "2026-12-31",
+"g": "f"
+},
+{
+"t": "KeysFinance - Responsable Contrôle Interne & Compliance",
+"e": "KeysFinance Partners",
+"v": "Abidjan",
+"c": [
+"ci"
 ],
 "f": "Juridique et conformité",
-"n": "j",
-"d": "2026-12-01",
-"u": "https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-delegue-conformite-ethique-pays-h-f_10688.aspx",
+"n": "c",
+"d": "2026-12-02",
+"u": "https://sociumjob.com/jobs/keysfinance-partners-asset-management-controle-interne-and-compliance-keys-finance-partners-1796241096533",
+"l": "2026-12-31",
 "g": "f"
+},
+{
+"t": "KeysFinance - Risk Manager",
+"e": "KeysFinance Partners",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-02",
+"u": "https://sociumjob.com/jobs/keysfinance-partners-asset-management-risk-manager-keys-finance-partners-1796241143123",
+"l": "2026-12-31",
+"g": "f"
+},
+{
+"t": "KeysFinance - Fund Manager",
+"e": "KeysFinance Partners",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-02",
+"u": "https://sociumjob.com/jobs/keysfinance-partners-asset-management-fund-manager-keys-finance-partners-1796241413222",
+"l": "2026-12-31",
+"g": "f"
+},
+{
+"t": "Regional Talent Acquisition Lead",
+"e": "Olam Agri",
+"v": "Ci",
+"c": [
+"ci"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-12-02",
+"u": "https://careers.olamagri.com/job/Regional-Talent-Acquisition-Lead/62028444/",
+"g": "e"
 },
 {
 "t": "Contrôleur qualité carrosserie-peinture",
@@ -3697,16 +7081,81 @@
 "g": "f"
 },
 {
-"t": "SCM Lead - Source to pay",
-"e": "AXIAN Group",
-"v": "",
+"t": "General Manager - Processing Head",
+"e": "Olam Agri",
+"v": "Ci",
 "c": [
-"mg"
+"ci"
+],
+"f": "Direction générale",
+"n": "c",
+"d": "2026-12-01",
+"u": "https://careers.olamagri.com/job/General-Manager-Processing-Head/62007644/",
+"g": "e"
+},
+{
+"t": "Responsable Développement RH",
+"e": "Olam Agri",
+"v": "Tg",
+"c": [
+"tg"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-12-01",
+"u": "https://careers.olamagri.com/job/Responsable-D%C3%A9veloppement-RH/59152244/",
+"g": "e"
+},
+{
+"t": "Senior Renewable Energy Engineer",
+"e": "WSP",
+"v": "Midrand",
+"c": [
+"za"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-12-01",
+"u": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100238",
+"g": "e"
+},
+{
+"t": "Material Process Delivery - Specialist",
+"e": "Procter & Gamble",
+"v": "Le Caire",
+"c": [
+"eg"
 ],
 "f": "Opérations et logistique",
-"n": "c",
+"n": "j",
+"d": "2026-12-01",
+"u": "https://pg.wd5.myworkdayjobs.com/1000/job/CAIRO-OCT-VI-PLANT/Material-Process-Delivery---Specialist_R000163800"
+},
+{
+"t": "Resident Internal Control Officer - Enugu",
+"e": "Moniepoint",
+"v": "Rivers",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "j",
 "d": "2026-11-30",
-"u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5982?c=axian-group"
+"u": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054900101",
+"g": "e"
+},
+{
+"t": "Resident Internal Control Officer - Ibadan",
+"e": "Moniepoint",
+"v": "",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-11-30",
+"u": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5054907101",
+"g": "e"
 },
 {
 "t": "Customs Specialist",
@@ -3735,16 +7184,55 @@
 "g": "e"
 },
 {
-"t": "Senior People Partner - Nigeria",
-"e": "M-KOPA",
+"t": "Policy advocacy & regulatory compliance specialist",
+"e": "TotalEnergies",
+"v": "Afrique du Sud",
+"c": [
+"za"
+],
+"f": "Juridique et conformité",
+"n": "c",
+"d": "2026-11-30",
+"u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/POLICY-ADVOCACY-REGULATORY-COMPLIANCE-SPECIALIST/86737",
+"g": "e"
+},
+{
+"t": "Branch Manager",
+"e": "Olam Agri",
+"v": "Ci",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-30",
+"u": "https://careers.olamagri.com/job/Branch-Manager/61961844/",
+"g": "e"
+},
+{
+"t": "Superintendent - Fatal Risk Management",
+"e": "Barrick",
+"v": "Kinshasa",
+"c": [
+"cd"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-11-30",
+"u": "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243367",
+"g": "e"
+},
+{
+"t": "Enterprise Integration Engineer",
+"e": "Flutterwave",
 "v": "Lagos",
 "c": [
 "ng"
 ],
-"f": "Ressources humaines",
-"n": "c",
-"d": "2026-11-29",
-"u": "https://jobs.ashbyhq.com/M-KOPA/ef40dfcd-00f8-4ca9-9f20-27201ff25aa4",
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-11-30",
+"u": "https://flutterwavego.bamboohr.com/careers/1390",
 "g": "e"
 },
 {
@@ -3761,33 +7249,42 @@
 "g": "e"
 },
 {
-"t": "Responsable Configuration et Gestion des anomalies",
+"t": "Ingénieur essais et mise en service - VIE - Projet Abidjan",
 "e": "Alstom",
 "v": "Abidjan",
 "c": [
 "ci"
 ],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-11-28",
-"u": "https://jobsearch.alstom.com/job/Abidjan-Responsable-Configuration-et-Gestion-des-anomalies/1453051633/",
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-11-29",
+"u": "https://jobsearch.alstom.com/job/Abidjan-Ing%C3%A9nieur-essais-et-mise-en-service-VIE-Projet-Abidjan-%28mf%29/1401696833/",
 "g": "f"
 },
 {
-"t": "Senior CRM Manager - Conversion & Lifecycle",
-"e": "M-KOPA",
-"v": "",
+"t": "Junior Software Developer",
+"e": "SGS",
+"v": "Maputo",
 "c": [
-"ke",
-"za",
-"ng",
-"ug",
-"gh"
+"mz"
 ],
-"f": "Données et produit",
+"f": "Ingénierie et technique",
 "n": "c",
 "d": "2026-11-27",
-"u": "https://jobs.ashbyhq.com/M-KOPA/3df17211-c2c3-46e5-80d9-cfdeff318208",
+"u": "https://jobs.smartrecruiters.com/sgs/744000163997004",
+"g": "e"
+},
+{
+"t": "Senior Software Developer - Technical Lead",
+"e": "SGS",
+"v": "Maputo",
+"c": [
+"mz"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-11-27",
+"u": "https://jobs.smartrecruiters.com/sgs/744000163997100",
 "g": "e"
 },
 {
@@ -3814,6 +7311,19 @@
 "n": "c",
 "d": "2026-11-27",
 "u": "https://careers.reckitt.com/job/Lagos-Mainland-Category-Manager-Lago-NA/1461502533/",
+"g": "e"
+},
+{
+"t": "WEF Construction Site Manager (FTC) - Sutherland and Matjiesfontein",
+"e": "TotalEnergies",
+"v": "Afrique du Sud",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-27",
+"u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/WEF-Construction-Site-Manager-FTC-Sutherland-and-Matjiesfontein/86717",
 "g": "e"
 },
 {
@@ -3846,6 +7356,45 @@
 "g": "e"
 },
 {
+"t": "MIS Manager",
+"e": "Olam Agri",
+"v": "Ng",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-26",
+"u": "https://careers.olamagri.com/job/MIS-Manager/61881044/",
+"g": "e"
+},
+{
+"t": "Principal Associate: Water Infrastructure Engineering",
+"e": "WSP",
+"v": "Le Cap",
+"c": [
+"za"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-11-26",
+"u": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100162",
+"g": "e"
+},
+{
+"t": "Senior Business Development Associate",
+"e": "Genser Energy",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-11-26",
+"u": "https://genserenergy.bamboohr.com/careers/220",
+"g": "f"
+},
+{
 "t": "Aviation Regulatory Affairs Manager, Nigeria",
 "e": "Zipline",
 "v": "Abuja",
@@ -3856,20 +7405,6 @@
 "n": "j",
 "d": "2026-11-25",
 "u": "https://www.zipline.com/open-roles/8217177003?gh_jid=8217177003",
-"g": "e"
-},
-{
-"t": "Group Data Protection Officer",
-"e": "M-KOPA",
-"v": "",
-"c": [
-"za",
-"ke"
-],
-"f": "Données et produit",
-"n": "j",
-"d": "2026-11-25",
-"u": "https://jobs.ashbyhq.com/M-KOPA/b396eddc-207d-4b3a-be5d-80f81bc1b6e0",
 "g": "e"
 },
 {
@@ -3951,6 +7486,19 @@
 "g": "f"
 },
 {
+"t": "Operations Expert 🇨🇮",
+"e": "Alan",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-11-25",
+"u": "https://jobs.ashbyhq.com/alan/041044c0-225c-4a6a-a34a-c8b362071aa5",
+"g": "f"
+},
+{
 "t": "Country Director",
 "e": "Zipline",
 "v": "Kigali",
@@ -3962,6 +7510,84 @@
 "d": "2026-11-24",
 "u": "https://www.zipline.com/open-roles/8215181003?gh_jid=8215181003",
 "g": "e"
+},
+{
+"t": "Attache commercial - pharmacien",
+"e": "CFAO",
+"v": "Lomé",
+"c": [
+"tg"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-11-24",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-attache-commercial-pharmacien-h-f_4400.aspx",
+"g": "f"
+},
+{
+"t": "Directeur (trice) d’agence immobilière",
+"e": "Koffi & Diabaté Group",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-24",
+"u": "https://sociumjob.com/jobs/directeur-(trice)-d'agence-immobiliere-koffi-and-diabate-group-1795431038980",
+"l": "2026-12-23",
+"g": "f"
+},
+{
+"t": "SBW Construction Site Manager (FTC) - Sutherland and Matjiesfontein",
+"e": "TotalEnergies",
+"v": "Afrique du Sud",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-24",
+"u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/SBW-Construction-Site-Manager-FTC-Sutherland-and-Matjiesfontein/86533",
+"g": "e"
+},
+{
+"t": "Project Engineer I",
+"e": "Honeywell",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-11-24",
+"u": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/162879",
+"g": "e"
+},
+{
+"t": "Lead Advisor / Advisor, Public Policy & Collectives",
+"e": "Africa Practice",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-24",
+"u": "https://africapractice.bamboohr.com/careers/79",
+"g": "e"
+},
+{
+"t": "Sales Excellence Manager – Europe East, North & South",
+"e": "Abbott",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-11-24",
+"u": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/South-Africa---Johannesburg/Sales-Excellence-Manager---Europe-East--North---South_31167568"
 },
 {
 "t": "Lead Smartphone Program Manager",
@@ -4001,6 +7627,19 @@
 "u": "https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/944"
 },
 {
+"t": "Loyalty Change Lead (12-Month Contract)",
+"e": "Vivo Energy",
+"v": "Le Cap",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-23",
+"u": "https://apply.workable.com/j/168B7A543B",
+"g": "e"
+},
+{
 "t": "Station Accountant",
 "e": "IITA",
 "v": "Antananarivo",
@@ -4014,17 +7653,31 @@
 "g": "f"
 },
 {
-"t": "Loyalty Change Lead (12-Month Contract)",
-"e": "Vivo Energy",
-"v": "Le Cap",
+"t": "Information System Security Engineer",
+"e": "Djamo",
+"v": "Abidjan",
 "c": [
-"za"
+"ci"
 ],
-"f": "Opérations et logistique",
-"n": "c",
+"f": "Ingénierie et technique",
+"n": "j",
 "d": "2026-11-23",
-"u": "https://apply.workable.com/j/168B7A543B",
-"g": "e"
+"u": "https://djamo.breezy.hr/p/ec77abfd0075-information-system-security-engineer",
+"g": "f"
+},
+{
+"t": "Responsable conformité",
+"e": "DigiPay Congo SA",
+"v": "Brazzaville",
+"c": [
+"cg"
+],
+"f": "Juridique et conformité",
+"n": "c",
+"d": "2026-11-22",
+"u": "https://sociumjob.com/jobs/responsable-conformite-digipay-congo-sa-1795451935421",
+"l": "2027-01-03",
+"g": "f"
 },
 {
 "t": "Head of Credit, Kenya",
@@ -4066,6 +7719,19 @@
 "g": "e"
 },
 {
+"t": "IT Support Engineer, Côte d'Ivoire",
+"e": "Zipline",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-11-18",
+"u": "https://www.zipline.com/open-roles/8207270003?gh_jid=8207270003",
+"g": "f"
+},
+{
 "t": "Logistics Analyst, Rwanda",
 "e": "Zipline",
 "v": "Kigali",
@@ -4076,6 +7742,19 @@
 "n": "c",
 "d": "2026-11-18",
 "u": "https://www.zipline.com/open-roles/8204699003?gh_jid=8204699003",
+"g": "e"
+},
+{
+"t": "Partnership Coordinator, North Central Region, Nigeria",
+"e": "Zipline",
+"v": "North Central",
+"c": [
+"ng"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-11-18",
+"u": "https://www.zipline.com/open-roles/8181609003?gh_jid=8181609003",
 "g": "e"
 },
 {
@@ -4105,6 +7784,59 @@
 "g": "f"
 },
 {
+"t": "Responsable du Bureau d’Études en Architecture",
+"e": "Ville Verte",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-18",
+"u": "https://sociumjob.com/jobs/responsable-technique-et-design-ville-verte-1794998411982",
+"l": "2026-12-31",
+"g": "f"
+},
+{
+"t": "Reliability Superintendent",
+"e": "Genser Energy",
+"v": "Anwomaso",
+"c": [
+"gh"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-18",
+"u": "https://genserenergy.bamboohr.com/careers/219",
+"g": "e"
+},
+{
+"t": "Product Manager - Payments Infrastructure",
+"e": "Yellow Card",
+"v": "",
+"c": [
+"za"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-11-18",
+"u": "https://yellowcard.bamboohr.com/careers/428",
+"g": "e"
+},
+{
+"t": "Zonal TB Project Coordinator",
+"e": "Management Sciences for Health",
+"v": "",
+"c": [
+"et"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-18",
+"u": "https://msh.wd503.myworkdayjobs.com/External/job/Ethiopia-Amhara-Bahir-Dar/Zonal-TB-Program-Coordinator_R5262",
+"g": "e"
+},
+{
 "t": "Head of HR - West Central Africa",
 "e": "DHL",
 "v": "Douala",
@@ -4116,6 +7848,19 @@
 "d": "2026-11-17",
 "u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV392210ENGLOBALEXTERNAL/",
 "g": "e"
+},
+{
+"t": "Business Developer",
+"e": "Gozem",
+"v": "Douala",
+"c": [
+"cm"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-11-17",
+"u": "https://gozem.breezy.hr/p/08765e41ef12-business-developer",
+"g": "f"
 },
 {
 "t": "Chargée Administrative",
@@ -4131,6 +7876,32 @@
 "g": "f"
 },
 {
+"t": "Strategic Growth Lead: Planning and Advisory",
+"e": "WSP",
+"v": "Midrand",
+"c": [
+"za"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-11-17",
+"u": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/94346",
+"g": "e"
+},
+{
+"t": "Coordinator - Digital and Outbound Channels",
+"e": "MTN",
+"v": "Douala",
+"c": [
+"cm"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-11-16",
+"u": "https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7845",
+"g": "e"
+},
+{
 "t": "Responsable Ressources Humaines",
 "e": "CFAO",
 "v": "Ouagadougou",
@@ -4144,19 +7915,6 @@
 "g": "f"
 },
 {
-"t": "International Product Sales Manager",
-"e": "Ecobank",
-"v": "",
-"c": [
-"ke"
-],
-"f": "Données et produit",
-"n": "c",
-"d": "2026-11-11",
-"u": "https://fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/1526",
-"g": "e"
-},
-{
 "t": "Partnerships Manager, North Central Region, Nigeria",
 "e": "Zipline",
 "v": "North Central",
@@ -4167,6 +7925,19 @@
 "n": "c",
 "d": "2026-11-11",
 "u": "https://www.zipline.com/open-roles/8181335003?gh_jid=8181335003",
+"g": "e"
+},
+{
+"t": "Senior Civil/Structural Engineer",
+"e": "SGS",
+"v": "Lethabong",
+"c": [
+"za"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-11-11",
+"u": "https://jobs.smartrecruiters.com/sgs/744000161038718",
 "g": "e"
 },
 {
@@ -4222,6 +7993,178 @@
 "g": "e"
 },
 {
+"t": "Senior Control and Instrumentation Engineer",
+"e": "SGS",
+"v": "Lethabong",
+"c": [
+"za"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-11-09",
+"u": "https://jobs.smartrecruiters.com/sgs/744000160559790",
+"g": "e"
+},
+{
+"t": "First Line Manager - Senegal",
+"e": "Abbott",
+"v": "",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-08",
+"u": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Senegal--Remote/First-Line-Manager---Senegal_31163670"
+},
+{
+"t": "Sr. Product Manager",
+"e": "Abbott",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-11-08",
+"u": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Egypt---Cairo/Sr-Product-Manager_31163829-1"
+},
+{
+"t": "Financial Controller",
+"e": "Abbott",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-11-08",
+"u": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/South-Africa---Johannesburg/Financial-Controller_31165005"
+},
+{
+"t": "Snr Regulatory Affairs Portfolio Manager",
+"e": "Abbott",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Juridique et conformité",
+"n": "c",
+"d": "2026-11-08",
+"u": "https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/South-Africa---Johannesburg/Snr-Regulatory-Affairs-Portfolio-Manager_31164507"
+},
+{
+"t": "Analytics and Consumer Insights Manager",
+"e": "Procter & Gamble",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-08",
+"u": "https://pg.wd5.myworkdayjobs.com/1000/job/JOHANNESBURG-GENERAL-OFFICE/Sales-A-I-manager_R000160211"
+},
+{
+"t": "Media Manager",
+"e": "Procter & Gamble",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-08",
+"u": "https://pg.wd5.myworkdayjobs.com/1000/job/CAIRO-BUSINESS-OFFICE/Media-Manager_R000159601"
+},
+{
+"t": "Global Security Manager",
+"e": "Procter & Gamble",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-08",
+"u": "https://pg.wd5.myworkdayjobs.com/1000/job/CAIRO-BUSINESS-OFFICE/Global-Security-Manager_R000158690"
+},
+{
+"t": "Human Resources Manager",
+"e": "Procter & Gamble",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-11-08",
+"u": "https://pg.wd5.myworkdayjobs.com/1000/job/CAIRO-BUSINESS-OFFICE/Human-Resources-Manager_R000151825-1"
+},
+{
+"t": "Supply Chain Analyst",
+"e": "Procter & Gamble",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-11-08",
+"u": "https://pg.wd5.myworkdayjobs.com/1000/job/Cairo/Supply-Chain-Analyst_R000156324"
+},
+{
+"t": "Manufacturing Process Engineer",
+"e": "Procter & Gamble",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-11-08",
+"u": "https://pg.wd5.myworkdayjobs.com/1000/job/Rivonia-Johannesburg/Manufacturing-Process-Engineer_R000155475"
+},
+{
+"t": "Site Manager (Northern Cape)",
+"e": "SGS",
+"v": "Kathu",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-11-06",
+"u": "https://jobs.smartrecruiters.com/sgs/744000160121609",
+"g": "e"
+},
+{
+"t": "Business developper motul",
+"e": "CFAO",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-11-06",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-business-developper-motul-h-f_4330.aspx",
+"g": "f"
+},
+{
+"t": "Senior Accounts Associate",
+"e": "Genser Energy",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-11-06",
+"u": "https://genserenergy.bamboohr.com/careers/216",
+"g": "e"
+},
+{
 "t": "Business manager – animal feed",
 "e": "Solevo",
 "v": "",
@@ -4262,16 +8205,55 @@
 "g": "f"
 },
 {
-"t": "Quality Manager",
-"e": "SGS",
-"v": "Randfontein",
+"t": "Senior Territory Manager- (MSI, Direct Business)",
+"e": "Honeywell",
+"v": "",
 "c": [
-"za"
+"eg"
 ],
 "f": "Opérations et logistique",
 "n": "c",
+"d": "2026-11-04",
+"u": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/158465",
+"g": "e"
+},
+{
+"t": "Responsable de Recherche Associé.e, basé.e à Goma pour la République Démocratique de Congo (External Applicants)",
+"e": "IMPACT Initiatives",
+"v": "Goma",
+"c": [
+"cd"
+],
+"f": "Opérations et logistique",
+"n": "j",
 "d": "2026-11-03",
-"u": "https://jobs.smartrecruiters.com/sgs/744000159477049",
+"u": "https://impactinitiatives.teamtailor.com/jobs/8658250-responsable-de-recherche-associe-e-base-e-a-goma-pour-la-republique-democratique-de-congo-external",
+"g": "f"
+},
+{
+"t": "Responsable de Recherche Associé.e pour la République Démocratique de Congo, basé.e à Goma (Internal Applicants)",
+"e": "IMPACT Initiatives",
+"v": "Goma",
+"c": [
+"cd"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-11-03",
+"u": "https://impactinitiatives.teamtailor.com/jobs/8658146-responsable-de-recherche-associe-e-pour-la-republique-democratique-de-congo-base-e-a-goma-internal",
+"g": "f"
+},
+{
+"t": "Uganda Field Operations Lead",
+"e": "One Acre Fund",
+"v": "Jinja",
+"c": [
+"ug"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-11-02",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8345580",
 "g": "e"
 },
 {
@@ -4288,17 +8270,17 @@
 "g": "e"
 },
 {
-"t": "Director of Country Operations",
-"e": "Zipline",
-"v": "Kigali",
+"t": "Conducteur / ingénieur de travaux principal",
+"e": "VINCI",
+"v": "Niamey",
 "c": [
-"rw"
+"ne"
 ],
-"f": "Direction générale",
+"f": "Ingénierie et technique",
 "n": "c",
-"d": "2026-10-30",
-"u": "https://www.zipline.com/open-roles/8042700003?gh_jid=8042700003",
-"g": "e"
+"d": "2026-10-31",
+"u": "https://jobs.vinci.com/en/job/niamey/conducteur-ingenieur-de-travaux-principal-f-h-f-h/1440/40797577088",
+"g": "f"
 },
 {
 "t": "Workforce Business Partner (Lagos)",
@@ -4327,43 +8309,30 @@
 "g": "e"
 },
 {
-"t": "Workforce Business Partner (North West)",
-"e": "Moniepoint",
-"v": "North West",
+"t": "Senior Automation Engineer",
+"e": "Ozow",
+"v": "Le Cap",
 "c": [
-"ng"
+"za"
 ],
-"f": "Commercial et marketing",
-"n": "j",
-"d": "2026-10-30",
-"u": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5022245101",
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-10-29",
+"u": "https://jobs.ashbyhq.com/ozow/e67889ca-132d-4eae-a613-a3587bc88c04",
 "g": "e"
 },
 {
-"t": "Workforce Business Partner (South East)",
-"e": "Moniepoint",
-"v": "South East",
+"t": "Account Executive 🇸🇳 / 🇨🇮",
+"e": "Alan",
+"v": "Abidjan",
 "c": [
-"ng"
+"ci"
 ],
-"f": "Commercial et marketing",
+"f": "Finance et risque",
 "n": "j",
-"d": "2026-10-30",
-"u": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5022250101",
-"g": "e"
-},
-{
-"t": "Workforce Business Partner (South South)",
-"e": "Moniepoint",
-"v": "South South",
-"c": [
-"ng"
-],
-"f": "Commercial et marketing",
-"n": "j",
-"d": "2026-10-30",
-"u": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5022249101",
-"g": "e"
+"d": "2026-10-29",
+"u": "https://jobs.ashbyhq.com/alan/187b69ce-0e31-4eac-90b4-3a68a27d4b5e",
+"g": "f"
 },
 {
 "t": "Tunnel Manager - Afrique",
@@ -4402,6 +8371,32 @@
 "n": "j",
 "d": "2026-10-28",
 "u": "https://solevo-1695109387.teamtailor.com/jobs/8630372-sales-account-manager-home-personal-care",
+"g": "e"
+},
+{
+"t": "HSE O&M Lead (FTC)- De Aar (Northern Cape)",
+"e": "TotalEnergies",
+"v": "Afrique du Sud",
+"c": [
+"za"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-10-27",
+"u": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/HSE-O-M-Lead-FTC-De-Aar-Northern-Cape/85613",
+"g": "e"
+},
+{
+"t": "Data Analytics Lead, Group Internal Audit",
+"e": "Flutterwave",
+"v": "Lagos",
+"c": [
+"ng"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-10-27",
+"u": "https://flutterwavego.bamboohr.com/careers/1389",
 "g": "e"
 },
 {
@@ -4476,11 +8471,76 @@
 "c": [
 "bi"
 ],
-"f": "Opérations et logistique",
+"f": "Ingénierie et technique",
 "n": "c",
 "d": "2026-10-23",
 "u": "https://jobs.vinci.com/en/job/bujumbura/directeur-directrice-de-travaux-genie-civil-f-h/1440/45433913344",
 "g": "f"
+},
+{
+"t": "Ingénieur géotechnicien Sénior (Routes & Hydraulique)",
+"e": "VINCI",
+"v": "N'Djamena",
+"c": [
+"td"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-10-23",
+"u": "https://jobs.vinci.com/en/job/n-djamena/ingenieur-geotechnicien-senior-routes-and-hydraulique-f-h-f-h/1440/45577914048",
+"g": "f"
+},
+{
+"t": "Chef de projet Génie Civil",
+"e": "VINCI",
+"v": "Kampala",
+"c": [
+"ug"
+],
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-10-23",
+"u": "https://jobs.vinci.com/en/job/kampala/chef-de-projet-genie-civil-f-h/1440/45357498240",
+"g": "f"
+},
+{
+"t": "Discipline Lead Data Centers",
+"e": "WSP",
+"v": "Midrand",
+"c": [
+"za"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-10-22",
+"u": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97840",
+"g": "e"
+},
+{
+"t": "Senior Associate, Reliability and Incident Response",
+"e": "Flutterwave",
+"v": "Lagos",
+"c": [
+"ng"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-10-21",
+"u": "https://flutterwavego.bamboohr.com/careers/1387",
+"g": "e"
+},
+{
+"t": "Hr superintendent",
+"e": "Genser Energy",
+"v": "Prestea",
+"c": [
+"gh"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-10-21",
+"u": "https://genserenergy.bamboohr.com/careers/215",
+"g": "e"
 },
 {
 "t": "City Manager",
@@ -4496,6 +8556,19 @@
 "g": "f"
 },
 {
+"t": "V.I.E - Project Operations & Logistics Support Engineer F/M",
+"e": "Technip Energies",
+"v": "Maputo",
+"c": [
+"mz"
+],
+"f": "Ingénierie et technique",
+"n": "j",
+"d": "2026-10-20",
+"u": "https://hcxg.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16283",
+"g": "e"
+},
+{
 "t": "DRC People Operations & Safety Associate",
 "e": "One Acre Fund",
 "v": "Kinshasa",
@@ -4506,6 +8579,19 @@
 "n": "c",
 "d": "2026-10-19",
 "u": "https://oneacrefund.org/vacancies/?gh_jid=8288628",
+"g": "f"
+},
+{
+"t": "Chef comptable",
+"e": "CFAO",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-10-19",
+"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-chef-comptable-h-f_4250.aspx",
 "g": "f"
 },
 {
@@ -4522,16 +8608,29 @@
 "g": "f"
 },
 {
-"t": "Pharmacien responsable",
-"e": "CFAO",
-"v": "Abidjan",
+"t": "Senior/Associate Electrical Engineer",
+"e": "WSP",
+"v": "Le Cap",
 "c": [
-"ci"
+"za"
 ],
-"f": "Opérations et logistique",
+"f": "Ingénierie et technique",
+"n": "c",
+"d": "2026-10-16",
+"u": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/92878",
+"g": "e"
+},
+{
+"t": "Chef de Division Global Markets",
+"e": "Ecobank",
+"v": "",
+"c": [
+"tg"
+],
+"f": "Commercial et marketing",
 "n": "j",
-"d": "2026-10-15",
-"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-pharmacien-responsable-h-f_4238.aspx",
+"d": "2026-10-13",
+"u": "https://fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/1475",
 "g": "f"
 },
 {
@@ -4548,17 +8647,30 @@
 "g": "e"
 },
 {
-"t": "Responsable de magasin",
-"e": "CFAO",
-"v": "Abidjan",
+"t": "Regional Projects and Partnerships Support Manager, based in Dakar (Link For Internal Applicants)",
+"e": "IMPACT Initiatives",
+"v": "Dakar",
 "c": [
-"ci"
+"sn"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-10-13",
+"u": "https://impactinitiatives.teamtailor.com/jobs/8540268-regional-projects-and-partnerships-support-manager-based-in-dakar-link-for-internal-applicants",
+"g": "f"
+},
+{
+"t": "Senior Civil Designer (Draftsperson Tailings)",
+"e": "WSP",
+"v": "Midrand",
+"c": [
+"za"
 ],
 "f": "Opérations et logistique",
 "n": "c",
-"d": "2026-10-12",
-"u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-responsable-de-magasin-h-f_3891.aspx",
-"g": "f"
+"d": "2026-10-13",
+"u": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/95293",
+"g": "e"
 },
 {
 "t": "Senior Growth Analyst",
@@ -4629,19 +8741,6 @@
 "g": "f"
 },
 {
-"t": "Content Strategist",
-"e": "Ozow",
-"v": "Le Cap",
-"c": [
-"za"
-],
-"f": "Opérations et logistique",
-"n": "j",
-"d": "2026-10-02",
-"u": "https://jobs.ashbyhq.com/ozow/80c08a3a-e89c-4fc6-81b3-7579a9ffff29",
-"g": "e"
-},
-{
 "t": "Head of Service Delivery, Africa",
 "e": "Zipline",
 "v": "",
@@ -4656,6 +8755,32 @@
 "n": "c",
 "d": "2026-09-29",
 "u": "https://www.zipline.com/open-roles/8006746003?gh_jid=8006746003",
+"g": "e"
+},
+{
+"t": "(Senior) Research Officer for Nigeria, Based in Dakar (Link For External Applicants)",
+"e": "IMPACT Initiatives",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-09-28",
+"u": "https://impactinitiatives.teamtailor.com/jobs/8466974-senior-research-officer-for-nigeria-based-in-dakar-link-for-external-applicants",
+"g": "e"
+},
+{
+"t": "(Senior) Research Officer for Nigeria, based in Dakar (Link For Internal Applicants)",
+"e": "IMPACT Initiatives",
+"v": "Dakar",
+"c": [
+"sn"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-09-28",
+"u": "https://impactinitiatives.teamtailor.com/jobs/8466885-senior-research-officer-for-nigeria-based-in-dakar-link-for-internal-applicants",
 "g": "e"
 }
 ]
