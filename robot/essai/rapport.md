@@ -1,64 +1,64 @@
-# Robot Dara Jobs, 2026-12-23 (publier)
+# Robot Dara Jobs, 2026-12-24 (publier)
 
-**667 offres, dont 341 en Afrique francophone.** Ajoutées : 53. Retirées : 1. À trancher : 165.
+**672 offres, dont 345 en Afrique francophone.** Ajoutées : 32. Retirées : 7. À trancher : 164.
 
 ## Alertes
-Aucune.
+- PNUD : 3 offres sur 6 ont disparu d'un coup. Rien n'est retiré (jour 1 sur 3).
 
 ## Sources
-- AXIAN Group : 279 lues, 254 dans la zone, 124 retenues, 95 au-delà du plafond
-- Wave : 72 lues, 65 dans la zone, 39 retenues, 19 au-delà du plafond
-- Ecobank : 14 lues, 14 dans la zone, 11 retenues, 1 au-delà du plafond
+- AXIAN Group : 277 lues, 252 dans la zone, 122 retenues, 93 au-delà du plafond
+- Wave : 70 lues, 62 dans la zone, 39 retenues, 19 au-delà du plafond
+- Ecobank : 17 lues, 17 dans la zone, 13 retenues, 3 au-delà du plafond
 - Nestlé : 24 lues, 16 dans la zone, 7 retenues
 - Barry Callebaut : 4 lues, 4 dans la zone, 2 retenues
 - ofi : 13 lues, 5 dans la zone, 4 retenues
 - BERD : 1 lues, 1 dans la zone, 0 retenues
-- Banque mondiale : 100 lues, 13 dans la zone, 9 retenues
-- CMA CGM : 926 lues, 11 dans la zone, 3 retenues
+- Banque mondiale : 99 lues, 14 dans la zone, 11 retenues, 1 au-delà du plafond
+- CMA CGM : 891 lues, 11 dans la zone, 3 retenues
 - Jumia : 25 lues, 23 dans la zone, 18 retenues, 8 au-delà du plafond
 - One Acre Fund : 54 lues, 43 dans la zone, 6 retenues
-- Zipline : 252 lues, 29 dans la zone, 11 retenues, 1 au-delà du plafond
-- Accor : 5352 lues, 144 dans la zone, 36 retenues, 24 au-delà du plafond
+- Zipline : 251 lues, 29 dans la zone, 11 retenues, 1 au-delà du plafond
+- Accor : 5319 lues, 150 dans la zone, 43 retenues, 29 au-delà du plafond
 - M-KOPA : 48 lues, 29 dans la zone, 20 retenues, 10 au-delà du plafond
-- Moniepoint : 53 lues, 36 dans la zone, 14 retenues, 4 au-delà du plafond
-- Louis Dreyfus Company : 375 lues, 3 dans la zone, 2 retenues
-- Lesaffre : 185 lues, 21 dans la zone, 5 retenues
-- SGS : 3235 lues, 92 dans la zone, 14 retenues, 4 au-delà du plafond
+- Moniepoint : 48 lues, 31 dans la zone, 14 retenues, 4 au-delà du plafond
+- Louis Dreyfus Company : 380 lues, 2 dans la zone, 2 retenues
+- Lesaffre : 187 lues, 21 dans la zone, 5 retenues
+- SGS : 3230 lues, 90 dans la zone, 14 retenues, 4 au-delà du plafond
 - GiveDirectly : 25 lues, 8 dans la zone, 3 retenues
 - Luno : 8 lues, 5 dans la zone, 5 retenues
 - Ozow : 14 lues, 14 dans la zone, 12 retenues, 2 au-delà du plafond
-- Dangote : 183 lues, 126 dans la zone, 75 retenues, 65 au-delà du plafond
-- AGL : 626 lues, 590 dans la zone, 134 retenues, 106 au-delà du plafond
-- CFAO : 339 lues, 260 dans la zone, 45 retenues, 28 au-delà du plafond
+- Dangote : 183 lues, 129 dans la zone, 79 retenues, 69 au-delà du plafond
+- AGL : 626 lues, 591 dans la zone, 135 retenues, 107 au-delà du plafond
+- CFAO : 338 lues, 259 dans la zone, 45 retenues, 28 au-delà du plafond
 - Perenco : 14 lues, 5 dans la zone, 0 retenues
 - Orange : 95 lues, 95 dans la zone, 84 retenues, 42 au-delà du plafond
-- DHL : 59 lues, 59 dans la zone, 21 retenues, 11 au-delà du plafond
-- VINCI : 5823 lues, 17 dans la zone, 13 retenues
-- Alstom : 32 lues, 32 dans la zone, 30 retenues, 20 au-delà du plafond
-- Reckitt : 7 lues, 5 dans la zone, 4 retenues
+- DHL : 60 lues, 60 dans la zone, 21 retenues, 11 au-delà du plafond
+- VINCI : 5839 lues, 17 dans la zone, 13 retenues
+- Alstom : 31 lues, 31 dans la zone, 30 retenues, 20 au-delà du plafond
+- Reckitt : 8 lues, 6 dans la zone, 5 retenues
 - Bureau Veritas : 600 lues, 3 dans la zone, 1 retenues
-- Kuehne+Nagel : 40 lues, 3 dans la zone, 0 retenues
-- Standard Chartered : 1085 lues, 6 dans la zone, 6 retenues
-- MTN : 20 lues, 20 dans la zone, 18 retenues, 8 au-delà du plafond
-- Airtel Africa : 11 lues, 11 dans la zone, 10 retenues
-- Coris Bank : 8 lues, 8 dans la zone, 4 retenues
+- Kuehne+Nagel : 41 lues, 3 dans la zone, 0 retenues
+- Standard Chartered : 1085 lues, 4 dans la zone, 6 retenues
+- MTN : 20 lues, 20 dans la zone, 17 retenues, 7 au-delà du plafond
+- Airtel Africa : 8 lues, 8 dans la zone, 11 retenues, 1 au-delà du plafond
+- Coris Bank : 6 lues, 6 dans la zone, 4 retenues
 - Vivo Energy : 26 lues, 21 dans la zone, 4 retenues
 - IITA : 34 lues, 34 dans la zone, 14 retenues, 4 au-delà du plafond
 - Djamo : 4 lues, 4 dans la zone, 4 retenues
 - Gozem : 19 lues, 19 dans la zone, 8 retenues
 - Solevo : 12 lues, 11 dans la zone, 6 retenues
 - Enko Education : 36 lues, 26 dans la zone, 10 retenues
-- Lapaire : 27 lues, 26 dans la zone, 4 retenues
+- Lapaire : 26 lues, 25 dans la zone, 4 retenues
 - CrossBoundary : 28 lues, 16 dans la zone, 16 retenues, 6 au-delà du plafond
-- PUR : 7 lues, 3 dans la zone, 2 retenues
+- PUR : 9 lues, 4 dans la zone, 3 retenues
 - Thunes : 39 lues, 2 dans la zone, 2 retenues
-- Alan : 117 lues, 3 dans la zone, 2 retenues
+- Alan : 119 lues, 3 dans la zone, 2 retenues
 - SociumJob : 125 lues, 119 dans la zone, 19 retenues
-- TotalEnergies : 1164 lues, 47 dans la zone, 19 retenues, 4 au-delà du plafond
-- ONU : 188 lues, 24 dans la zone, 21 retenues, 10 au-delà du plafond
+- TotalEnergies : 1128 lues, 47 dans la zone, 19 retenues, 4 au-delà du plafond
+- ONU : 194 lues, 25 dans la zone, 22 retenues, 11 au-delà du plafond
 - Endeavour Mining : 14 lues, 13 dans la zone, 11 retenues, 1 au-delà du plafond
-- Cauridor : 25 lues, 13 dans la zone, 7 retenues
-- SIFCA : 4 lues, 4 dans la zone, 2 retenues
+- Cauridor : 27 lues, 14 dans la zone, 7 retenues
+- SIFCA : 5 lues, 5 dans la zone, 2 retenues
 - Teyliom : 5 lues, 1 dans la zone, 0 retenues
 - Moov Africa : 14 lues, 14 dans la zone, 3 retenues
 - Investisseurs & Partenaires : 5 lues, 1 dans la zone, 1 retenues
@@ -68,7 +68,7 @@ Aucune.
 - Vlisco : 7 lues, 0 dans la zone, 0 retenues
 - Médecins Sans Frontières (Abidjan) : 5 lues, 5 dans la zone, 5 retenues
 - Médecins Sans Frontières : 5 lues, 1 dans la zone, 1 retenues
-- Meridiam : 5 lues, 0 dans la zone, 0 retenues
+- Meridiam : 6 lues, 1 dans la zone, 1 retenues
 - Humanité & Inclusion : 82 lues, 4 dans la zone, 1 retenues
 - IWMI : 3 lues, 0 dans la zone, 0 retenues
 - Nala : 3 lues, 1 dans la zone, 0 retenues
@@ -76,43 +76,43 @@ Aucune.
 - Eramet : 3 lues, 1 dans la zone, 1 retenues
 - UNESCO : 5 lues, 5 dans la zone, 5 retenues
 - Pacific International Lines : 10 lues, 10 dans la zone, 4 retenues
-- Plan International : 28 lues, 28 dans la zone, 7 retenues
-- EY : 277 lues, 68 dans la zone, 64 retenues, 56 au-delà du plafond
+- Plan International : 21 lues, 21 dans la zone, 7 retenues
+- EY : 276 lues, 68 dans la zone, 64 retenues, 56 au-delà du plafond
 - B2Gold : 4 lues, 4 dans la zone, 2 retenues
-- Nedbank : 32 lues, 31 dans la zone, 21 retenues, 13 au-delà du plafond
+- Nedbank : 31 lues, 30 dans la zone, 21 retenues, 13 au-delà du plafond
 - Yara : 5 lues, 4 dans la zone, 2 retenues
-- Engie : 607 lues, 3 dans la zone, 3 retenues
-- PNUD : 137 lues, 18 dans la zone, 6 retenues
-- UNFPA : 43 lues, 12 dans la zone, 2 retenues
-- Norwegian Refugee Council : 62 lues, 28 dans la zone, 20 retenues, 10 au-delà du plafond
-- Save the Children : 88 lues, 25 dans la zone, 18 retenues, 8 au-delà du plafond
-- Catholic Relief Services : 57 lues, 24 dans la zone, 20 retenues, 8 au-delà du plafond
-- Barrick : 474 lues, 23 dans la zone, 9 retenues
-- WSP : 4437 lues, 20 dans la zone, 8 retenues, 2 au-delà du plafond
+- Engie : 606 lues, 3 dans la zone, 3 retenues
+- PNUD : 135 lues, 17 dans la zone, 6 retenues
+- UNFPA : 50 lues, 9 dans la zone, 1 retenues
+- Norwegian Refugee Council : 69 lues, 28 dans la zone, 20 retenues, 10 au-delà du plafond
+- Save the Children : 95 lues, 27 dans la zone, 21 retenues, 11 au-delà du plafond
+- Catholic Relief Services : 57 lues, 23 dans la zone, 20 retenues, 8 au-delà du plafond
+- Barrick : 481 lues, 24 dans la zone, 10 retenues
+- WSP : 4448 lues, 20 dans la zone, 8 retenues, 2 au-delà du plafond
 - Safaricom : 2 lues, 2 dans la zone, 2 retenues
 - AGRA : 1 lues, 1 dans la zone, 1 retenues
-- Hilton : 4316 lues, 84 dans la zone, 30 retenues, 24 au-delà du plafond
-- American Bureau of Shipping : 143 lues, 3 dans la zone, 0 retenues
-- Technip Energies : 208 lues, 1 dans la zone, 1 retenues
-- Honeywell : 1206 lues, 14 dans la zone, 9 retenues, 3 au-delà du plafond
-- Nokia : 711 lues, 2 dans la zone, 2 retenues
-- Rawbank : 12 lues, 4 dans la zone, 0 retenues
-- Sun King : 191 lues, 164 dans la zone, 84 retenues, 80 au-delà du plafond
+- Hilton : 4387 lues, 82 dans la zone, 33 retenues, 27 au-delà du plafond
+- American Bureau of Shipping : 145 lues, 3 dans la zone, 0 retenues
+- Technip Energies : 210 lues, 0 dans la zone, 1 retenues
+- Honeywell : 1201 lues, 13 dans la zone, 9 retenues, 3 au-delà du plafond
+- Nokia : 708 lues, 2 dans la zone, 2 retenues
+- Rawbank : 1 lues, 0 dans la zone, 0 retenues
+- Sun King : 189 lues, 162 dans la zone, 84 retenues, 80 au-delà du plafond
 - Globeleq : 2 lues, 2 dans la zone, 2 retenues
 - Flutterwave : 8 lues, 7 dans la zone, 3 retenues
 - Genser Energy : 12 lues, 12 dans la zone, 9 retenues
 - Insuco : 11 lues, 5 dans la zone, 0 retenues
 - Yellow Card : 2 lues, 1 dans la zone, 1 retenues
-- Africa Practice : 4 lues, 0 dans la zone, 1 retenues
+- Africa Practice : 6 lues, 2 dans la zone, 2 retenues
 - Enabling Qapital : 0 lues, 0 dans la zone, 0 retenues
 - Umba : 7 lues, 6 dans la zone, 4 retenues
-- Ria : 79 lues, 6 dans la zone, 3 retenues
-- SpaceX (Starlink) : 3628 lues, 0 dans la zone, 0 retenues
+- Ria : 81 lues, 6 dans la zone, 3 retenues
+- SpaceX (Starlink) : 3638 lues, 0 dans la zone, 0 retenues
 - Coca-Cola : 10 lues, 10 dans la zone, 6 retenues
 - Visa : non lu, HTTPError : HTTP Error 429: Too Many Requests
-- GE Vernova : 12 lues, 11 dans la zone, 11 retenues, 1 au-delà du plafond
+- GE Vernova : non lu, HTTPError : HTTP Error 429: Too Many Requests
 - Fondation Gates : 9 lues, 9 dans la zone, 9 retenues
-- FHI 360 : 10 lues, 9 dans la zone, 7 retenues
+- FHI 360 : non lu, HTTPError : HTTP Error 429: Too Many Requests
 - PATH : 21 lues, 18 dans la zone, 15 retenues, 4 au-delà du plafond
 - Abbott : non lu, HTTPError : HTTP Error 429: Too Many Requests
 - Management Sciences for Health : 15 lues, 10 dans la zone, 10 retenues
@@ -122,61 +122,46 @@ Aucune.
 Aucun.
 
 ## Ajoutées
-- Lubricants Manager, **AXIAN Group** (mg) [lien](https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6085?c=axian-group)
-- Business Development Manager (Third-Party Customers), **Dangote** (Lagos, ng) [lien](https://careers.dangote.com/job/DIL-HQ-Lagos-Business-Development-Manager-%28Third-Party-Customers%29-DIL/1380966357/)
-- District Officer, **Save the Children** (rw) [lien](https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18533)
-- Channel & Distribution Manager, **Hilton** (Le Caire, eg) [lien](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236482)
-- Senior Director, Franchise Operations, Eastern Cluster, East and Central Africa Franchise, **Coca-Cola** (ke) [lien](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Kenya---Kilimanjaro/Senior-Director--Franchise-Operations--Eastern-Cluster--East-and-Central-Africa-Franchise_R-150550)
-- Consultant, Business Operations & Marketing Coordinator-- Candidates with Disabilities Encouraged to Apply, **Coca-Cola** (Le Caire, eg) [lien](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Egypt---Cairo/Consultant--Business-Operations---Marketing-Coordinator---Candidates-with-Disabilities-Encouraged-to-Apply_R-146702)
-- Director, Channel & Commercial Execution, ECAF, **Coca-Cola** (ke) [lien](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Kenya---Kilimanjaro/Director--Channel---Commercial-Execution--ECAF_R-150410)
-- Reliability Engineer, **Coca-Cola** (Le Caire, eg) [lien](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Egypt---Cairo/Reliability-Engineer_R-148387)
-- Maintenance Engineer, **Coca-Cola** (Le Caire, eg) [lien](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Egypt---Cairo/Maintenance-Engineer_R-148354)
-- Lab Analyst (1 Year Contract ), **Coca-Cola** (Le Caire, eg) [lien](https://coke.wd1.myworkdayjobs.com/coca-cola-careers/job/Egypt---Cairo/Lab-Analyst--1-Year-Contract--_R-148355)
-- Lead Project & Tender Sourcing Specialist, **GE Vernova** (Le Caire, eg) [lien](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Lead-Project---Tender-Sourcing-Specialist_R5053760-2)
-- Field Service Engineer, **GE Vernova** (sn) [lien](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Senegal/Field-Service-Engineer_R5044976-2)
-- Indirect Tax Specialist, **GE Vernova** (Le Caire, eg) [lien](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Indirect-Tax-Specialist_R5061435-1)
-- Commercial Counsel — GE Vernova Legal Center of Efficiency, **GE Vernova** (Le Caire, eg) [lien](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Commercial-Counsel---GE-Vernova-Legal-Center-of-Efficiency_R5062527-1)
-- Project Manager, **GE Vernova** (Le Caire, eg) [lien](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Project-Manager_R5061500-2)
-- ABAC Compliance Lead Specialist – MENA, **GE Vernova** (Le Caire, eg) [lien](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/ABAC-Compliance-Lead-Specialist---MENA_R5060636-2)
-- Senior ITO Contract Manager, **GE Vernova** (Le Caire, eg) [lien](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Senior-ITO-Contract-Manager_R5056565-2)
-- Commissioning Specialist, **GE Vernova** (Le Caire, eg) [lien](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Commissioning-Specialist_R5059398-2)
-- Outage Manager, **GE Vernova** (Johannesburg, za) [lien](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Johannesburg/Outage-Manager_R5059683-2)
-- Senior Power Systems Application Engineer, **GE Vernova** (Johannesburg, za) [lien](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Johannesburg/Senior-PSA-Engineer_R5058553-2)
-- Lead Primary Engineer, **GE Vernova** (Le Caire, eg) [lien](https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Cairo/Lead-Primary-Engineer_R5047341-1)
-- Global Recruiting Partner, **Fondation Gates** (Nairobi, ke) [lien](https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Nairobi-Kenya/Global-Recruiting-Partner_B021952-1)
-- Senior Program Officer, Women’s Health Innovations, Nigeria, **Fondation Gates** (Abuja, ng) [lien](https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Abuja-Nigeria/Senior-Program-Officer--Women-s-Health-Innovations--Nigeria_B021950-1)
-- Senior Program Officer, Regional Product Introduction - Women's Health Innovations, **Fondation Gates** (Johannesburg, za) [lien](https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Johannesburg-South-Africa/Senior-Program-Officer--Regional-Product-Introduction---Women-s-Health-Innovations_B021944)
-- Senior Program Officer, Nutrition Data, **Fondation Gates** (Nairobi, ke) [lien](https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Nairobi-Kenya/Senior-Program-Officer--Nutrition-Data_B021947-1)
-- Deputy Director, Strategy Planning and Management - EO & PGRP, **Fondation Gates** (Nairobi, ke) [lien](https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Nairobi-Kenya/Deputy-Director--Strategy-Planning-and-Management---EO---PGRP_B021930-1)
-- Associate Program Officer, Southern Africa (12-month LTE), **Fondation Gates** (Johannesburg, za) [lien](https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Johannesburg-South-Africa/Associate-Program-Officer--Southern-Africa--12-month-LTE-_B021921-1)
-- Senior Program Officer, Novel Technologies – Regional & Transboundary Policy (Africa), **Fondation Gates** (Abuja, ng) [lien](https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Abuja-Nigeria/Senior-Program-Officer--Novel-Technologies---Regional---Transboundary-Policy--Africa-_B021917-1)
-- Senior Program Officer, Nutrition - Nigeria, **Fondation Gates** (Abuja, ng) [lien](https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Abuja-Nigeria/Senior-Program-Officer--Nutrition---Nigeria_B021916)
-- Senior Program Officer, Family Planning - Nigeria, **Fondation Gates** (Abuja, ng) [lien](https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Abuja-Nigeria/Senior-Program-Officer--Family-Planning---Nigeria_B021904)
-- Technical Advisor, Capacity Strengthening and Transition, **FHI 360** (Accra, gh) [lien](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Accra-Ghana/Technical-Advisor--Capacity-Strengthening-and-Transition_Requisition-2026201853-1)
-- Technical Advisor, GHS, **FHI 360** (Accra, gh) [lien](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Accra-Ghana/Technical-Advisor--GHS_Requisition-2026201852)
-- Associate Technical Director, HIV, **FHI 360** (Accra, gh) [lien](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Accra-Ghana/Associate-Technical-Director--HIV_Requisition-2026201850)
-- Senior Strategic Information Advisor, **FHI 360** (Yaoundé, cm) [lien](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Yaounde-Cameroon/Senior-Strategic-Information-Advisor_Requisition-2026201808)
-- Response Preparedness and Outbreak Coordinator, **FHI 360** (Kampala, ug) [lien](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Kampala-Uganda/Response-Preparedness-and-Outbreak-Coordinator_Requisition-2026201799)
-- Technical Advisor – Global Health Security (Outbreak Preparedness and Response), **FHI 360** (Kampala, ug) [lien](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Kampala-Uganda/Technical-Advisor---Global-Health-Security--Outbreak-Preparedness-and-Response-_Requisition-2026201797)
-- Clinical Specialist, **FHI 360** (Accra, gh) [lien](https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Accra-Ghana/Clinical-Specialist_Requisition-2026201264)
-- Malaria Supply Chain Program Officer, AFGHS-PATH Project, **PATH** (Accra, gh) [lien](https://path.wd1.myworkdayjobs.com/External/job/Ghana-Accra-Project-Office/Malaria-Supply-Chain-Program-Officer--AFGHS-PATH-Project_JR3027-1)
-- Senior Technical Advisor, Supply Chain Systems - AFGHS-PATH Project, **PATH** (Accra, gh) [lien](https://path.wd1.myworkdayjobs.com/External/job/Ghana-Accra-Project-Office/Senior-Technical-Advisor--Supply-Chain-Systems---AFGHS-PATH-Project_JR3028)
-- Market Dynamics Program, Senegal Lead, **PATH** (Dakar, sn) [lien](https://path.wd1.myworkdayjobs.com/External/job/Senegal-Dakar-Country-Program-Office/Market-Dynamics-Program--Senegal-Lead_JR2955)
-- Consultant(e) pour la rationalisation du Système d'Information Sanitaire, **PATH** (Dakar, sn) [lien](https://path.wd1.myworkdayjobs.com/External/job/Senegal-Dakar-Country-Program-Office/Consultant-e--pour-la-rationalisation-du-Systme-d-Information-Sanitaire_JR3016)
-- Regional HUB & Country Director, West-Central Africa, **PATH** (Abuja, ng) [lien](https://path.wd1.myworkdayjobs.com/External/job/Nigeria-Abuja-Project-Office/Regional-HUB---Country-Director--West-Central-Africa_JR2636)
-- Project Director, Project Lead and Senior Technical Assistance Advisor to the CCSR, Delivery Unit, **PATH** (Kinshasa, cd) [lien](https://path.wd1.myworkdayjobs.com/External/job/DRC-Kinshasa-Country-Program-Office/Project-Director--Project-Lead-and-Senior-Technical-Assistance-Advisor-to-the-CCSR--Project-Delivery-Unit_JR2979)
-- Program Associate, Delivery Unit, **PATH** (Kinshasa, cd) [lien](https://path.wd1.myworkdayjobs.com/External/job/DRC-Kinshasa-Country-Program-Office/Program-Associate--Delivery-Unit_JR2981)
-- Senior International Accountant, Global Accounting Operations, **PATH** (Kinshasa, cd) [lien](https://path.wd1.myworkdayjobs.com/External/job/DRC-Kinshasa-Country-Program-Office/Senior-International-Accountant--Senior-International-Accountant--Global-Accounting-Operations_JR2568)
-- Program Officer – Triple Elimination, Primary Health Care, Malawi, **PATH** (mw) [lien](https://path.wd1.myworkdayjobs.com/External/job/Malawi-Remote/Program-Officer---Triple-Elimination--Primary-Health-Care--Malawi_JR2963)
-- Monitoring, Evaluation, Accountability and Learning (MEAL) and Research Manager - Integrated Innovation Highway (IIH) Project Ethiopia, **PATH** (Addis-Abeba, et) [lien](https://path.wd1.myworkdayjobs.com/External/job/Ethiopia-Addis-Ababa-Country-Program-Office/Monitoring--Evaluation--Accountability--and-Learning--MEAL--and-Reserach-Advisor--Integrated-Innovation-Highway--IIH--Project-Ethiopia_JR2870)
-- Open Call for Consultants – Health Policy Advocacy and Communications, **PATH** (mw) [lien](https://path.wd1.myworkdayjobs.com/External/job/Malawi-Remote/Open-Call-for-Consultants---Health-Policy-Advocacy-and-Communications_JR2819)
-- Consultant - Digital Family Planning Register/Application, Uganda Country Program, **PATH** (Kampala, ug) [lien](https://path.wd1.myworkdayjobs.com/External/job/Uganda-Kampala-Country-Program-Office/Consultant---Digital-Family-Planning-Register-Application--Uganda-Country-Program_JR2738)
-- Ebola Response Consultant, Epidemic Preparedness and Response, Global Health Programs, **PATH** (cd) [lien](https://path.wd1.myworkdayjobs.com/External/job/Democratic-Republic-of-the-Congo-Remote/Ebola-Response-Consultant--Epidemic-Preparedness-and-Response--Global-Health-Programs_JR2649)
+- Software Developer and eChannel’s Officer, **Ecobank** (mw) [lien](https://fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/1587)
+- Application and Data Security Architect, **Ecobank** (gh) [lien](https://fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/1588)
+- Economist, **Banque mondiale** (Abidjan, ci) [lien](https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39882?c=worldbankgroup)
+- Division Director Senior Advisor/Senior Regional Operations Officer, **Banque mondiale** (Dakar, sn) [lien](https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39975?c=worldbankgroup)
+- Sales Manager (Social&Catering Events), **Accor** (Le Caire, eg) [lien](https://jobs.smartrecruiters.com/accorhotel/744000168882489)
+- Sales Coordinator, **Accor** (Le Caire, eg) [lien](https://jobs.smartrecruiters.com/accorhotel/744000168882139)
+- Sales Manager - Leisure, **Accor** (Le Caire, eg) [lien](https://jobs.smartrecruiters.com/accorhotel/744000168878282)
+- Director Of Revenue, **Accor** (Sharm El-Sheikh, eg) [lien](https://jobs.smartrecruiters.com/accorhotel/744000168873929)
+- General Manager- Movenpick Taba, **Accor** (Taba, eg) [lien](https://jobs.smartrecruiters.com/accorhotel/744000168869879)
+- Director of Revenue, **Accor** (Le Caire, eg) [lien](https://jobs.smartrecruiters.com/accorhotel/744000168779299)
+- Directeur de la restauration, **Accor** (Cotonou, bj) [lien](https://jobs.smartrecruiters.com/accorhotel/744000168768060)
+- Deputy Head of Finance DCT (Gboko & Okeplla), **Dangote** (Gboko DCT, ng) [lien](https://careers.dangote.com/job/Gboko-DCT-Deputy-Head-of-Finance-DCT-%28Gboko-&-Okeplla%29-Gbok/1328132957/)
+- Procurement officer (local), **Dangote** (Lagos, ng) [lien](https://careers.dangote.com/job/DIL-HQ-Lagos-Procurement-officer-%28local%29-DIL/1381015257/)
+- Dredging Contracts Manager, **Dangote** (Lagos, ng) [lien](https://careers.dangote.com/job/DIL-HQ-Lagos-Dredging-Contracts-Manager-DIL/1380970457/)
+- Lead Operational Technology & Data, **Dangote** (Lagos, ng) [lien](https://careers.dangote.com/job/DIL-HQ-Lagos-Lead-Operational-Technology-&-Data-DIL/1380972357/)
+- Comptable confirmé / fiscaliste, **AGL** (ci) [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-comptable-confirme-fiscaliste_10815.aspx)
+- Finance Manager, **Reckitt** (Lagos, ng) [lien](https://careers.reckitt.com/job/Lagos-Mainland-Finance-Manager-Lago-NA/1467113533/)
+- Regional Sales Head, **Airtel Africa** (ke) [lien](https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/964)
+- Project Officer, **PUR** (Abidjan, ci) [lien](https://pur.recruitee.com/o/project-officer-2027)
+- Chargé de recrutement senior, **Banque Islamique du Sénégal** (Dakar, sn) [lien](https://sociumjob.com/jobs/charge-de-recrutement-senior-hf-banque-islamique-du-senegal-1798104095123)
+- Programme management officer, P4, **ONU** (Nairobi, ke) [lien](https://careers.un.org/jobSearchDescription/290287?language=en)
+- Infrastructure Investment Analyst - Senegal - 2027, **Meridiam** (Dakar, sn) [lien](https://careers.meridiam.com/o/infrastructure-investment-analyst-senegal-2027)
+- Deputy Director – Operations and Quality Implementation, **Save the Children** (et) [lien](https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18515)
+- Risk and Compliance Officer, **Save the Children** (eg) [lien](https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18517)
+- MHPSS Officer - RDPP Project, **Save the Children** (eg) [lien](https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18520)
+- Power Projects Manager, **Barrick** (Kalumbila, zm) [lien](https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243729)
+- Chief Engineer, **Hilton** (N'Djamena, td) [lien](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236502)
+- Head Bar, **Hilton** (Le Caire, eg) [lien](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236570)
+- L&D Manager, **Hilton** (Le Caire, eg) [lien](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236581)
+- Finance Associate, **Africa Practice** (Nairobi, ke) [lien](https://africapractice.bamboohr.com/careers/84)
+- Finance Associate, **Africa Practice** (Johannesburg, za) [lien](https://africapractice.bamboohr.com/careers/85)
 - Regional Clinical Officer 3, REACH Malaria, **PATH** (et) [lien](https://path.wd1.myworkdayjobs.com/External/job/Ethiopia-Remote/Regional-Clinical-Officer-3--REACH-Malaria_JR2083)
-- Regional Clinical Officer, REACH Malaria, **PATH** (et) [lien](https://path.wd1.myworkdayjobs.com/External/job/Ethiopia-Remote/Regional-Clinical-Officer--REACH-Malaria_JR2082)
-- Regional Clinical Officer, REACH Malaria, **PATH** (et) [lien](https://path.wd1.myworkdayjobs.com/External/job/Ethiopia-Remote/Regional-Clinical-Officer--REACH-Malaria_JR2081)
 
 ## Retirées
+- Engineer devops/cloud, **AXIAN Group** (Antananarivo, mg) [lien](https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5943?c=axian-group) : date limite passée
+- Ingénieur GC Backbone FO, **AXIAN Group** (Antananarivo, mg) [lien](https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5907?c=axian-group) : date limite passée
+- Account Manager - Account Manager, **MTN** (Bloemfontein, za) [lien](https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8043) : retirée par l'employeur
+- Directeur (trice) d’agence immobilière, **Koffi & Diabaté Group** (Abidjan, ci) [lien](https://sociumjob.com/jobs/directeur-(trice)-d'agence-immobiliere-koffi-and-diabate-group-1795431038980) : date limite passée
+- Consultant(e) expert(e) international(e) chargé(e) de monter un dossier d'appel d'offres (dao) pour la selection d'une firme de gestion des ressources humaines (recrutement, suivi des presences et paie), **UNFPA** (Kinshasa, cd) [lien](https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2003/job/38610) : date limite passée
+- Lead Advisor / Advisor, Public Policy & Collectives, **Africa Practice** (Johannesburg, za) [lien](https://africapractice.bamboohr.com/careers/79) : retirée par l'employeur
 - Regional Clinical Officer 3, REACH Malaria, **PATH** (et) [lien](https://path.wd1.myworkdayjobs.com/External/job/Ethiopia-Remote/Regional-Clinical-Officer-3--REACH-Malaria_JR2083) : trop ancienne
 
 ## À trancher
@@ -189,13 +174,15 @@ Aucun.
 - Electrical Deployments Lead, **Zipline** (Abidjan, Côte d’Ivoire) : recrutement local possible [lien](https://www.zipline.com/open-roles/8007305003?gh_jid=8007305003)
 - Electrical Deployments Lead, **Zipline** (Lagos, Nigeria) : recrutement local possible [lien](https://www.zipline.com/open-roles/8006687003?gh_jid=8006687003)
 - Executive Secreatry, **Accor** (Hurghada, EG) : intitulé ambigu [lien](https://jobs.smartrecruiters.com/accorhotel/744000161304601)
+- Sales Trainer, **M-KOPA** (Ghana ; Takoradi ) : intitulé ambigu [lien](https://jobs.ashbyhq.com/M-KOPA/c321d581-718a-4e40-bc56-0730c4c8a63f)
 - Program Director, Mozambique, **GiveDirectly** (Maputo) : recrutement local possible [lien](https://job-boards.greenhouse.io/givedirectly/jobs/4753612005)
 - Service Support, West Africa, **Dangote** (DIL HQ-Lagos, DIL HQ-Lagos) : intitulé ambigu [lien](https://careers.dangote.com/job/DIL-HQ-Lagos-Service-Support-%2C-West-Africa-DIL/1380894057/)
 - Driller, **Dangote** (Mtwara Plant Tanzania, Mtwara Plant Tanz) : intitulé ambigu [lien](https://careers.dangote.com/job/Mtwara-Plant-Tanzania-Driller-Mtwa/1380654657/)
+- Signaller (banksman), **AGL** (- Ouganda) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-signaller-banksman-m-f_10817.aspx)
+- Riggers, **AGL** (- Ouganda) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-riggers-m-f_10816.aspx)
 - Conducteur de chargeuse sur pneus, **AGL** (- Cameroun) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-conducteur-de-chargeuse-sur-pneus-h-f_10790.aspx)
 - OTHER, **AGL** (- Kenya) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-other-m-f_10785.aspx)
 - Electrotechnicien, **AGL** (- Sénégal) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-electrotechnicien_9132.aspx)
-- Insight Sales-Customer Service, **AGL** (- Sénégal) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-insight-sales-customer-service_10766.aspx)
 - Cargo Drawer, **AGL** (- Afrique du sud) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-cargo-drawer-m-f_10757.aspx)
 - Assistente administrativo das oficinas, **AGL** (- Mozambique) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-assistente-administrativo-das-oficinas-m-f_10755.aspx)
 - Conducteur reachteaker, **AGL** (- Gabon) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-conducteur-reachteaker-h-f_10747.aspx)
@@ -221,12 +208,12 @@ Aucun.
 - Préparateur & analyse, **AGL** (- Gabon) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-preparateur-analyse-h-f_10468.aspx)
 - Declarant-ant, **AGL** (- Kenya) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-declarant-ant-m-f_10409.aspx)
 - Électromécaniciens, **AGL** (Abidjan - Côte d'Ivoire) : intitulé ambigu [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-electromecaniciens_10377.aspx)
+- Attache (e) commercial (e), **CFAO** (Lomé) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-attache-e-commercial-e-h-f_4399.aspx)
 - Caissiere, **CFAO** (Abidjan) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-caissiere-h-f_4450.aspx)
 - Commercial vehicule neuf, **CFAO** (Antananarivo) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-commercial-vehicule-neuf-h-f_4442.aspx)
 - Corporate Planning Co-ordinator, **CFAO** (Lusaka) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-corporate-planning-co-ordinator-m-f_4421.aspx)
 - Product Support, **CFAO** ( ; Réf. : CFAO EQUIPMENT SOUTH AFRICA PR) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-product-support-m-f_4418.aspx)
 - Commercial vehicule neuf equipement, **CFAO** (Antananarivo) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-commercial-vehicule-neuf-equipement-h-f_4405.aspx)
-- Attache (e) commercial (e), **CFAO** (Lomé) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-attache-e-commercial-e-h-f_4399.aspx)
 - Commercial byd, **CFAO** (Abidjan) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-commercial-byd-h-f_3489.aspx)
 - Parts Storeman, **CFAO** (Gqeberha ; Réf. : CFAO EQUIPMENT SOUTH A) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-parts-storeman-m-f_4347.aspx)
 - Parts Counterhand, **CFAO** (KuGompo City ; Réf. : CFAO EQUIPMENT SOU) : intitulé ambigu [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-parts-counterhand-m-f_4345.aspx)
@@ -245,7 +232,6 @@ Aucun.
 - Gerente de Desenvolvimento de Negócios, **DHL** (Luanda, Angola) : intitulé ambigu [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV393690ENGLOBALEXTERNAL/)
 - Customer Service Gateway - Backline, **DHL** (Cairo, Egypt) : intitulé ambigu [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV391784ENGLOBALEXTERNAL/)
 - SAP Superuser WM/EWM, **Reckitt** (Johannesburg, Gauteng, ZA, N/A) : intitulé ambigu [lien](https://careers.reckitt.com/job/Johannesburg-SAP-Superuser-WMEWM-Gaut-NA/1465361033/)
-- New Product Implementation Executive - Smartcash PSB, **Airtel Africa** (Nigeria, NG) : intitulé ambigu [lien](https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/963)
 - Caissiers, **Coris Bank** (Burkina Faso, BF) : intitulé ambigu [lien](https://ekhw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397)
 - Dispatcher, **Vivo Energy** (Antananarivo, MG) : intitulé ambigu [lien](https://apply.workable.com/j/6EA254D8D8)
 - Young Talent Program, **Vivo Energy** (Kigali, RW) : intitulé ambigu [lien](https://apply.workable.com/j/AAD436AD67)
@@ -259,7 +245,6 @@ Aucun.
 - Commercial (e) - Badalabougou (Bamako)-MALI, **Lapaire** (Bamako, Badalabougou, Mali) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/Eqqe1csq5f/Commercial-e--Badalabougou-BamakoMALI)
 - Commercial (e) - Sebenikro (Bamako)-MALI, **Lapaire** (Bamako, Sebenikro, Mali) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/r3yxSHo029/Commercial-e--Sebenikro-BamakoMALI)
 - Commercial (e) Externe - Agnibilékro (Côte d'Ivoire), **Lapaire** (Agnibilékro, Agnibilékro, Côte d'Ivoire) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/fgVVF0Iuw0/Commercial-e-Externe-Agnibilkro-Cte-DIvoire)
-- Commercial (e) - Parakou, Bénin, **Lapaire** (Parakou, Parakou, Benin) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/ybYg4y3EO6/Commercial-e--Parakou-Bnin)
 - Commercial (e) - Totsi(Lomé), Togo, **Lapaire** (Lomé, Totsi, Togo) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/4UM5TTGbto/Commercial-e--TotsiLom-Togo)
 - Commercial (e) Externe - Treichville Arras, Abidjan, **Lapaire** (Abidjan, Treichville Arras, Côte d'Ivoir) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/ui1gz3gvIv/Commercial-e-Externe-Treichville-Arras-Abidjan)
 - Commercial(e) - Mariste Dakar, Sénégal, **Lapaire** (Dakar, Mariste, Senegal) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/PqQRorZmM5/Commerciale--Mariste-Dakar-Sngal)
@@ -296,8 +281,8 @@ Aucun.
 - Wheat Operation Executive, **Olam Agri** (NG) : intitulé ambigu [lien](https://careers.olamagri.com/job/Wheat-Operation-Executive/61128844/)
 - (CDI) Business Development Executive, **Pacific International Lines** (Côte d'Ivoire) : intitulé ambigu [lien](https://careers.pilship.com/job/%28CDI%29-Business-Development-Executive/61652344/)
 - (CMR) Customer Service Executive, **Pacific International Lines** (Cameroon) : intitulé ambigu [lien](https://careers.pilship.com/job/%28CMR%29-Customer-Service-Executive/61774944/)
-- (SA) National Dry Customer Service Executive (JNB), **Pacific International Lines** (South Africa) : intitulé ambigu [lien](https://careers.pilship.com/job/%28SA%29-National-Dry-Customer-Service-Executive-%28JNB%29/62618844/)
 - (SA) Intermodal Executive (DUR), **Pacific International Lines** (South Africa) : intitulé ambigu [lien](https://careers.pilship.com/job/%28SA%29-Intermodal-Executive-%28DUR%29/62618744/)
+- (SA) National Dry Customer Service Executive (JNB), **Pacific International Lines** (South Africa) : intitulé ambigu [lien](https://careers.pilship.com/job/%28SA%29-National-Dry-Customer-Service-Executive-%28JNB%29/62618844/)
 - Caseworkers, UNHCR - livelihood (Alex. and Aswan), **Plan International** (Egypt) : intitulé ambigu [lien](https://jobs.plan-international.org/job/Alex_-&-Aswan-Caseworkers%2C-UNHCR-livelihood-%28Alex_-and-Aswan%29/1468680433/)
 - Staff, FAAS, **EY** (Lagos, NG) : intitulé ambigu [lien](https://careers.ey.com/ey/job/Lagos-Staff%2C-FAAS/1454814033/)
 - Staff, ITTS-Transfer Pricing, **EY** (Lagos, NG) : intitulé ambigu [lien](https://careers.ey.com/ey/job/Lagos-Staff-%2C-ITTS-Transfer-Pricing/1378917033/)
@@ -305,9 +290,8 @@ Aucun.
 - Medical Coordinators, **Save the Children** (Egypt, EG) : intitulé ambigu [lien](https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17311)
 - Coordenador - Finanças e Gestão de Awards (Cabo Delgao - Pemba), **Save the Children** (Mozambique, MZ) : intitulé ambigu [lien](https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18464)
 - Mine Foreman, **Barrick** (Kenieba, Western Mali, Mali, ML) : intitulé ambigu [lien](https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/238780)
-- Technical Trainer - OHS, **Barrick** (Tarime, Mara Region, Tanzania, United Re) : intitulé ambigu [lien](https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243635)
 - Underground Mine Foreman, **Barrick** (Tarime, Mara Region, Tanzania, United Re) : intitulé ambigu [lien](https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243676)
-- Switchboard Telephonist, **Hilton** (Cairo, Egypt, EG) : intitulé ambigu [lien](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/234595)
+- Technical Trainer - OHS, **Barrick** (Tarime, Mara Region, Tanzania, United Re) : intitulé ambigu [lien](https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243635)
 - Hostess, **Hilton** (Sharm el-Sheikh, South Sinai, Egypt, EG) : intitulé ambigu [lien](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/230663)
 - In Room Dining Order Taker - Waldorf Astoria Cairo Heliopolis, **Hilton** (Cairo, Egypt, EG) : intitulé ambigu [lien](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/232442)
 - Surveyor II, **American Bureau of Shipping** (Cameroon, CM) : intitulé ambigu [lien](https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4978)
@@ -347,11 +331,14 @@ Aucun.
 - Sun King Store Executive, Abong Mbang., **Sun King** (Cameroon) : intitulé ambigu [lien](https://sunking.pinpointhq.com/en/postings/da6dec87-f4d2-4557-862b-01f29385261c)
 
 ## Écartées
-- trop ancienne : 887
-- poste hors cible : 701
-- réservée aux nationaux : 56
-- réservée aux candidats internes : 24
+- trop ancienne : 878
+- poste hors cible : 691
+- réservée aux nationaux : 43
+- réservée aux candidats internes : 21
 - date limite passée : 15
+- Rawbank non lu : 1
 - Visa non lu : 1
+- GE Vernova non lu : 1
+- FHI 360 non lu : 1
 - Abbott non lu : 1
 - Procter & Gamble non lu : 1
