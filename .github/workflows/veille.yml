@@ -1,0 +1,26 @@
+name: Le robot est-il passé ?
+on:
+  schedule:
+    - cron: '23 19 * * *'   # 20 h 23 à Paris l'hiver, 21 h 23 l'été : après le robot, même quand GitHub le lance en retard
+  workflow_dispatch:
+    inputs:
+      heures: { description: "Alerter si le dernier passage réussi date de plus de… heures (0 = test du mail)", default: '28' }
+permissions:
+  actions: read
+  issues: write
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}', HEURES: "${{ inputs.heures || '28' }}" }
+        run: |
+          dernier=$(gh api "repos/$GH_REPO/actions/workflows/offres.yml/runs?status=success&per_page=1" -q '.workflow_runs[0].run_started_at // empty')
+          [ -n "$dernier" ] && age=$(( ($(date +%s) - $(date -d "$dernier" +%s)) / 3600 )) || age=9999
+          echo "Dernier passage réussi : ${dernier:-aucun}, il y a $age h (limite : $HEURES h)"
+          [ "$age" -lt "$HEURES" ] && exit 0
+          quand=$([ -n "$dernier" ] && TZ=Europe/Paris date -d "$dernier" '+%d/%m à %H h %M' || echo "inconnu")
+          titre="Dara Jobs, le robot n'est pas passé"; [ "$HEURES" = 0 ] && titre="Dara Jobs, test : le robot n'est pas passé"
+          corps=$(printf '%s\n' "- Dernier passage réussi : $quand (heure de Paris)." "- Le site reste en ligne, mais ses offres ne sont plus mises à jour." "- À faire : ouvrir https://github.com/$GH_REPO/actions/workflows/offres.yml et cliquer sur « Run workflow », ou le demander à Claude.")
+          [ "$HEURES" = 0 ] && corps=$(printf '%s\n\n%s' "Ceci est un test, tout va bien." "$corps")
+          gh issue create --title "$titre" --body "$(printf '%s\n\n@lejooe' "$corps")" --assignee lejooe
