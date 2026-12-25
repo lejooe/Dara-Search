@@ -313,6 +313,19 @@
 "g": "e"
 },
 {
+"t": "Marketing Coordinator",
+"e": "Hilton",
+"v": "Alexandria",
+"c": [
+"eg"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-12-25",
+"u": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236643",
+"g": "e"
+},
+{
 "t": "Software Developer and eChannel’s Officer",
 "e": "Ecobank",
 "v": "",
@@ -340,16 +353,16 @@
 "g": "e"
 },
 {
-"t": "Sales Manager (Social&Catering Events)",
+"t": "Sales Coordinator",
 "e": "Accor",
 "v": "Le Caire",
 "c": [
 "eg"
 ],
 "f": "Commercial et marketing",
-"n": "c",
+"n": "j",
 "d": "2026-12-24",
-"u": "https://jobs.smartrecruiters.com/accorhotel/744000168882489",
+"u": "https://jobs.smartrecruiters.com/accorhotel/744000168882139",
 "g": "e"
 },
 {
@@ -484,16 +497,16 @@
 "g": "e"
 },
 {
-"t": "Sales Coordinator",
+"t": "Sales Manager - Leisure",
 "e": "Accor",
 "v": "Le Caire",
 "c": [
 "eg"
 ],
 "f": "Commercial et marketing",
-"n": "j",
+"n": "c",
 "d": "2026-12-24",
-"u": "https://jobs.smartrecruiters.com/accorhotel/744000168882139",
+"u": "https://jobs.smartrecruiters.com/accorhotel/744000168878282",
 "g": "e"
 },
 {
@@ -537,16 +550,16 @@
 "g": "e"
 },
 {
-"t": "Sales Manager - Leisure",
+"t": "Director Of Revenue",
 "e": "Accor",
-"v": "Le Caire",
+"v": "Sharm El-Sheikh",
 "c": [
 "eg"
 ],
 "f": "Commercial et marketing",
 "n": "c",
 "d": "2026-12-24",
-"u": "https://jobs.smartrecruiters.com/accorhotel/744000168878282",
+"u": "https://jobs.smartrecruiters.com/accorhotel/744000168873929",
 "g": "e"
 },
 {
@@ -577,16 +590,16 @@
 "g": "e"
 },
 {
-"t": "Director Of Revenue",
+"t": "General Manager- Movenpick Taba",
 "e": "Accor",
-"v": "Sharm El-Sheikh",
+"v": "Taba",
 "c": [
 "eg"
 ],
-"f": "Commercial et marketing",
+"f": "Direction générale",
 "n": "c",
 "d": "2026-12-24",
-"u": "https://jobs.smartrecruiters.com/accorhotel/744000168873929",
+"u": "https://jobs.smartrecruiters.com/accorhotel/744000168869879",
 "g": "e"
 },
 {
@@ -604,16 +617,16 @@
 "g": "e"
 },
 {
-"t": "General Manager- Movenpick Taba",
+"t": "General Manager - Movenpick El Sokhna",
 "e": "Accor",
-"v": "Taba",
+"v": "Ein El Sokhna",
 "c": [
 "eg"
 ],
 "f": "Direction générale",
 "n": "c",
 "d": "2026-12-24",
-"u": "https://jobs.smartrecruiters.com/accorhotel/744000168869879",
+"u": "https://jobs.smartrecruiters.com/accorhotel/744000168906919",
 "g": "e"
 },
 {
@@ -949,6 +962,18 @@
 "u": "https://jobs.engie.com/job/Talent-&amp;-Acquisition-Specialist/72163-en_US/",
 "i": 1,
 "g": "e"
+},
+{
+"t": "Information Management Officer (Nationals Only)",
+"e": "PNUD",
+"v": "Bamako",
+"c": [
+"ml"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38796"
 },
 {
 "t": "Risk & Compliance Analyst, Juba, South Sudan, P-2",
@@ -3495,19 +3520,6 @@
 "g": "e"
 },
 {
-"t": "Sales Manager (Based in Cairo)",
-"e": "Hilton",
-"v": "Alexandria",
-"c": [
-"eg"
-],
-"f": "Commercial et marketing",
-"n": "c",
-"d": "2026-12-20",
-"u": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/229751",
-"g": "e"
-},
-{
 "t": "Quality Health and Safety Stream Manager",
 "e": "Nokia",
 "v": "",
@@ -3656,19 +3668,6 @@
 "n": "c",
 "d": "2026-12-19",
 "u": "https://jobs.nedbank.co.za/job/Johannesburg-Manager-Master-&-Reference-Data-Management/1418818133/",
-"g": "e"
-},
-{
-"t": "Heavy Mobile Equipment Manager - Ultra Class",
-"e": "Barrick",
-"v": "Kalumbila",
-"c": [
-"zm"
-],
-"f": "Ingénierie et technique",
-"n": "c",
-"d": "2026-12-19",
-"u": "https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243679",
 "g": "e"
 },
 {
@@ -5091,6 +5090,20 @@
 "g": "f"
 },
 {
+"t": "Human rights officer, P3",
+"e": "ONU",
+"v": "Pretoria",
+"c": [
+"za"
+],
+"f": "Programmes, santé et éducation",
+"n": "c",
+"d": "2026-12-15",
+"u": "https://careers.un.org/jobSearchDescription/289134?language=en",
+"l": "2027-01-29",
+"g": "f"
+},
+{
 "t": "Monitoring and Evaluation Officer CAR Kaga Bandoro",
 "e": "Norwegian Refugee Council",
 "v": "Kaga Bandoro",
@@ -5541,33 +5554,6 @@
 "g": "e"
 },
 {
-"t": "Chief Financial Officer - Uganda",
-"e": "Standard Chartered",
-"v": "Kampala",
-"c": [
-"ug"
-],
-"f": "Finance et risque",
-"n": "c",
-"d": "2026-12-11",
-"u": "https://jobs.standardchartered.com/job/Chief-Financial-Officer-Uganda/67957-en_GB/",
-"g": "e"
-},
-{
-"t": "Responsable middle office",
-"e": "Société Ivoirienne de Banque",
-"v": "Abidjan",
-"c": [
-"ci"
-],
-"f": "Finance et risque",
-"n": "c",
-"d": "2026-12-11",
-"u": "https://sociumjob.com/jobs/responsable-middle-office-(hf)-societe-ivoirienne-de-banque-1793296128926",
-"l": "2026-12-25",
-"g": "f"
-},
-{
 "t": "Human rights officer, P3",
 "e": "ONU",
 "v": "Goma",
@@ -5702,19 +5688,6 @@
 "g": "f"
 },
 {
-"t": "Insurance Specialist",
-"e": "Standard Chartered",
-"v": "Nairobi",
-"c": [
-"ke"
-],
-"f": "Finance et risque",
-"n": "j",
-"d": "2026-12-11",
-"u": "https://jobs.standardchartered.com/job/Insurance-Specialist/67800-en_GB/",
-"g": "e"
-},
-{
 "t": "Deputy Chief of Party I",
 "e": "Catholic Relief Services",
 "v": "",
@@ -5835,19 +5808,6 @@
 "g": "f"
 },
 {
-"t": "Food Safety Coordinator",
-"e": "Nestlé",
-"v": "Abidjan",
-"c": [
-"ci"
-],
-"f": "Opérations et logistique",
-"n": "j",
-"d": "2026-12-10",
-"u": "https://jobdetails.nestle.com/job/Abidjan-Food-Safety-Coordinator-9999/1465246033/",
-"g": "f"
-},
-{
 "t": "E T Consultant -Social Development Specialist",
 "e": "Banque mondiale",
 "v": "Lagos",
@@ -5860,19 +5820,6 @@
 "u": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39756?c=worldbankgroup",
 "l": "2027-01-01",
 "g": "e"
-},
-{
-"t": "Customer Care Manager CMA CGM Guinea",
-"e": "CMA CGM",
-"v": "Conakry",
-"c": [
-"gn"
-],
-"f": "Commercial et marketing",
-"n": "c",
-"d": "2026-12-10",
-"u": "https://jobs.cmacgm-group.com/job/Customer-Care-Manager-CMA-CGM-Guinea-%28HF%29/595802-en_GB/",
-"g": "f"
 },
 {
 "t": "Ethiopia Financial Advisory Services Specialist",
@@ -5938,20 +5885,6 @@
 "d": "2026-12-10",
 "u": "https://careers.reckitt.com/job/Lagos-Mainland-SSA-Regional-Security-Manager-Lago-NA/1456455933/",
 "g": "e"
-},
-{
-"t": "Information management officer, P3",
-"e": "ONU",
-"v": "Kinshasa",
-"c": [
-"cd"
-],
-"f": "Données et produit",
-"n": "c",
-"d": "2026-12-10",
-"u": "https://careers.un.org/jobSearchDescription/290186?language=en",
-"l": "2026-12-25",
-"g": "f"
 },
 {
 "t": "Responsable de Recherche pour la République Démocratique de Congo, basé.e à Goma",
@@ -6029,19 +5962,6 @@
 "n": "c",
 "d": "2026-12-10",
 "u": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Abuja-Nigeria/Senior-Program-Officer--Novel-Technologies---Regional---Transboundary-Policy--Africa-_B021917-1"
-},
-{
-"t": "Consumer Engagement Analyst",
-"e": "Nestlé",
-"v": "Accra",
-"c": [
-"gh"
-],
-"f": "Données et produit",
-"n": "j",
-"d": "2026-12-10",
-"u": "https://jobdetails.nestle.com/job/Accra-Consumer-Engagement-Analyst/1465049233/",
-"g": "f"
 },
 {
 "t": "Délégué conformité",
@@ -6567,16 +6487,18 @@
 "g": "e"
 },
 {
-"t": "Deputy Procurement Director",
+"t": "Operation manager",
 "e": "AXIAN Group",
-"v": "Antananarivo",
+"v": "",
 "c": [
 "mg"
 ],
 "f": "Opérations et logistique",
 "n": "c",
 "d": "2026-12-07",
-"u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6012?c=axian-group"
+"u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6014?c=axian-group",
+"l": "2026-12-31",
+"g": "f"
 },
 {
 "t": "Ingénieur qualité SMI Chantier",
@@ -6589,20 +6511,6 @@
 "n": "j",
 "d": "2026-12-07",
 "u": "https://jobs.vinci.com/en/job/n-djamena/ingenieur-qualite-smi-chantier-f-h/1440/47574299008",
-"g": "f"
-},
-{
-"t": "Operation manager",
-"e": "AXIAN Group",
-"v": "",
-"c": [
-"mg"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-07",
-"u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6014?c=axian-group",
-"l": "2026-12-31",
 "g": "f"
 },
 {
@@ -6980,19 +6888,6 @@
 "u": "https://path.wd1.myworkdayjobs.com/External/job/DRC-Kinshasa-Country-Program-Office/Project-Director--Project-Lead-and-Senior-Technical-Assistance-Advisor-to-the-CCSR--Project-Delivery-Unit_JR2979"
 },
 {
-"t": "Tax Associate",
-"e": "Nestlé",
-"v": "Le Caire",
-"c": [
-"eg"
-],
-"f": "Finance et risque",
-"n": "j",
-"d": "2026-12-03",
-"u": "https://jobdetails.nestle.com/job/Cairo-Tax-Associate/1462881133/",
-"g": "e"
-},
-{
 "t": "Program Associate, Delivery Unit",
 "e": "PATH",
 "v": "Kinshasa",
@@ -7015,6 +6910,20 @@
 "n": "c",
 "d": "2026-12-03",
 "u": "https://path.wd1.myworkdayjobs.com/External/job/DRC-Kinshasa-Country-Program-Office/Senior-International-Accountant--Senior-International-Accountant--Global-Accounting-Operations_JR2568"
+},
+{
+"t": "Fraud Analyst",
+"e": "AXIAN Group",
+"v": "",
+"c": [
+"mg"
+],
+"f": "Juridique et conformité",
+"n": "j",
+"d": "2026-12-02",
+"u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5992?c=axian-group",
+"l": "2027-03-31",
+"g": "f"
 },
 {
 "t": "Merchant Acquisition Specialist",

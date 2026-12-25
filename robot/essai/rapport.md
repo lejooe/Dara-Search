@@ -1,28 +1,25 @@
 # Robot Dara Jobs, 2026-12-25 (publier)
 
-**684 offres, dont 346 en Afrique francophone.** Ajoutées : 52. Retirées : 29. À trancher : 162.
+**662 offres, dont 340 en Afrique francophone.** Ajoutées : 2. Retirées : 26. À trancher : 161.
 
 ## Alertes
-- Nestlé : 3 offres sur 7 ont disparu d'un coup. Rien n'est retiré (jour 1 sur 3).
-- PNUD : 3 offres sur 6 ont disparu d'un coup. Rien n'est retiré (jour 2 sur 3).
-- Barrick : 4 offres sur 10 ont disparu d'un coup. Rien n'est retiré (jour 1 sur 3).
-- Rawbank : liste anormalement courte (1 au lieu de 12), 2 jours de suite. Offres de la veille conservées.
-- Management Sciences for Health : 5 offres sur 10 ont disparu d'un coup. Rien n'est retiré (jour 1 sur 3).
+- Rawbank : 1 offres lues au lieu de 12 la veille. Les absentes sont retirées, à vérifier.
+- PATH : HTTPError : HTTP Error 429: Too Many Requests, 2 jours de suite. Offres de la veille conservées.
 
 ## Sources
-- AXIAN Group : 276 lues, 251 dans la zone, 122 retenues, 93 au-delà du plafond
-- Wave : 70 lues, 62 dans la zone, 39 retenues, 19 au-delà du plafond
+- AXIAN Group : 276 lues, 251 dans la zone, 121 retenues, 92 au-delà du plafond
+- Wave : 70 lues, 62 dans la zone, 38 retenues, 18 au-delà du plafond
 - Ecobank : 17 lues, 17 dans la zone, 13 retenues, 3 au-delà du plafond
-- Nestlé : 20 lues, 12 dans la zone, 7 retenues
+- Nestlé : 20 lues, 12 dans la zone, 4 retenues
 - Barry Callebaut : 3 lues, 3 dans la zone, 2 retenues
 - ofi : 13 lues, 5 dans la zone, 4 retenues
 - BERD : 1 lues, 1 dans la zone, 0 retenues
 - Banque mondiale : 102 lues, 14 dans la zone, 10 retenues
-- CMA CGM : 879 lues, 10 dans la zone, 3 retenues
+- CMA CGM : 879 lues, 10 dans la zone, 2 retenues
 - Jumia : 25 lues, 23 dans la zone, 18 retenues, 8 au-delà du plafond
 - One Acre Fund : 54 lues, 43 dans la zone, 6 retenues
 - Zipline : 251 lues, 29 dans la zone, 11 retenues, 1 au-delà du plafond
-- Accor : 5191 lues, 146 dans la zone, 44 retenues, 30 au-delà du plafond
+- Accor : 5106 lues, 145 dans la zone, 42 retenues, 29 au-delà du plafond
 - M-KOPA : 47 lues, 28 dans la zone, 18 retenues, 8 au-delà du plafond
 - Moniepoint : 48 lues, 31 dans la zone, 14 retenues, 4 au-delà du plafond
 - Louis Dreyfus Company : 378 lues, 2 dans la zone, 2 retenues
@@ -31,19 +28,19 @@
 - GiveDirectly : 25 lues, 8 dans la zone, 3 retenues
 - Luno : 8 lues, 5 dans la zone, 5 retenues
 - Ozow : 14 lues, 14 dans la zone, 12 retenues, 2 au-delà du plafond
-- Dangote : 177 lues, 123 dans la zone, 79 retenues, 69 au-delà du plafond
+- Dangote : 177 lues, 123 dans la zone, 73 retenues, 63 au-delà du plafond
 - AGL : 626 lues, 591 dans la zone, 134 retenues, 106 au-delà du plafond
 - CFAO : 338 lues, 259 dans la zone, 44 retenues, 27 au-delà du plafond
 - Perenco : 14 lues, 5 dans la zone, 0 retenues
 - Orange : 95 lues, 95 dans la zone, 84 retenues, 42 au-delà du plafond
-- DHL : 57 lues, 57 dans la zone, 21 retenues, 11 au-delà du plafond
+- DHL : 57 lues, 57 dans la zone, 19 retenues, 9 au-delà du plafond
 - VINCI : 5826 lues, 17 dans la zone, 13 retenues
 - Alstom : 31 lues, 31 dans la zone, 29 retenues, 19 au-delà du plafond
 - Reckitt : 8 lues, 6 dans la zone, 5 retenues
 - Bureau Veritas : 599 lues, 3 dans la zone, 1 retenues
 - Kuehne+Nagel : 40 lues, 3 dans la zone, 0 retenues
-- Standard Chartered : 1056 lues, 3 dans la zone, 4 retenues
-- MTN : 19 lues, 19 dans la zone, 17 retenues, 7 au-delà du plafond
+- Standard Chartered : 1056 lues, 3 dans la zone, 2 retenues
+- MTN : 19 lues, 19 dans la zone, 16 retenues, 6 au-delà du plafond
 - Airtel Africa : 8 lues, 8 dans la zone, 8 retenues
 - Coris Bank : 6 lues, 6 dans la zone, 2 retenues
 - Vivo Energy : 26 lues, 21 dans la zone, 4 retenues
@@ -57,9 +54,9 @@
 - PUR : 9 lues, 4 dans la zone, 3 retenues
 - Thunes : 39 lues, 2 dans la zone, 2 retenues
 - Alan : 119 lues, 3 dans la zone, 2 retenues
-- SociumJob : 124 lues, 118 dans la zone, 19 retenues
-- TotalEnergies : 1137 lues, 48 dans la zone, 21 retenues, 6 au-delà du plafond
-- ONU : 186 lues, 22 dans la zone, 22 retenues, 11 au-delà du plafond
+- SociumJob : 124 lues, 118 dans la zone, 18 retenues
+- TotalEnergies : 1137 lues, 48 dans la zone, 20 retenues, 5 au-delà du plafond
+- ONU : 186 lues, 22 dans la zone, 19 retenues, 8 au-delà du plafond
 - Endeavour Mining : 14 lues, 13 dans la zone, 11 retenues, 1 au-delà du plafond
 - Cauridor : 27 lues, 14 dans la zone, 7 retenues
 - SIFCA : 5 lues, 5 dans la zone, 2 retenues
@@ -86,20 +83,20 @@
 - Nedbank : 30 lues, 29 dans la zone, 20 retenues, 12 au-delà du plafond
 - Yara : 5 lues, 4 dans la zone, 2 retenues
 - Engie : 601 lues, 3 dans la zone, 3 retenues
-- PNUD : 125 lues, 16 dans la zone, 6 retenues
+- PNUD : 125 lues, 16 dans la zone, 4 retenues
 - UNFPA : 47 lues, 8 dans la zone, 1 retenues
-- Norwegian Refugee Council : 67 lues, 26 dans la zone, 19 retenues, 9 au-delà du plafond
+- Norwegian Refugee Council : 67 lues, 26 dans la zone, 18 retenues, 8 au-delà du plafond
 - Save the Children : 98 lues, 26 dans la zone, 19 retenues, 9 au-delà du plafond
 - Catholic Relief Services : 56 lues, 23 dans la zone, 19 retenues, 7 au-delà du plafond
-- Barrick : 471 lues, 17 dans la zone, 10 retenues
+- Barrick : 471 lues, 17 dans la zone, 6 retenues
 - WSP : 4446 lues, 20 dans la zone, 8 retenues, 2 au-delà du plafond
 - Safaricom : 2 lues, 2 dans la zone, 2 retenues
 - AGRA : 1 lues, 1 dans la zone, 1 retenues
-- Hilton : 4372 lues, 80 dans la zone, 34 retenues, 28 au-delà du plafond
+- Hilton : 4371 lues, 81 dans la zone, 32 retenues, 26 au-delà du plafond
 - American Bureau of Shipping : 146 lues, 3 dans la zone, 0 retenues
 - Technip Energies : 207 lues, 0 dans la zone, 0 retenues
 - Honeywell : 1199 lues, 13 dans la zone, 8 retenues, 2 au-delà du plafond
-- Nokia : 701 lues, 1 dans la zone, 2 retenues
+- Nokia : 701 lues, 1 dans la zone, 1 retenues
 - Rawbank : 1 lues, 0 dans la zone, 0 retenues
 - Sun King : 189 lues, 162 dans la zone, 82 retenues, 78 au-delà du plafond
 - Globeleq : 1 lues, 1 dans la zone, 1 retenues
@@ -112,106 +109,55 @@
 - Umba : 7 lues, 6 dans la zone, 4 retenues
 - Ria : 86 lues, 6 dans la zone, 3 retenues
 - SpaceX (Starlink) : 3636 lues, 0 dans la zone, 0 retenues
-- Coca-Cola : 10 lues, 10 dans la zone, 6 retenues
-- Visa : 32 lues, 32 dans la zone, 31 retenues, 20 au-delà du plafond
-- GE Vernova : 12 lues, 11 dans la zone, 11 retenues, 1 au-delà du plafond
-- Fondation Gates : 9 lues, 9 dans la zone, 9 retenues
-- FHI 360 : 8 lues, 6 dans la zone, 7 retenues
+- Coca-Cola : non lu, HTTPError : HTTP Error 429: Too Many Requests
+- Visa : non lu, HTTPError : HTTP Error 429: Too Many Requests
+- GE Vernova : non lu, HTTPError : HTTP Error 429: Too Many Requests
+- Fondation Gates : non lu, HTTPError : HTTP Error 429: Too Many Requests
+- FHI 360 : non lu, HTTPError : HTTP Error 429: Too Many Requests
 - PATH : non lu, HTTPError : HTTP Error 429: Too Many Requests
-- Abbott : 9 lues, 9 dans la zone, 4 retenues
-- Management Sciences for Health : 10 lues, 5 dans la zone, 10 retenues
-- Procter & Gamble : 20 lues, 17 dans la zone, 8 retenues, 2 au-delà du plafond
+- Abbott : non lu, HTTPError : HTTP Error 429: Too Many Requests
+- Management Sciences for Health : 10 lues, 5 dans la zone, 5 retenues
+- Procter & Gamble : non lu, HTTPError : HTTP Error 429: Too Many Requests
 
 ## Logos à ajouter
 Aucun.
 
 ## Ajoutées
-- Director of Rooms, **Accor** (New Alamien, eg) [lien](https://jobs.smartrecruiters.com/accorhotel/744000168973179)
-- General Manager - Movenpick El Sokhna, **Accor** (Ein El Sokhna, eg) [lien](https://jobs.smartrecruiters.com/accorhotel/744000168906919)
-- Sales Manager (Social & Catering Events), **Accor** (Le Caire, eg) [lien](https://jobs.smartrecruiters.com/accorhotel/744000168897375)
-- Metallurgy Manager, **SGS** (za) [lien](https://jobs.smartrecruiters.com/sgs/744000168894832)
-- Procurement officer (import), **Dangote** (Lagos, ng) [lien](https://careers.dangote.com/job/DIL-HQ-Lagos-Procurement-officer-%28import%29-DIL/1381019457/)
-- Treasury Accountant, **TotalEnergies** (tz) [lien](https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Treasury-Accountant/88902)
-- Payable Accountant, **TotalEnergies** (tz) [lien](https://jobs.totalenergies.com/fr_FR/careers/JobDetail/Payable-Accountant/88901)
-- Director of Groups, Conference, and Events, **Hilton** (Le Caire, eg) [lien](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236601)
-- Consultant, API Integration Software Engineer, **Visa** (Le Caire, eg) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/EG---Cairo-Egypt/Manager--Technical-Support_REF090876W)
-- Sr. Manager; Risk, **Visa** (Le Caire, eg) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/EG---Cairo-Egypt/Sr-Manager--Risk_REF091683W)
-- Sr. Finance Manager, **Visa** (Johannesburg, za) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/ZA---Johannesburg-South-Africa/Sr-Finance-Manager_REF091747W)
-- Sr. Marketing Manager - Marketing Services, **Visa** (Johannesburg, za) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/ZA---Johannesburg-South-Africa/Sr-Marketing-Manager---Marketing-Services_REF091768W)
-- Marketing Services Manager, **Visa** (Addis-Abeba, et) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/ET---Addis-Ababa-Ethiopia/Marketing-Services-Manager_REF091771W)
-- Marketing Services Director, **Visa** (Johannesburg, za) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/ZA---Johannesburg-South-Africa/Marketing-Services-Director_REF091764W)
-- Marketing Services Manager, **Visa** (Kinshasa, cd) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/CD---Kinshasa-Democratic-Republic-of-Congo/Marketing-Services-Manager_REF091772W)
-- Senior Manager - Marketing Services, **Visa** (Johannesburg, za) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/ZA---Johannesburg-South-Africa/Senior-Manager---Marketing-Services_REF091987W)
-- Director; Product Development/Management, **Visa** (Addis-Abeba, et) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/ET---Addis-Ababa-Ethiopia/Director--Product-Development-Management_REF091759W-1)
-- Sr Manager Product Commercialization, **Visa** (Addis-Abeba, et) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/ET---Addis-Ababa-Ethiopia/Sr-Manager-Product-Commercialization_REF091800W)
-- Director; Product Development/Management, **Visa** (Johannesburg, za) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/ZA---Johannesburg-South-Africa/Director--Product-Development-Management_REF091255W)
-- Analyst, Account Executive, **Visa** (Johannesburg, za) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/ZA---Johannesburg-South-Africa/Analyst--Account-Executive_REF091824W)
-- Sr. Manager - Visa Implementation Services (VIS), **Visa** (Johannesburg, za) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/ZA---Johannesburg-South-Africa/Sr-Manager---Visa-Implementation-Services--VIS-_REF091156W)
-- Sr. Client Consulting Manager; Client Consulting, **Visa** (Abidjan, ci) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/CI---Abidjan-Cote-DIvoire/Sr-Client-Consulting-Manager--Client-Consulting_REF090458W)
-- Client Consulting Analyst; Client Consulting, **Visa** (Le Caire, eg) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/EG---Cairo-Egypt/Client-Consulting-Analyst--Client-Consulting_REF091666W)
-- Client Consulting Manager; Client Consulting, **Visa** (Le Caire, eg) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/EG---Cairo-Egypt/Client-Consulting-Manager--Client-Consulting_REF090457W)
-- Client Consulting Manager; Client Consulting, **Visa** (Le Caire, eg) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/EG---Cairo-Egypt/Client-Consulting-Manager--Client-Consulting_REF090456W)
-- Marketing Analyst, **Visa** (Le Caire, eg) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/EG---Cairo-Egypt/Marketing-Analyst_REF091465W)
-- Manager, Visa Direct Bus Dev Executive, **Visa** (Johannesburg, za) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/ZA---Johannesburg-South-Africa/Manager--Visa-Direct-Bus-Dev-Executive_REF091449W-1)
-- Senior Manager - Product Management, **Visa** (Le Caire, eg) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/EG---Cairo-Egypt/Senior-Manager---Product-Management_REF090568W)
-- Director, Account Executive, **Visa** (Johannesburg, za) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/ZA---Johannesburg-South-Africa/Director--Account-Executive_REF091122W)
-- Sr. Business Analyst, **Visa** (Johannesburg, za) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/ZA---Johannesburg-South-Africa/Sr-Business-Analyst_REF090975W)
-- Sr. Analyst, Fraud Solutions Management, **Visa** (Le Caire, eg) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/EG---Cairo-Egypt/Sr-Analyst--Solutions-Management_REF090307W)
-- Manager, **Visa** (Lagos, ng) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/NG---Lagos-Nigeria/Manager_REF090362W)
-- Senior Manager, Product and Solutions, **Visa** (Abidjan, ci) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/CI---Abidjan-Cote-DIvoire/Senior-Manager--Product-and-Solutions_REF089299W-1)
-- Marketing Operations Analyst, B2B Marketing, **Visa** (Le Caire, eg) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/EG---Cairo-Egypt/Marketing-Operations-Analyst--B2B-Marketing_REF089683W-1)
-- Acceptance Solutions Growth Marketing Manager, **Visa** (Le Caire, eg) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/EG---Cairo-Egypt/Acceptance-Solutions-Growth-Marketing-Manager_REF089309W-1)
-- Value Added Services Growth Marketing Manager, **Visa** (Le Caire, eg) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/EG---Cairo-Egypt/Value-Added-Services-Growth-Marketing-Manager_REF089365W)
-- Sr. Risk Manager, **Visa** (Kinshasa, cd) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/CD---Kinshasa-Democratic-Republic-of-Congo/Sr-Risk-Manager_REF089107W)
-- Head of Risk, Eastern Africa, **Visa** (Addis-Abeba, et) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/ET---Addis-Ababa-Ethiopia/Head-of-Risk---Eastern-Africa_REF088962W)
-- Business Development Director, **Visa** (Kinshasa, cd) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/CD---Kinshasa-Democratic-Republic-of-Congo/Business-Development-Director_REF087049W)
-- Visa Pay Customer Acquisition Lead, **Visa** (Kinshasa, cd) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/CD---Kinshasa-Democratic-Republic-of-Congo/Visa-Pay-Customer-Acquisition-Lead_REF082418W)
-- Sales Excellence Manager – Europe East, North & South, **Abbott** (Johannesburg, za) [lien](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/South-Africa---Johannesburg/Sales-Excellence-Manager---Europe-East--North---South_31167568)
-- Sr. Product Manager, **Abbott** (Le Caire, eg) [lien](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Egypt---Cairo/Sr-Product-Manager_31163829-1)
-- First Line Manager - Senegal, **Abbott** (sn) [lien](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/Senegal--Remote/First-Line-Manager---Senegal_31163670)
-- Snr Regulatory Affairs Portfolio Manager, **Abbott** (Johannesburg, za) [lien](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/South-Africa---Johannesburg/Snr-Regulatory-Affairs-Portfolio-Manager_31164507)
-- Site Central Quality Specialist, **Procter & Gamble** (Le Caire, eg) [lien](https://pg.wd5.myworkdayjobs.com/1000/job/CAIRO-OCT-VI-PLANT/Site-Central-Quality-Specialist_R000164764)
-- Material Process Delivery - Specialist, **Procter & Gamble** (Le Caire, eg) [lien](https://pg.wd5.myworkdayjobs.com/1000/job/CAIRO-OCT-VI-PLANT/Material-Process-Delivery---Specialist_R000163800)
-- Analytics and Consumer Insights Manager, **Procter & Gamble** (Johannesburg, za) [lien](https://pg.wd5.myworkdayjobs.com/1000/job/JOHANNESBURG-GENERAL-OFFICE/Sales-A-I-manager_R000160211)
-- Media Manager, **Procter & Gamble** (Le Caire, eg) [lien](https://pg.wd5.myworkdayjobs.com/1000/job/CAIRO-BUSINESS-OFFICE/Media-Manager_R000159601)
-- Global Security Manager, **Procter & Gamble** (Le Caire, eg) [lien](https://pg.wd5.myworkdayjobs.com/1000/job/CAIRO-BUSINESS-OFFICE/Global-Security-Manager_R000158690)
-- Human Resources Manager, **Procter & Gamble** (Le Caire, eg) [lien](https://pg.wd5.myworkdayjobs.com/1000/job/CAIRO-BUSINESS-OFFICE/Human-Resources-Manager_R000151825-1)
-- Supply Chain Analyst, **Procter & Gamble** (Le Caire, eg) [lien](https://pg.wd5.myworkdayjobs.com/1000/job/Cairo/Supply-Chain-Analyst_R000156324)
-- Manufacturing Process Engineer, **Procter & Gamble** (Johannesburg, za) [lien](https://pg.wd5.myworkdayjobs.com/1000/job/Rivonia-Johannesburg/Manufacturing-Process-Engineer_R000155475)
+- Information Management Officer (Nationals Only), **PNUD** (Bamako, ml) [lien](https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38796)
+- Marketing Coordinator, **Hilton** (Alexandria, eg) [lien](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236643)
 
 ## Retirées
-- Senior Country Risk Economist (Senior Risk Management Officer), **Banque mondiale** (Nairobi, ke) [lien](https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39755?c=worldbankgroup) : date limite passée
-- Directeur de la restauration, **Accor** (Cotonou, bj) [lien](https://jobs.smartrecruiters.com/accorhotel/744000168236826) : retirée par l'employeur
-- Income Auditor, **Accor** (Nanyuki, ke) [lien](https://jobs.smartrecruiters.com/accorhotel/744000151846900) : trop ancienne
-- Senior Human Resource Business Partner, **M-KOPA** (Lagos, ng) [lien](https://jobs.ashbyhq.com/M-KOPA/9a3a532f-37db-4b56-8cfe-bb3ac6e2cd9a) : retirée par l'employeur
-- Senior People Partner - Nigeria, **M-KOPA** (Lagos, ng) [lien](https://jobs.ashbyhq.com/M-KOPA/ef40dfcd-00f8-4ca9-9f20-27201ff25aa4) : retirée par l'employeur
-- Trade Center Importer (TCI / LO) Officer Kinshasa and Lumbumbashi positions, **SGS** (Lubumbashi, cd) [lien](https://jobs.smartrecruiters.com/sgs/744000166947439) : retirée par l'employeur
-- Deputy General Manager Electrical, **Dangote** (ng) [lien](https://careers.dangote.com/job/Gboko-Plant-Deputy-General-Manager-Electrical-Gbok/1375991557/) : retirée par l'employeur
-- Comptable Trésorerie, **AGL** (sn) [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-comptable-tresorerie_10652.aspx) : retirée par l'employeur
-- Purchasing, Sales & Marketing - Director / Head of Sales, **CFAO** (Dar es Salaam, tz) [lien](https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-purchasing-sales-marketing-director-head-of-sales-m-f_4341.aspx) : retirée par l'employeur
-- Finance Project Manager Gautrain, **Alstom** (Nigel, za) [lien](https://jobsearch.alstom.com/job/Nigel-Finance-Project-Manager_Gautrain-GP/1464622333/) : retirée par l'employeur
-- Transaction Banking Sales Manager, **Standard Chartered** (Abidjan, ci) [lien](https://jobs.standardchartered.com/job/Transaction-Banking-Sales-Manager/63921-en_GB/) : retirée par l'employeur
-- Principal, Digital Channel Solutions, **Standard Chartered** (Johannesburg, za) [lien](https://jobs.standardchartered.com/job/Principal%2C-Digital-Channel-Solutions/67386-en_GB/) : retirée par l'employeur
-- Home Broadband Manager - Lagos Boundary, **Airtel Africa** (ng) [lien](https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/951) : retirée par l'employeur
-- Head - HBB Sales, **Airtel Africa** (ug) [lien](https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/957) : retirée par l'employeur
-- Regional Key Account Manager>Uganda-Jinja, **Airtel Africa** (ug) [lien](https://erey.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/958) : retirée par l'employeur
-- Comptable, **Coris Bank** (bf) [lien](https://ekhw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/390) : retirée par l'employeur
-- Chargé marketing et communication, **Coris Bank** (tg) [lien](https://ekhw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/385) : retirée par l'employeur
-- Senior TSFP Technical Facilitator, **Plan International** (et) [lien](https://jobs.plan-international.org/job/Different-Woreda-Senior-TSFP-Technical-Facilitator/1467973933/) : retirée par l'employeur
-- Relationship Manager: SME, **Nedbank** (Polokwane, za) [lien](https://jobs.nedbank.co.za/job/Polokwane-Relationship-Manager-SME/1467582033/) : retirée par l'employeur
-- Education Project Manager Somalia (National Role), **Norwegian Refugee Council** (Mogadishu, so) [lien](https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22057) : retirée par l'employeur
-- Head of New Business Development -SCI Malawi-Zimbabwe Cluster, **Save the Children** (mw) [lien](https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17705) : retirée par l'employeur
-- Health Officer - EKN2 Aswan, **Save the Children** (eg) [lien](https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17938) : retirée par l'employeur
-- Supply Chain Manager, **Catholic Relief Services** (Goma, cd) [lien](https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003183) : retirée par l'employeur
-- V.I.E - Project Operations & Logistics Support Engineer F/M, **Technip Energies** (Maputo, mz) [lien](https://hcxg.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/16283) : retirée par l'employeur
-- Senior Pre-Sales Engineer - Building Automation, **Honeywell** (Le Caire, eg) [lien](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Honeywell/job/162775) : retirée par l'employeur
-- Product Operations Associate, **Sun King** (Nairobi, ke) [lien](https://sunking.pinpointhq.com/en/postings/3a745873-47c7-4d90-abdb-ba9473febbeb) : retirée par l'employeur
-- Associate Manager, After Sales – EasyBuy Direct, **Sun King** (Arusha, tz) [lien](https://sunking.pinpointhq.com/en/postings/41130359-3011-4704-ba07-745e23fa2850) : retirée par l'employeur
-- Social Performance Specialist, **Globeleq** (za) [lien](https://globeleq.pinpointhq.com/en/postings/8bb1b20e-89bb-4c32-b0f9-75e2c69ec907) : date limite passée
-- Business Development Director, **Visa** (Kinshasa, cd) [lien](https://visa.wd5.myworkdayjobs.com/Visa/job/CD---Kinshasa-Democratic-Republic-of-Congo/Business-Development-Director_REF087049W) : trop ancienne
+- Deputy Procurement Director, **AXIAN Group** (Antananarivo, mg) [lien](https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6012?c=axian-group) : retirée par l'employeur
+- People Programs Manager, **Wave** (ci/ml/bf) [lien](https://www.wave.com/en/careers/job/6101291004/) : retirée par l'employeur
+- Food Safety Coordinator, **Nestlé** (Abidjan, ci) [lien](https://jobdetails.nestle.com/job/Abidjan-Food-Safety-Coordinator-9999/1465246033/) : retirée par l'employeur
+- Consumer Engagement Analyst, **Nestlé** (Accra, gh) [lien](https://jobdetails.nestle.com/job/Accra-Consumer-Engagement-Analyst/1465049233/) : retirée par l'employeur
+- Tax Associate, **Nestlé** (Le Caire, eg) [lien](https://jobdetails.nestle.com/job/Cairo-Tax-Associate/1462881133/) : retirée par l'employeur
+- Customer Care Manager CMA CGM Guinea, **CMA CGM** (Conakry, gn) [lien](https://jobs.cmacgm-group.com/job/Customer-Care-Manager-CMA-CGM-Guinea-%28HF%29/595802-en_GB/) : retirée par l'employeur
+- Director of Rooms, **Accor** (New Alamien, eg) [lien](https://jobs.smartrecruiters.com/accorhotel/744000168694261) : retirée par l'employeur
+- DGM, Instrumentation, **Dangote** (tz) [lien](https://careers.dangote.com/job/Mtwara-Plant-Tanzania-DGM%2C-Instrumentation-Mtwa/1378743757/) : retirée par l'employeur
+- AGM, Power Plant, **Dangote** (tz) [lien](https://careers.dangote.com/job/Mtwara-Plant-Tanzania-AGM%2C-Power-Plant-Mtwa/1378743657/) : retirée par l'employeur
+- AGM, Mechanical, **Dangote** (tz) [lien](https://careers.dangote.com/job/Mtwara-Plant-Tanzania-AGM%2C-Mechanical-Mtwa/1378743557/) : retirée par l'employeur
+- AGM, Instrumentation, **Dangote** (tz) [lien](https://careers.dangote.com/job/Mtwara-Plant-Tanzania-AGM%2C-Instrumentation-Mtwa/1378743457/) : retirée par l'employeur
+- Head of Maintenance, **Dangote** (tz) [lien](https://careers.dangote.com/job/Mtwara-Plant-Tanzania-Head-of-Maintenance-Mtwa/1378743857/) : retirée par l'employeur
+- Head, Power Plant, **Dangote** (tz) [lien](https://careers.dangote.com/job/Mtwara-Plant-Tanzania-Head%2C-Power-Plant-Mtwa/1378743957/) : retirée par l'employeur
+- Chief Financial Officer - Uganda, **Standard Chartered** (Kampala, ug) [lien](https://jobs.standardchartered.com/job/Chief-Financial-Officer-Uganda/67957-en_GB/) : retirée par l'employeur
+- Insurance Specialist, **Standard Chartered** (Nairobi, ke) [lien](https://jobs.standardchartered.com/job/Insurance-Specialist/67800-en_GB/) : retirée par l'employeur
+- Specialist - Regional Channel Employee Connect, **MTN** (Bloemfontein, za) [lien](https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/8051) : retirée par l'employeur
+- Responsable middle office, **Société Ivoirienne de Banque** (Abidjan, ci) [lien](https://sociumjob.com/jobs/responsable-middle-office-(hf)-societe-ivoirienne-de-banque-1793296128926) : retirée par l'employeur
+- Information systems officer, P3, **ONU** (Lusaka, zm) [lien](https://careers.un.org/jobSearchDescription/290716?language=en) : retirée par l'employeur
+- Information management officer, P3, **ONU** (Kinshasa, cd) [lien](https://careers.un.org/jobSearchDescription/290186?language=en) : retirée par l'employeur
+- Chief of section, african climate policy, P5, **ONU** (Addis-Abeba, et) [lien](https://careers.un.org/jobSearchDescription/288043?language=en) : retirée par l'employeur
+- Area Manager South Sudan, **Norwegian Refugee Council** (Rubkona, ss) [lien](https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22210) : retirée par l'employeur
+- Heavy Mobile Equipment Manager - Ultra Class, **Barrick** (Kalumbila, zm) [lien](https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243679) : retirée par l'employeur
+- Bars Manager, **Hilton** (Sharm el-Sheikh, eg) [lien](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/231405) : retirée par l'employeur
+- Food and Beverage Coordinator, **Hilton** (Alexandria, eg) [lien](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/232926) : retirée par l'employeur
+- Purchasing Manager, **Hilton** (gh) [lien](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/233700) : retirée par l'employeur
+- Sales Manager (Social&Catering Events), **Accor** (Le Caire, eg) [lien](https://jobs.smartrecruiters.com/accorhotel/744000168882489) : retirée par l'employeur
 
 ## À trancher
 - Commercial Yas Store Vohémar, **AXIAN Group** (Antananarivo, MG) : intitulé ambigu [lien](https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5918?c=axian-group)
+- Délégué(e) Médical(e), **Nestlé** (Dakar, SN, BP 796) : intitulé ambigu [lien](https://jobdetails.nestle.com/job/Dakar-D%C3%A9l%C3%A9gu%C3%A9%28e%29-M%C3%A9dical%28e%29-BP-796/1467033733/)
+- Athar Program, **Nestlé** (Cairo, EG) : intitulé ambigu [lien](https://jobdetails.nestle.com/job/Cairo-Athar-Program/1379481633/)
 - E T Temporary, **Banque mondiale** (Praia, CV) : intitulé ambigu [lien](https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39824?c=worldbankgroup)
 - Sales Network Associate, **Jumia** (Nigeria) : recrutement local possible [lien](https://job-boards.eu.greenhouse.io/jumia/jobs/5048534101)
 - Sales Network Associate, **Jumia** (Nigeria) : recrutement local possible [lien](https://job-boards.eu.greenhouse.io/jumia/jobs/5009896101)
@@ -331,6 +277,8 @@ Aucun.
 - Investigator: Money Laundering, **Nedbank** (Johannesburg, ZA) : intitulé ambigu [lien](https://jobs.nedbank.co.za/job/Johannesburg-Investigator-Money-Laundering/1467266433/)
 - Medical Coordinators, **Save the Children** (Egypt, EG) : intitulé ambigu [lien](https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/17311)
 - Coordenador - Finanças e Gestão de Awards (Cabo Delgao - Pemba), **Save the Children** (Mozambique, MZ) : intitulé ambigu [lien](https://hcri.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/18464)
+- Underground Mine Foreman, **Barrick** (Tarime, Mara Region, Tanzania, United Re) : intitulé ambigu [lien](https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243676)
+- Technical Trainer - OHS, **Barrick** (Tarime, Mara Region, Tanzania, United Re) : intitulé ambigu [lien](https://ehkn.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/243635)
 - Hostess, **Hilton** (Sharm el-Sheikh, South Sinai, Egypt, EG) : intitulé ambigu [lien](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/230663)
 - In Room Dining Order Taker - Waldorf Astoria Cairo Heliopolis, **Hilton** (Cairo, Egypt, EG) : intitulé ambigu [lien](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/232442)
 - Surveyor II, **American Bureau of Shipping** (Cameroon, CM) : intitulé ambigu [lien](https://hbbq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/4978)
@@ -368,17 +316,18 @@ Aucun.
 - Area Trade Developers, **Sun King** (Arusha, Arusha, Tanzania) : intitulé ambigu [lien](https://sunking.pinpointhq.com/en/postings/a15ba1c9-d101-438b-91dd-8bfbfc8d7ddd)
 - Solar Inverter Installer, Lagos State (Nigeria), **Sun King** (Lagos, Lagos, Nigeria) : intitulé ambigu [lien](https://sunking.pinpointhq.com/en/postings/25e70d1d-557d-4017-aaff-1d07a894b71d)
 - Sun King Store Executive, Abong Mbang., **Sun King** (Cameroon) : intitulé ambigu [lien](https://sunking.pinpointhq.com/en/postings/da6dec87-f4d2-4557-862b-01f29385261c)
-- Ambassador, **Abbott** (South Africa - Johannesburg ; South Afri) : intitulé ambigu [lien](https://abbott.wd5.myworkdayjobs.com/abbottcareers/job/South-Africa---Johannesburg/Ambassador_31162197)
-- P&G PEAKATHON 2026: RSA Case Competition, **Procter & Gamble** (JOHANNESBURG GENERAL OFFICE ; JOHANNESBU) : intitulé ambigu [lien](https://pg.wd5.myworkdayjobs.com/1000/job/JOHANNESBURG-GENERAL-OFFICE/P-G-PEAKATHON-2026--RSA-Case-Competition_R000163957)
-- P&G PEAKathon 2026: The Ultimate Student Business Challenge Challenge Assumptions. Reach Your PEAK., **Procter & Gamble** (CAIRO BUSINESS OFFICE ; CAIRO BUSINESS O) : intitulé ambigu [lien](https://pg.wd5.myworkdayjobs.com/1000/job/CAIRO-BUSINESS-OFFICE/P-G-PEAKathon-2026--The-Ultimate-Student-Business-Challenge--Challenge-Assumptions-Reach-Your-PEAK_R000163437)
-- Key Account Mananger, **Procter & Gamble** (JOHANNESBURG GENERAL OFFICE ; JOHANNESBU) : intitulé ambigu [lien](https://pg.wd5.myworkdayjobs.com/1000/job/JOHANNESBURG-GENERAL-OFFICE/Key-Account-Mananger_R000162455)
-- Program “SHINE” – Development Program for People with Disabilities, **Procter & Gamble** (2 Locations ; Cairo) : intitulé ambigu [lien](https://pg.wd5.myworkdayjobs.com/1000/job/Cairo/Program--SHINE----Development-Program-for-People-with-Disabilities_R000150846)
 
 ## Écartées
-- trop ancienne : 874
-- poste hors cible : 680
-- réservée aux nationaux : 42
-- réservée aux candidats internes : 21
+- trop ancienne : 876
+- poste hors cible : 678
+- réservée aux nationaux : 49
+- réservée aux candidats internes : 25
 - date limite passée : 15
-- Rawbank non lu : 1
+- Coca-Cola non lu : 1
+- Visa non lu : 1
+- GE Vernova non lu : 1
+- Fondation Gates non lu : 1
+- FHI 360 non lu : 1
 - PATH non lu : 1
+- Abbott non lu : 1
+- Procter & Gamble non lu : 1
