@@ -1,12 +1,12 @@
 """Robot Dara Jobs. Usage : python robot/robot.py [essai|publier]
 essai   : écrit robot/essai/ (rapport et liste proposée), la page en ligne ne change pas.
 publier : écrit aussi jobs/jobs.json, seulement si tous les contrôles passent."""
-import collections, concurrent.futures as cf, datetime as dt, json, os, re, sys, unicodedata, urllib.error, urllib.parse
+import collections, concurrent.futures as cf, datetime as dt, html, json, os, re, sys, unicodedata, urllib.error, urllib.parse
 from pathlib import Path
 import lecteurs as L
 
 ICI = Path(__file__).parent; RACINE = ICI.parent
-PLAFOND, AGE_MAX, AGE_MANUEL, SEUIL_CHUTE, JOURS_GEL = 10, 90, 45, .30, 3
+PLAFOND, AGE_MAX, AGE_MANUEL = 10, 90, 45
 
 PAYS = {  # code : (ISO3, motif de noms et villes)
  'ci': ('CIV', "ivoire|ivory coast|abidjan|yamoussoukro|bouak[eé]|san[- ]p[eé]dro"), 'sn': ('SEN', 's[eé]n[eé]gal|dakar|thi[eè]s|diogo'), 'bj': ('BEN', r'b[eé]nin(?! city)|cotonou|parakou'),
@@ -216,39 +216,54 @@ def fiche(o, nom, auj):
     return r
 
 
-def mettre_a_jour(etat, sources, lues, auj, details=lire_detail):
-    """Applique les garde-fous et rend (etat, journal, alertes). Aucune écriture ici : testable hors ligne."""
+# phrases d'une annonce fermée dont la page s'ouvre quand même
+FERMEE = re.compile(r"no longer (?:available|accepting applications|open|posted|active)|(?:position|job|vacancy|posting|role) (?:has been|is|was) (?:filled|closed|expired|removed)|job (?:posting )?(?:has )?expired|n.est plus (?:disponible|en ligne|ouverte?|d.actualit[eé])|(?:offre|annonce|poste) (?:a [eé]t[eé] |est )?(?:pourvue?|expir[eé]e?|cl[oô]tur[eé]e?|ferm[eé]e?)\b", re.I)
+
+
+def page_fermee(u):
+    """Vrai seulement si l'employeur dit que l'offre est fermée ou introuvable. Site bloqué, en panne ou pas clair : faux."""
+    p = urllib.parse.urlsplit(u); h = p.netloc; api = u.replace(' ', '%20'); oracle = False
+    if 'myworkdayjobs.com' in h:
+        c = [x for x in p.path.split('/') if x and not re.fullmatch(r'[a-z]{2}-[A-Z]{2}', x)]
+        api = f"https://{h}/wday/cxs/{h.split('.')[0]}/{'/'.join(c)}"
+    elif 'oraclecloud.com' in h and (m := re.search(r'/sites/([^/]+)/job/(\w+)', p.path)):
+        oracle = True; api = f'https://{h}/hcmRestApi/resources/latest/recruitingCEJobRequisitionDetails?expand=all&onlyData=true&finder=ById;Id=%22{m[2]}%22,siteNumber={m[1]}'
+    elif 'greenhouse.io' in h and (m := re.search(r'/([^/]+)/jobs/(\d+)', p.path)):
+        api = f"https://boards-api.{'eu.' if '.eu.' in h else ''}greenhouse.io/v1/boards/{m[1]}/jobs/{m[2]}"
+    try: t = L.lire(api, essais=2)
+    except urllib.error.HTTPError as e:
+        if e.code in (404, 410): return True
+        return 'myworkdayjobs.com' in h and e.code == 403 and '"S22"' in e.read().decode('utf-8', 'replace')  # réponse de Workday pour une offre retirée
+    except Exception: return False
+    if oracle:
+        try: return json.loads(t).get('items') == []
+        except ValueError: return False
+    if api != u.replace(' ', '%20'): return False  # l'employeur a renvoyé la fiche de l'offre
+    t = re.sub(r'(?s)<(script|style|template|noscript)\b.*?</\1>|<!--.*?-->', ' ', t)
+    return bool(FERMEE.search(html.unescape(re.sub(r'(?s)<[^>]+>', ' ', t))))
+
+
+def mettre_a_jour(etat, sources, lues, auj, details=lire_detail, fermee=page_fermee):
+    """Rend (etat, journal, alertes). Aucune écriture ici : testable hors ligne.
+    Une offre absente de la liste de l'employeur est retirée le jour même, et revient seule si elle y réapparaît.
+    Si le site entier ne répond pas, ses offres restent en ligne."""
     off = etat.setdefault('offres', {}); src = etat.setdefault('sources', {})
-    J = dict(ajout=[], retrait=[], doute=[], ecart=collections.Counter()); A = []; vivantes = set(); saines = set()
+    J = dict(ajout=[], retrait=[], doute=[], ecart=collections.Counter()); A = []; vivantes = set(); saines = set(); disparues = set()
     for s, brutes, erreur in lues:
-        nom = s['nom']; m = src.setdefault(nom, dict(nb=0, echecs=0, gel=0)); siennes = [k for k, v in off.items() if v['source'] == nom]
-        if brutes is not None and m['nb'] >= 4 and len(brutes) < m['nb'] * .5:
-            erreur = f"liste anormalement courte ({len(brutes)} au lieu de {m['nb']})"; court = True
-        else: court = False
-        if brutes is None or not brutes and (m['nb'] or siennes) or court:
+        nom = s['nom']; m = src.setdefault(nom, dict(nb=0, echecs=0)); siennes = [k for k, v in off.items() if v['source'] == nom]
+        if brutes is None or not brutes and (m['nb'] or siennes):
             m['echecs'] += 1
-            if court and m['echecs'] >= JOURS_GEL: erreur = ''  # même constat 3 jours de suite : c'est la réalité
-            else:
-                if m['echecs'] == 2 or m['echecs'] % 7 == 0: A.append(f"{nom} : {erreur or 'liste vide'}, {m['echecs']} jours de suite. Offres de la veille conservées.")
-                J['ecart'][f'{nom} non lu'] += 1; continue
+            if m['echecs'] == 2 or m['echecs'] % 7 == 0: A.append(f"{nom} : {erreur or 'liste vide'}, {m['echecs']} jours de suite. Offres de la veille conservées.")
+            J['ecart'][f'{nom} non lu'] += 1; continue
+        if m['nb'] >= 4 and len(brutes) < m['nb'] * .5: A.append(f"{nom} : {len(brutes)} offres lues au lieu de {m['nb']} la veille. Les absentes sont retirées, à vérifier.")
         m['echecs'] = 0
         afr = {cle(o['url']): o for o in brutes if pays(o['lieu'])}
         if len(afr) < len({o['url'] for o in brutes if pays(o['lieu'])}):
             A.append(f"{nom} : des offres différentes ont le même identifiant. Offres de la veille conservées."); vivantes |= set(siennes); continue
-        absentes = [k for k in siennes if k not in afr]
-        soudaines = [k for k in absentes if not off[k].get('manque')]  # celles déjà signalées ne regèlent pas la source
-        if len(soudaines) > max(2, SEUIL_CHUTE * len(siennes)):
-            m['gel'] += 1
-            if m['gel'] < JOURS_GEL:
-                A.append(f"{nom} : {len(absentes)} offres sur {len(siennes)} ont disparu d'un coup. Rien n'est retiré (jour {m['gel']} sur {JOURS_GEL}).")
-                vivantes |= set(siennes); continue
-        m['gel'] = 0; m['nb'] = len(brutes); saines.add(nom); vivantes |= set(afr)
-        for k in absentes:
-            off[k]['manque'] = off[k].get('manque', 0) + 1
+        m['nb'] = len(brutes); m.pop('gel', None); saines.add(nom); vivantes |= set(afr); disparues |= set(siennes) - set(afr)
         neuves = []
         for k, o in afr.items():
             if k in off:
-                off[k]['manque'] = 0
                 if o['limite']: off[k]['r']['l'] = o['limite']
                 continue
             v, r = juge(o, auj)
@@ -260,27 +275,19 @@ def mettre_a_jour(etat, sources, lues, auj, details=lire_detail):
         for k, o in neuves:
             if LOCAL.search(o['texte']): J['ecart']['réservée aux nationaux'] += 1; continue
             if DOUTE.search(o['texte']): J['doute'].append((nom, titre(o['titre']), o['lieu'][:40], 'recrutement local possible', o['url'])); continue
-            off[k] = dict(source=nom, r=fiche(o, o.get('employeur') or nom, auj), manque=0, depuis=auj); J['ajout'].append(off[k]['r'])
+            off[k] = dict(source=nom, r=fiche(o, o.get('employeur') or nom, auj), depuis=auj); J['ajout'].append(off[k]['r'])
+    # les offres choisies à la main ne reviendraient pas seules : on ouvre leur page
+    main_ = [k for k, v in off.items() if v['source'] == 'main' and k not in vivantes]
+    with cf.ThreadPoolExecutor(6) as e: disparues |= {k for k, f in zip(main_, e.map(lambda k: fermee(off[k]['r']['u']), main_)) if f}
     for k, v in list(off.items()):
-        r = v['r']; raison = ''
+        r = v['r']; raison = ''; v.pop('manque', None)
         age = (dt.date.fromisoformat(auj) - dt.date.fromisoformat(r['d'])).days
         if r.get('l') and r['l'] < auj: raison = 'date limite passée'
-        elif v['manque'] >= 2: raison = "retirée par l'employeur"
+        elif k in disparues: raison = "retirée par l'employeur"
         elif v['source'] != 'main' and age > AGE_MAX: raison = 'trop ancienne'
         elif v['source'] == 'main' and not r.get('l') and age > AGE_MANUEL and k not in vivantes: raison = 'ajoutée à la main il y a plus de 45 jours'
         if raison: del off[k]; J['retrait'].append((r, raison))
     return etat, J, A, vivantes
-
-
-def verifier_manuelles(etat, vivantes):
-    def f(kv):
-        k, v = kv
-        if k in vivantes: v['manque'] = 0; return
-        try: L.lire(v['r']['u'].replace(' ', '%20'), essais=1); v['manque'] = 0
-        except urllib.error.HTTPError as e:
-            if e.code in (404, 410): v['manque'] = v.get('manque', 0) + 1
-        except Exception: pass  # site inaccessible au robot : on ne conclut rien
-    with cf.ThreadPoolExecutor(6) as e: list(e.map(f, [x for x in etat['offres'].items() if x[1]['source'] == 'main']))
 
 
 def selection(etat, sources):
@@ -339,11 +346,11 @@ def main(mode):
     fe = ICI / 'etat.json'; pub = RACINE / 'jobs' / 'jobs.json'
     etat = json.loads(fe.read_text()) if fe.exists() else {'offres': {}, 'sources': {}, 'total': 0}
     for r in json.loads(pub.read_text()):  # offres ajoutées à la main sur la page
-        if r.get('s'): etat['offres'].setdefault(cle(r['u']), dict(source='main', r=r, manque=0, depuis=auj))
+        if r.get('s'): etat['offres'].setdefault(cle(r['u']), dict(source='main', r=r, depuis=auj))
     remettre_au_propre(etat['offres'])
     with cf.ThreadPoolExecutor(8) as e: lues = list(e.map(lire_source, sources))
     # une offre choisie à la main garde sa fiche, même si le robot la voit aussi
-    etat, J, A, viv = mettre_a_jour(etat, sources, lues, auj); verifier_manuelles(etat, viv)
+    etat, J, A, viv = mettre_a_jour(etat, sources, lues, auj)
     liste, coupees = selection(etat, sources); err = controler(liste, etat.get('total', 0))
     if err: A.append('Publication bloquée : ' + ' ; '.join(err) + '. La page de la veille reste en ligne.')
     essai = ICI / 'essai'; essai.mkdir(exist_ok=True); nus = completer_employeurs(liste, lues, mode == 'publier' and not err)

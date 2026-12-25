@@ -65,7 +65,7 @@ def traiter(offres, etat, auj):
         if v == 'neuve':
             r = dict(t=o['t'], e=o['e'], v=o.get('v') or '', c=o['c'], f=o.get('f') or B.metier(o['t'], o['e']), n=o['n'], d=auj, l=o.get('l') or '', x=o.get('x') or '', u=o['u'])
             if o.get('g'): r['g'] = o['g']
-            off[k] = dict(source='main', r=r, manque=0, depuis=auj)
+            off[k] = dict(source='main', r=r, depuis=auj)
         if v != 'doute' and o.get('post'):  # dans le post : « Sélection Dara », et jamais coupée par le plafond par employeur
             off[k]['r']['s'] = 1; off[k]['source'] = 'main'
         r = off[k]['r']; R.append(dict(verdict=v, offre=f"{o['t']}, {o['e']}", lien=COURT + code(r['u']) if v != 'doute' else '', post=bool(o.get('post')), en_ligne=f"{r['t']}, {r['e']} ({r['v'] or '/'.join(r['c'])}) {r['u']}" if v != 'neuve' else ''))
@@ -76,7 +76,7 @@ def main(mode, fichier):
     offres = json.loads(Path(fichier).read_text()); fe = B.ICI / 'etat.json'; pub = B.RACINE / 'jobs' / 'jobs.json'
     etat = json.loads(fe.read_text()); auj = dt.date.today().isoformat(); avant = json.loads(pub.read_text())
     for r in avant:
-        if r.get('s'): etat['offres'].setdefault(B.cle(r['u']), dict(source='main', r=r, manque=0, depuis=auj))
+        if r.get('s'): etat['offres'].setdefault(B.cle(r['u']), dict(source='main', r=r, depuis=auj))
     R = traiter(offres, etat, auj)
     for x in R: print({'deja': 'DÉJÀ EN LIGNE', 'doute': 'À TRANCHER', 'neuve': 'NOUVELLE'}[x['verdict']], '|', 'post' if x['post'] else 'en plus', '|', x['offre'], '|', x['lien'], *(['| sur la page :', x['en_ligne']] if x['en_ligne'] else []))
     if mode == 'controler':

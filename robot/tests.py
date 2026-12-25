@@ -15,13 +15,25 @@ e = neuf(); verifie('10 offres ajoutées', n(e) == 10)
 e, J, A = jour(e, None, '2027-01-06', 'HTTPError 500'); verifie('site en panne : rien ne bouge, pas d\'alerte le 1er jour', n(e) == 10 and not A)
 e, J, A = jour(e, None, '2027-01-07', 'HTTPError 500'); verifie('2e jour de panne : alerte', n(e) == 10 and len(A) == 1)
 e = neuf(); e, J, A = jour(e, [], '2027-01-06'); verifie('liste vide : rien ne bouge', n(e) == 10)
-e = neuf(); e, J, A = jour(e, [of(i) for i in range(3)], '2027-01-06'); verifie('liste coupée de moitié : rien ne bouge', n(e) == 10)
-e = neuf()
-for k, (d, att) in enumerate([('2027-01-06', 10), ('2027-01-07', 10), ('2027-01-08', 10), ('2027-01-09', 6)]):
-    e, J, A = jour(e, [of(i) for i in range(6)], d); verifie(f'4 disparues sur 10, jour {k + 1} : {att} offres', n(e) == att); verifie(f'   alerte jour {k + 1}', bool(A) == (k < 2))
-e = neuf(); e, J, A = jour(e, [of(i) for i in range(9)], '2027-01-06'); verifie('1 disparue : gardée au 1er passage', n(e) == 10)
-f = copy.deepcopy(e); e, J, A = jour(e, [of(i) for i in range(9)], '2027-01-07'); verifie('1 disparue : retirée au 2e passage', n(e) == 9)
-f, J, A = jour(f, [of(i) for i in range(10)], '2027-01-07'); verifie('elle revient : gardée, compteur remis à zéro', n(f) == 10 and all(v['manque'] == 0 for v in f['offres'].values()))
+e = neuf(); e, J, A = jour(e, [of(i) for i in range(6)], '2027-01-06'); verifie('4 disparues sur 10 : retirées le jour même, sans alerte', n(e) == 6 and not A)
+e, J, A = jour(e, [of(i) for i in range(10)], '2027-01-07'); verifie('elles reviennent : remises toutes seules', n(e) == 10 and len(J['ajout']) == 4)
+e, J, A = jour(e, [of(i) for i in range(3)], '2027-01-08'); verifie('plus de la moitié disparaît : retirées, avec une alerte', n(e) == 3 and len(A) == 1)
+e, J, A = jour(e, [of(i) for i in range(3)], '2027-01-09'); verifie('   une seule alerte', n(e) == 3 and not A)
+def main_(f, l=''):
+    e = {'offres': {'m': dict(source='main', r=dict(t='a', e='Z', c=['ci'], u='https://z.com/1', n='c', d='2026-12-20', l=l, s=1), depuis='2026-12-20')}}
+    return B.mettre_a_jour(e, [], [], '2027-01-05', fermee=lambda u: f)[0]
+verifie('à la main, page fermée : retirée le jour même', n(main_(True)) == 0); verifie('à la main, ouverte ou bloquée : gardée', n(main_(False)) == 1); verifie('à la main, date limite passée : retirée', n(main_(False, '2027-01-04')) == 0)
+import urllib.error, io
+def ferme(rep, u='https://z.com/1'):
+    def f(x, essais=3):
+        if isinstance(rep, tuple): raise urllib.error.HTTPError(x, rep[0], '', {}, io.BytesIO(rep[1].encode()))
+        return rep
+    vrai, B.L.lire = B.L.lire, f
+    try: return B.page_fermee(u)
+    finally: B.L.lire = vrai
+W = 'https://x.wd1.myworkdayjobs.com/Ext/job/Abidjan/Analyst_R1'; O = 'https://x.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/12'
+for nom, rep, u, att in [('introuvable', (404, ''), 'https://z.com/1', True), ('bloquée', (403, 'Access Denied'), 'https://z.com/1', False), ('trop de demandes', (429, ''), 'https://z.com/1', False), ('« no longer accepting applications »', '<p>We are no longer accepting applications</p>', 'https://z.com/1', True), ('phrase cachée dans le code', '<script>"job is no longer available"</script><p>Apply</p>', 'https://z.com/1', False), ('ouverte', '<h1>Finance Manager</h1>', 'https://z.com/1', False), ('Workday retirée', (403, '{"errorCode":"S22"}'), W, True), ('Workday bloqué', (403, ''), W, False), ('Oracle retirée', '{"items":[]}', O, True), ('Oracle ouverte', '{"items":[{"Id":"12"}]}', O, False)]:
+    verifie(f'page {nom} : {"fermée" if att else "gardée"}', ferme(rep, u) is att)
 e = jour({}, [of(1, limite='2027-01-05')], '2027-01-05')[0]; verifie('date limite du jour : encore visible', n(e) == 1); e = jour(e, [of(1, limite='2027-01-05')], '2027-01-06')[0]; verifie('date limite passée : retirée', n(e) == 0)
 e, J, A = jour({}, [of(1, texte='This role is only open to citizens or permanent residents of Kenya'), of(2, titre='Chauffeur'), of(3, lieu='Casablanca, MA'), of(4, titre='Paralegalisation X'), of(5)], '2027-01-05'); verifie('tri : nationaux, exécution et Maroc écartés, ambigu mis de côté', n(e) == 1 and len(J['doute']) == 1)
 e, J, A = jour({}, [of(1), of(1, url='https://jobs.x.com/autre/10001/')], '2027-01-05'); verifie('identifiants confondus : rien ajouté, alerte', n(e) == 0 and A)
@@ -37,7 +49,7 @@ for (t, e), f in {('Project Officer', 'Catholic Relief Services'): 'Programmes, 
 for t, n_ in {'Senior Growth Analyst': 'c', 'Head of Performance Marketing': 'c', 'Growth Analyst': 'j'}.items(): verifie(f'niveau : {t}', B.fiche(of(1, titre=t, texte='2 years of experience'), 'X', '2027-01-05')['n'] == n_)
 import ajouter as A
 def ot(**k): return {**dict(t='Finance Manager', e='VINCI Construction', v='Abidjan', c=['ci'], n='c', u='https://jobs.vinci.com/en/job/-/-/1440/47884268928', l='', x=''), **k}
-def base(): return {'offres': {B.cle(ot()['u']): dict(source='VINCI', r=ot(d='2027-01-04', f='Finance et risque'), manque=0)}}
+def base(): return {'offres': {B.cle(ot()['u']): dict(source='VINCI', r=ot(d='2027-01-04', f='Finance et risque'))}}
 def verdict(**k): return A.cherche(ot(**k), base()['offres'])[0]
 AUTRE = 'https://autre.com/annonce/finance-manager'
 verifie('ajout : même lien, déjà en ligne', verdict(t='Titre différent') == 'deja')
