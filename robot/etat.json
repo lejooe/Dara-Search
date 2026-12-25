@@ -18411,7 +18411,10 @@
 "n": "c",
 "d": "2026-12-21",
 "u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22271",
-"g": "f"
+"g": "f",
+"r": [
+"cm"
+]
 },
 "depuis": "2026-12-23"
 },
@@ -18547,7 +18550,10 @@
 "n": "c",
 "d": "2026-12-17",
 "u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22298",
-"g": "f"
+"g": "f",
+"r": [
+"td"
+]
 },
 "depuis": "2026-12-23"
 },
@@ -18666,7 +18672,10 @@
 "n": "c",
 "d": "2026-12-02",
 "u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22184",
-"g": "e"
+"g": "e",
+"r": [
+"ng"
+]
 },
 "depuis": "2026-12-23"
 },
@@ -24262,7 +24271,10 @@
 "f": "Données et produit",
 "n": "j",
 "d": "2026-12-23",
-"u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38796"
+"u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38796",
+"r": [
+"ml"
+]
 },
 "depuis": "2026-12-25"
 },
@@ -24738,5 +24750,5 @@
 "gel": 0
 }
 },
-"total": 662
+"total": 665
 }

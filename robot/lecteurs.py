@@ -327,12 +327,12 @@ def totalenergies(s):
 
 
 def onu(s):
-    """Postes internationaux seulement (cadres P et D, consultants) : les postes GS et NPO sont réservés aux nationaux ou aux résidents."""
+    """Cadres internationaux (P, D, FS) et cadres nationaux (NPO, signalés « national »). Les postes GS, recrutés sur place, sont écartés."""
     j = json.loads(lire('https://careers.un.org/api/public/opening/jo/list/filteredV2/en', {'filterConfig': {'keyword': ''}, 'pagination': {'page': 0, 'itemPerPage': 2000, 'sortBy': 'startDate', 'sortDirection': -1}}))['data']
     if len(j['list']) < j['count'] * .95:
         raise ValueError('liste incomplète')
     return [dict(titre=k['postingTitle'], lieu=' ; '.join(d['description'].title() for d in k.get('dutyStation') or []), url=f"https://careers.un.org/jobSearchDescription/{k['jobId']}?language=en",
-                 publie=jour(k.get('startDate')), limite=jour(k.get('endDate')), texte=brut(k.get('jobDescription'))) for k in j['list'] if k['categoryCode'] in ('PD', 'FS')]
+                 publie=jour(k.get('startDate')), limite=jour(k.get('endDate')), texte=brut(k.get('jobDescription')), national=k['categoryCode'] == 'NPO') for k in j['list'] if k['categoryCode'] in ('PD', 'FS', 'NPO')]
 
 
 def socium(s):

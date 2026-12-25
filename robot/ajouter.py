@@ -5,7 +5,7 @@ publier   : ajoute les absentes à robot/etat.json et jobs/jobs.json (à enregis
 controler : après la mise en ligne, vérifie que chaque lien court du post ouvre bien une offre sur le site.
 
 offres.json : liste de {"t": intitulé, "e": employeur, "v": ville, "c": ["ci"], "n": "j" ou "c", "u": lien de l'employeur,
- "l": date limite AAAA-MM-JJ ou "", "x": expérience ou "", "g": "f" si français demandé (facultatif), "post": true si l'offre est dans le post,
+ "l": date limite AAAA-MM-JJ ou "", "x": expérience ou "", "g": "f" si français demandé (facultatif), "r": ["td"] si l'offre est réservée aux ressortissants de ces pays (facultatif), "post": true si l'offre est dans le post,
  "decision": facultatif, après lecture d'un cas « à trancher » : "nouvelle", ou le lien employeur de l'offre déjà en ligne}"""
 import datetime as dt, json, re, sys, time, unicodedata, urllib.parse, urllib.request
 from pathlib import Path
@@ -65,6 +65,7 @@ def traiter(offres, etat, auj):
         if v == 'neuve':
             r = dict(t=o['t'], e=o['e'], v=o.get('v') or '', c=o['c'], f=o.get('f') or B.metier(o['t'], o['e']), n=o['n'], d=auj, l=o.get('l') or '', x=o.get('x') or '', u=o['u'])
             if o.get('g'): r['g'] = o['g']
+            if o.get('r'): r['r'] = o['r']
             off[k] = dict(source='main', r=r, depuis=auj)
         if v != 'doute' and o.get('post'):  # dans le post : « Sélection Dara », et jamais coupée par le plafond par employeur
             off[k]['r']['s'] = 1; off[k]['source'] = 'main'

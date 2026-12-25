@@ -28,7 +28,11 @@ OUI = re.compile(r"\b(?:manager|director|directeur|directrice|head|lead|leader|c
 FORT = re.compile(r"\bchef(?:fe)? (?:de (?:projets?|produits?|service|d[eé]partement|mission|division|agence|chantier)|comptable)\b|\bassistant (?:general |country |finance |hr |vice )?(?:manager|director|president)\b|\bbusiness developp?ers?\b|\b(?:general|corporate) (?:counsel|secretary)|secr[eé]taire g[eé]n[eé]ral|\b(?:information security|internal control) officer|contr[oô]le interne|\b(?:maintenance|warehouse|automation|electrical|front office|admin|hr admin|administration|software|engineering|customer (?:service|support|care|experience)|technical support|logistics|site|agent operations|agent liquidity|field operations|field service|coordination) (?:[\w&]+ )?(?:regional )?(?:manager|lead|director|head)s?\b|\b(?:head|director|vp|vice president) (?:of|,)|\b(?:responsable|directeur|directrice|country manager|general manager|program(?:me)? manager|project manager)\b|\bcoordinat(?:or|eur|rice)\b|(?<!technicien )\bing[eé]nieure?s?\b|\bengineers?\b|\bengineering\b|\barchitecte?s?\b|\b(?:software|backend|frontend|full[- ]?stack|bi|servicenow|sap)\b.*\bdeveloper|\bd[eé]veloppeu(?:r|se)\b|\bdata steward|\bteam leader (?:marketing|general ledger|finance)", re.I)
 # Exclus même avec un titre d'encadrement : stages, cuisine, étages, conduite, exécution
 DUR = re.compile(r"\b(?:intern|interns|internship|stage|stagiaires?|alternan\w*|apprenti\w*|trainee|learner|b[eé]n[eé]vole|volunteer|sous chef|chef de (?:partie|rang)|sushi|teppanyaki|bartender|butler|butcher|boucher|steward|driver|chauffeur|housekeep\w*|laundry|night manager|duty manager|(?:restaurant|bar|outlet|shift|store|retail) manager|guest relations?|reservations?|technicien\w*|technicians?|handyman|teacher|enseignante?|magasin|executive assistant|help ?desk|engineering (?:administrator|operator|painter))\b(?! steward)", re.I)
-LOCAL = re.compile(r"only open to (?:citizens|nationals)|(?:nationals?|citizens?) only|open to (?:\w+ ){1,3}nationals only|r[eé]serv[eé]e? aux (?:nationaux|ressortissants)|nationalit[eé] \w+ (?:exig|requis|obligatoire)|[eê]tre de nationalit[eé] \w+|must be an? (?:\w+ ){1,2}(?:national|citizen)\b", re.I)
+# offre réservée aux nationaux : affichée avec la mention, dans le texte de l'annonce ou dans l'intitulé
+NATIONAUX = re.compile(r"only open to (?:citizens|nationals?\b)|(?:nationals?|citizens?) only|open to (?:\w+ ){1,3}nationals only|national candidates only|r[eé]serv[eé]e?s? aux (?:nationaux|ressortissants)|nationalit[eé] \w+ (?:exig|requis|obligatoire)|[eê]tre de nationalit[eé] \w+|must be an? (?:\w+ ){1,2}(?:national|citizen)\b|citizens of \w+ only", re.I)
+NAT_TITRE = re.compile(r"\bnational position|\bnational consultanc|\bnational\(e\)|, NO[A-D]\b", re.I)
+# ailleurs que dans une ONG ou à l'ONU, « National Customer Manager » décrit un périmètre, pas une nationalité
+NAT_ONG = re.compile(r"^national(?:e|\(e\))? |\bnationale?s?(?:\(e\))? (?:expert|consultant|officer|professional)|(?:expert|consultant)e?(?:\(e\))?(?: \w+)? national\b", re.I)
 DOUTE = re.compile(r"local (?:recruitment|hire|appointment)|recrutement local|currently based in|must (?:already )?(?:be based|reside) in|r[eé]sider d[eé]j[aà]", re.I)
 METIERS = [('Direction générale', r'^general manager|country (?:director|manager)|directeur g[eé]n[eé]ral|directeur pays|director of country|managing director|program director|chief of staff|hotel manager|business unit director'),
  ('Commercial et marketing', r'business developp?er|account executive'), ('Ingénierie et technique', r'\bing[eé]nieur|\bengineer|architecte?\b|d[eé]veloppeu|developer(?!s? for)|devops|maintenance|travaux|g[eé]nie|electrical|m[eé]canique|mechanical|instrumentation|automation|power plant|chantier'), ('Commercial et marketing', r'account manager|key account|business developer'), ('Ressources humaines', r'\bhr\b|\brh\b|drh|human (?:resource|capital)|ressources humaines|\bpeople\b|\btalent|recrut|recruit|compensation|p&c|\bformation\b|learning|payroll|\bpaie\b'),
@@ -48,7 +52,7 @@ METIERS = [('Direction générale', r'^general manager|country (?:director|manag
  ('Opérations et logistique', r"administrati|traceab|\btrains\b|inspection|service delivery|liquidity|shift leader|regional lead|responsable ville|locatif|realty|restauration|\brooms\b|agronomy|\bfield\b|site manager|backline"),
  ('Projets et expertise', r'.')]
 # chez ces employeurs, un intitulé passe-partout (« Project Officer ») est un poste de programme
-ONG = re.compile(r'Catholic Relief|Save the Children|Plan International|IMPACT Initiatives|Norwegian Refugee|Médecins Sans|Humanité & Inclusion|GiveDirectly|Management Sciences|AGRA$|IITA|^ONU$|UNESCO|PNUD|Expertise France|Enko Education|^PUR$|^PATH$|FHI 360|Fondation Gates')
+ONG = re.compile(r'Catholic Relief|Save the Children|Plan International|IMPACT Initiatives|Norwegian Refugee|Médecins Sans|Humanité & Inclusion|GiveDirectly|Management Sciences|AGRA$|IITA|^ONU$|UNESCO|PNUD|Expertise France|Enko Education|^PUR$|^PATH$|FHI 360|Fondation Gates|UNFPA')
 SENIOR = re.compile(r'\bsenior\b|\bhead\b|\bdirector\b|\bdirect(?:eur|rice)\b|\bprincipal\b|\blead\b|\bchief\b', re.I)
 INTERNE = re.compile(r"\binternal (?:applicant|candidate)|candidat\w*(?:\.e)?s? internes?|\((?:internal|internes?)\b(?! control)", re.I)
 EXTERNE = re.compile(r"\s*\((?:external (?:applicants?|candidates?)|candidat\w*(?:\.e)?s? externes?|externes?|external)\)?\s*$", re.I)
@@ -126,7 +130,8 @@ def titre(t):
     t = re.sub(r"\s*[-–]?\s*Jumia\s*[-–]?\s*\(?\s*Full Time\s*\)?|\s*\(?(?:Fixed-Term|full[- ]time|H/F|F/H|M/F|H/F/X)\)?|\s*[-–]\s*Full Time", '', t, flags=re.I)
     t = re.sub(r'^\w+\s*\(\d+\)\s*', '', t); t = re.sub(r'(?:\s*\(?\b[FH]/[FH]\b\)?)+$', '', t)
     t = re.sub(r'^[\d/-]+/?\s*GD-\w+/\s*|^SN - ', '', t); t = re.sub(r'\(e\)', '(e)', t)
-    t = re.sub(r'\[open to all[^\]]*\]|\(link for external[^)]*\)|^re-?advertis\w+\s*:|\(temporary job opening\)', '', t, flags=re.I)
+    t = re.sub(r'\[open to (?:all|internal and external (?:applicant|candidate))[^\]]*\]|\(link for external[^)]*\)|^re-?advertis\w+\s*:|\(temporary job opening\)', '', t, flags=re.I)
+    t = re.sub(r'\[\s*\]|,\s*NO-?[A-D]\s*$', '', t)  # crochets vidés, grade national de l'ONU
     t = re.sub(r'\s+,', ',', re.sub(r'[\s_]+', ' ', t)).strip(' -–,')
     t = re.sub(r'(?i)(charg[eé]) \(e\)', r'\1(e)', t)
     t = re.sub(r'(?<=[a-z])\.[A-Z][\w &-]+$', '', t)  # service répété après un point
@@ -143,6 +148,21 @@ def annees(txt):
     m = re.search(r"(\d{1,2})\s*(?:\+|ans|years?|à\s*\d+\s*ans|(?:-|to)\s*\d+\s*years?)[^.]{0,60}(?:exp[eé]rience)|(?:exp[eé]rience)[^.]{0,60}?(\d{1,2})\s*(?:\+|ans|years?)", txt or '', re.I)
     n = int(m[1] or m[2]) if m else None
     return n if n and n <= 20 else None
+
+
+def limite_du_texte(t):
+    m = re.search(r"(?:application deadline|closing date)\s*:?\s*(\d{1,2})(?:st|nd|rd|th)?\s+(\w{3})\w*\s+(20\d\d)", t or '', re.I)
+    return L.jour(f'{m[1]} {m[2].title()} {m[3]}') if m else ''
+
+
+def nationaux(o, nom):
+    """Pays dont il faut la nationalité, et vrai si les résidents permanents sont aussi acceptés. ([], False) si l'offre est ouverte à tous."""
+    t = o['titre']; m = NATIONAUX.search(t) or NATIONAUX.search(o['texte'])
+    if not (m or o.get('national') or NAT_TITRE.search(t) or ONG.search(nom) and NAT_ONG.search(t)): return [], False
+    suite = re.split(r'[.!]\s|application deadline|please note', m.string[m.start():m.end() + 300], flags=re.I)[0] if m and m.string == o['texte'] else ''
+    cites = [k for k, x in MOTIF.items() if x.search(re.sub(r'\bniger\b(?=ian)', '', suite, flags=re.I))]
+    if 'cd' in cites and 'cg' in cites and not re.search('brazzaville', suite, re.I): cites.remove('cg')  # « Democratic Republic of Congo »
+    return cites or pays(o['lieu']), bool(re.search('permanent resident', suite, re.I))
 
 
 def langue(txt):
@@ -162,8 +182,8 @@ def juge(o, auj):
     if INTERNE.search(o['titre']): return 'non', 'réservée aux candidats internes'
     if o['limite'] and o['limite'] < auj: return 'non', 'date limite passée'
     if o['publie'] and (dt.date.fromisoformat(auj) - dt.date.fromisoformat(o['publie'])).days > AGE_MAX: return 'non', 'trop ancienne'
-    if re.search(r'^national(?:e|\(e\))? |\bnational position|national consultanc|\bnational\(e\)|open to (?:tier|internal|affected)|staff only|for internal applica|contrat national|local contract|ouvert aux candidats internes|\bG-?[2-7]\b', t, re.I): return 'non', 'réservée aux nationaux'
-    if re.search(r'\bnationale?s?(?:\(e\))? (?:expert|consultant|officer|professional)|(?:expert|consultant)e?(?:\(e\))?(?: \w+)? national\b|expert\(e\) national|citizens of \w+ only|, NO[A-D]\b', t, re.I): return 'non', 'réservée aux nationaux'
+    if re.search(r'open to (?:tier|affected|internal)|staff only|for internal applica|ouvert aux candidats internes', t, re.I) and not re.search('external (?:applicant|candidate)', t, re.I): return 'non', 'réservée aux candidats internes'
+    if re.search(r'contrat national|local contract|\bG-?[2-7]\b', t, re.I): return 'non', 'recrutement local'
     if re.search(r'service consultant|sales and service advisor|client advisor|collections (?:specialist|associate)|relationship banker|store coordinator|claims coordinator|area business manager', t, re.I): return 'non', 'poste hors cible'
     fort = FORT.search(t)
     if DUR.search(t) and not re.search('data steward', t, re.I) or NON.search(t) and not fort: return 'non', 'poste hors cible'
@@ -213,6 +233,9 @@ def fiche(o, nom, auj):
     if o['limite']: r['l'] = o['limite']
     g = langue(o['texte'])
     if g: r['g'] = g
+    q, p = nationaux(o, nom)
+    if q: r['r'] = q
+    if p: r['p'] = 1
     return r
 
 
@@ -260,7 +283,8 @@ def mettre_a_jour(etat, sources, lues, auj, details=lire_detail, fermee=page_fer
         afr = {cle(o['url']): o for o in brutes if pays(o['lieu'])}
         if len(afr) < len({o['url'] for o in brutes if pays(o['lieu'])}):
             A.append(f"{nom} : des offres différentes ont le même identifiant. Offres de la veille conservées."); vivantes |= set(siennes); continue
-        m['nb'] = len(brutes); m.pop('gel', None); saines.add(nom); vivantes |= set(afr); disparues |= set(siennes) - set(afr)
+        m['nb'] = len(brutes); m.pop('gel', None); saines.add(nom); vivantes |= set(afr)
+        disparues |= set(siennes) - {cle(o['url']) for o in brutes}  # toute la liste : une fiche illisible ce jour-là n'est pas une offre disparue
         neuves = []
         for k, o in afr.items():
             if k in off:
@@ -273,7 +297,8 @@ def mettre_a_jour(etat, sources, lues, auj, details=lire_detail, fermee=page_fer
         with cf.ThreadPoolExecutor(4) as e:
             list(e.map(lambda x: details(x[1]), neuves))
         for k, o in neuves:
-            if LOCAL.search(o['texte']): J['ecart']['réservée aux nationaux'] += 1; continue
+            if not o['limite']: o['limite'] = limite_du_texte(o['texte'])
+            if o['limite'] and o['limite'] < auj: J['ecart']['date limite passée'] += 1; continue
             if DOUTE.search(o['texte']): J['doute'].append((nom, titre(o['titre']), o['lieu'][:40], 'recrutement local possible', o['url'])); continue
             off[k] = dict(source=nom, r=fiche(o, o.get('employeur') or nom, auj), depuis=auj); J['ajout'].append(off[k]['r'])
     # les offres choisies à la main ne reviendraient pas seules : on ouvre leur page
@@ -300,6 +325,7 @@ def selection(etat, sources):
         l.sort(key=lambda r: r['d'], reverse=True); vus = set(); par[k] = [r for r in l if (r['e'], r['t'].lower()) not in deja and not ((x := (r['t'].lower(), tuple(sorted(r['c'])))) in vus or vus.add(x))]
     for (nom, _), l in par.items():
         l.sort(key=lambda r: r['d'], reverse=True); l.sort(key=lambda r: not (FRANCO & set(r['c'])))
+        reservees = [r for r in l if r.get('r')]; l = [r for r in l if not r.get('r')]; out += reservees  # affichées toutes, sans prendre la place des offres ouvertes à tous
         out += l[:plaf.get(nom, PLAFOND)]
         if len(l) > plaf.get(nom, PLAFOND): coupees[nom] = coupees.get(nom, 0) + len(l) - plaf.get(nom, PLAFOND)
     # à date égale, on alterne les employeurs pour ne pas en aligner dix de suite

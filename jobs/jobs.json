@@ -973,7 +973,10 @@
 "f": "Données et produit",
 "n": "j",
 "d": "2026-12-23",
-"u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38796"
+"u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38796",
+"r": [
+"ml"
+]
 },
 {
 "t": "Risk & Compliance Analyst, Juba, South Sudan, P-2",
@@ -3216,7 +3219,10 @@
 "n": "c",
 "d": "2026-12-21",
 "u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22271",
-"g": "f"
+"g": "f",
+"r": [
+"cm"
+]
 },
 {
 "t": "Pharmaceutical and Medical Products Manager, Niger",
@@ -4443,7 +4449,10 @@
 "n": "c",
 "d": "2026-12-17",
 "u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22298",
-"g": "f"
+"g": "f",
+"r": [
+"td"
+]
 },
 {
 "t": "Manager, Transformation Project Management – HR Data Quality",
@@ -4712,6 +4721,19 @@
 "g": "f"
 },
 {
+"t": "Partnerships Advisor South Sudan Juba",
+"e": "Norwegian Refugee Council",
+"v": "Juba",
+"c": [
+"ss"
+],
+"f": "Commercial et marketing",
+"n": "j",
+"d": "2026-12-16",
+"u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22295",
+"g": "e"
+},
+{
 "t": "In-Country Grants Officer - Ghana",
 "e": "AGRA",
 "v": "",
@@ -4830,6 +4852,19 @@
 "n": "j",
 "d": "2026-12-16",
 "u": "https://apply.workable.com/j/1B8D5BD147",
+"g": "e"
+},
+{
+"t": "Head of Programme Support Unit South Sudan Juba",
+"e": "Norwegian Refugee Council",
+"v": "Juba",
+"c": [
+"ss"
+],
+"f": "Programmes, santé et éducation",
+"n": "c",
+"d": "2026-12-16",
+"u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22294",
 "g": "e"
 },
 {
@@ -6991,6 +7026,22 @@
 "d": "2026-12-02",
 "u": "https://careers.olamagri.com/job/Regional-Talent-Acquisition-Lead/62028444/",
 "g": "e"
+},
+{
+"t": "WASH and Shelter Programme Development Manager Nigeria Maiduguri",
+"e": "Norwegian Refugee Council",
+"v": "Maiduguri",
+"c": [
+"ng"
+],
+"f": "Programmes, santé et éducation",
+"n": "c",
+"d": "2026-12-02",
+"u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22184",
+"g": "e",
+"r": [
+"ng"
+]
 },
 {
 "t": "Ingénieur (e) Fluides",
