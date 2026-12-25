@@ -88,6 +88,7 @@ main{padding-block:clamp(28px,4vw,48px)}
 .fav{width:44px;height:44px;flex:none;border-radius:50%;border:1px solid #d5c8b9;background:#fff;display:grid;place-items:center;padding:0}.fav:hover{border-color:var(--cuivre)}
 .fav svg{width:20px;height:20px;fill:none;stroke:var(--cuivre);stroke-width:2;stroke-linejoin:round}.fav[aria-pressed=true]{background:var(--lin)}.fav[aria-pressed=true] svg{fill:var(--cuivre)}
 .rep{font-size:15px;color:var(--gris);margin-top:16px}
+.rep button{font:inherit;color:inherit;background:none;border:0;padding:6px 0;text-decoration:underline;cursor:pointer}.rep button:disabled{opacity:.5;cursor:default}
 .row .co{font-weight:500;margin-top:2px}
 .meta{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:8px;font-size:14px;color:var(--gris)}
 .meta span{display:inline-flex;align-items:center;gap:6px}.meta .fl{width:18px;height:18px}
@@ -331,11 +332,22 @@ function route(){
  if(!j){return}
  const link=HOME+'#'+j.id,msg=encodeURIComponent(`${j.t}, ${j.e} (${place(j)})\n${link}`);
  const near=J.filter(o=>o!==j&&(o.f===j.f||o.e===j.e)&&o.c.some(c=>j.c.includes(c)||FR.includes(c)&&j.c.some(x=>FR.includes(x)))).slice(0,3);
- $('fiche').innerHTML=`<p><a href="#offres">← Toutes les offres</a></p><div style="margin-top:18px">${logo(j)}</div><h1>${esc(j.t)}</h1>${j.r?`<p style="margin-top:12px">${nat(j,1)}</p>`:''}<p class="co">${esc(j.e)}</p>${E[j.e]?`<p class="de">${esc(E[j.e])}</p>`:''}<dl><div><dt>Lieu</dt><dd>${j.c.slice(0,5).map(flag).join('')}${esc((j.v?j.v+', ':'')+j.c.map(c=>P[c]).join(', '))}</dd></div><div><dt>Expérience</dt><dd>${j.x?esc(j.x):"À voir dans l'annonce"}</dd></div><div><dt>Métier</dt><dd>${esc(j.f)}</dd></div><div><dt>Date limite</dt><dd>${j.l?nice(j.l):'Non précisée'}</dd></div></dl><div class="act"><a class="btn" href="${esc(out(j.u))}" target="_blank" rel="noopener">${j.u.includes('sociumjob.com')?'Postuler sur SociumJob':"Postuler sur le site de l'employeur"}</a><a class="btn o" href="https://wa.me/?text=${msg}" target="_blank" rel="noopener">Partager sur WhatsApp</a><button class="btn o" id="cp">Copier le lien</button>${heart(j)}</div><p class="rep">Le poste n'est plus ouvert ? <a href="mailto:recruitment@dara-advisory.com?subject=${encodeURIComponent('Offre expirée : '+j.t+', '+j.e)}&body=${encodeURIComponent(link)}">Signaler une offre expirée</a></p>${near.length?`<h2>Offres proches</h2>${near.map(row).join('')}`:''}`;
+ $('fiche').innerHTML=`<p><a href="#offres">← Toutes les offres</a></p><div style="margin-top:18px">${logo(j)}</div><h1>${esc(j.t)}</h1>${j.r?`<p style="margin-top:12px">${nat(j,1)}</p>`:''}<p class="co">${esc(j.e)}</p>${E[j.e]?`<p class="de">${esc(E[j.e])}</p>`:''}<dl><div><dt>Lieu</dt><dd>${j.c.slice(0,5).map(flag).join('')}${esc((j.v?j.v+', ':'')+j.c.map(c=>P[c]).join(', '))}</dd></div><div><dt>Expérience</dt><dd>${j.x?esc(j.x):"À voir dans l'annonce"}</dd></div><div><dt>Métier</dt><dd>${esc(j.f)}</dd></div><div><dt>Date limite</dt><dd>${j.l?nice(j.l):'Non précisée'}</dd></div></dl><div class="act"><a class="btn" href="${esc(out(j.u))}" target="_blank" rel="noopener">${j.u.includes('sociumjob.com')?'Postuler sur SociumJob':"Postuler sur le site de l'employeur"}</a><a class="btn o" href="https://wa.me/?text=${msg}" target="_blank" rel="noopener">Partager sur WhatsApp</a><button class="btn o" id="cp">Copier le lien</button>${heart(j)}</div><p class="rep">Le poste n'est plus ouvert ? <button id="sig" type="button">Signaler une offre expirée</button><span id="sigok" role="status"></span></p>${near.length?`<h2>Offres proches</h2>${near.map(row).join('')}`:''}`;
  $('fiche').querySelector('.act a').onclick=()=>track('postuler',j);$('fiche').querySelector('.act a.o').onclick=()=>track('partage-whatsapp',j);track('offre-ouverte',j);
  $('cp').onclick=async()=>{track('copie-lien',j);try{await navigator.clipboard.writeText(link);$('cp').textContent='Lien copié'}catch{$('cp').textContent='Copie impossible ici'}};
+ signaler(j,link);
  scrollTo(0,0);
 }
+// Signalement en un clic : Web3Forms transmet l'offre dans la boîte Dara (clé publique, ce n'est pas un secret)
+const CLE_SIGNAL='a01f6a40-c44c-4adb-b129-382b5f338ec4';
+let sig=new Set;try{const x=JSON.parse(localStorage.getItem('dara-signal'));if(Array.isArray(x))sig=new Set(x)}catch{}
+const signaler=(j,link)=>{
+ const b=$('sig'),m=$('sigok'),merci=()=>{b.hidden=true;m.textContent="Merci, c'est signalé."};
+ if(sig.has(j.u))return merci();
+ b.onclick=async()=>{b.disabled=true;m.textContent='';
+  try{const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},signal:AbortSignal.timeout?.(12000),body:JSON.stringify({access_key:CLE_SIGNAL,subject:`Offre expirée ? ${j.t}, ${j.e}`,Offre:j.t,Employeur:j.e,Lieu:(j.v?j.v+', ':'')+j.c.map(c=>P[c]).join(', '),'Annonce employeur':j.u,'Page Dara':link})});if(!r.ok)throw 0;
+   sig.add(j.u);try{localStorage.setItem('dara-signal',JSON.stringify([...sig].slice(-300)))}catch{}track('signalement',j);merci()}
+  catch{b.disabled=false;m.textContent=" L'envoi n'a pas marché, réessayez dans un instant."}}};
 const go=()=>{n=20;draw()};
 Promise.all([fetch('/jobs/jobs.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}),fetch('/jobs/employeurs.json',{cache:'no-cache'}).then(r=>r.json()).catch(()=>({}))]).then(([d,em])=>{for(const[k,x]of Object.entries(em)){if(x.p)E[k]=x.p;if(x.l)LG[k]=x.l}
  const ids={};J=d.filter(j=>!j.l||day(j.l)>=TODAY).map(j=>({...j,id:(b=>{ids[b]=(ids[b]||0)+1;return ids[b]>1?b+'-'+ids[b]:b})('offre-'+norm(j.t+' '+j.e).replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'').slice(0,70)),lv:level(j),w:norm(E[j.e]||''),tt:new Set(toks(j.t).map(st)),k:norm([j.t,j.e,j.v,j.f,NV[level(j)],...j.c.map(c=>P[c])].join(' ')).replace(/’/g,"'")}));
