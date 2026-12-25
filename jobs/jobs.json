@@ -313,6 +313,40 @@
 "g": "e"
 },
 {
+"t": "(CDI) Operations Specialist",
+"e": "Pacific International Lines",
+"v": "",
+"c": [
+"ci"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-25",
+"u": "https://careers.pilship.com/job/%28CDI%29-Operations-Specialist/61654644/",
+"i": 1,
+"g": "f",
+"r": [
+"ci"
+]
+},
+{
+"t": "Bid Development Lead",
+"e": "Plan International",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Programmes, santé et éducation",
+"n": "c",
+"d": "2026-12-25",
+"u": "https://jobs.plan-international.org/job/Nairobi-Bid-Development-Lead/1466933233/",
+"i": 1,
+"g": "e",
+"r": [
+"ke"
+]
+},
+{
 "t": "Marketing Coordinator",
 "e": "Hilton",
 "v": "Alexandria",
@@ -324,6 +358,113 @@
 "d": "2026-12-25",
 "u": "https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/236643",
 "g": "e"
+},
+{
+"t": "Risk and Compliance Officer",
+"e": "Plan International",
+"v": "",
+"c": [
+"ke"
+],
+"f": "Juridique et conformité",
+"n": "j",
+"d": "2026-12-25",
+"u": "https://jobs.plan-international.org/job/Nairobi-Risk-and-Compliance-Officer/1467782733/",
+"i": 1,
+"g": "e",
+"r": [
+"ke"
+]
+},
+{
+"t": "Senior Country Expert - DAPP",
+"e": "Plan International",
+"v": "",
+"c": [
+"eg"
+],
+"f": "Programmes, santé et éducation",
+"n": "c",
+"d": "2026-12-25",
+"u": "https://jobs.plan-international.org/job/Cairo-Senior-Country-Expert-DAPP/1468237333/",
+"i": 1,
+"l": "2027-01-04",
+"g": "e",
+"r": [
+"eg"
+]
+},
+{
+"t": "Project Officer, UNHCR - Livelihood",
+"e": "Plan International",
+"v": "",
+"c": [
+"eg"
+],
+"f": "Programmes, santé et éducation",
+"n": "c",
+"d": "2026-12-25",
+"u": "https://jobs.plan-international.org/job/Aswan-Project-Officer%2C-UNHCR-Livelihood/1468545333/",
+"i": 1,
+"l": "2027-01-05",
+"g": "e",
+"r": [
+"eg"
+]
+},
+{
+"t": "Project Manager, UNHCR - Livelihood (Alexandria)",
+"e": "Plan International",
+"v": "",
+"c": [
+"eg"
+],
+"f": "Programmes, santé et éducation",
+"n": "c",
+"d": "2026-12-25",
+"u": "https://jobs.plan-international.org/job/Alexandria-Project-Manager%2C-UNHCR-Livelihood-%28Alexandria%29/1467789033/",
+"i": 1,
+"l": "2027-01-04",
+"g": "e",
+"r": [
+"eg"
+]
+},
+{
+"t": "Project Manager, Cairo Culinary Training Programme - DAPP",
+"e": "Plan International",
+"v": "",
+"c": [
+"eg"
+],
+"f": "Programmes, santé et éducation",
+"n": "c",
+"d": "2026-12-25",
+"u": "https://jobs.plan-international.org/job/Cairo-Project-Manager%2C-Cairo-Culinary-Training-Programme-DAPP/1467410233/",
+"i": 1,
+"l": "2027-01-04",
+"g": "e",
+"r": [
+"eg"
+]
+},
+{
+"t": "UNHCR Child Protection Project Manager (Cairo)",
+"e": "Plan International",
+"v": "",
+"c": [
+"eg"
+],
+"f": "Programmes, santé et éducation",
+"n": "c",
+"d": "2026-12-25",
+"u": "https://jobs.plan-international.org/job/Cairo-UNHCR-Child-Protection-Project-Manager-%28Cairo%29/1467686033/",
+"i": 1,
+"l": "2027-01-04",
+"g": "e",
+"r": [
+"eg"
+]
 },
 {
 "t": "Software Developer and eChannel’s Officer",
@@ -684,6 +825,24 @@
 "u": "https://worldbankgroup.csod.com/ux/ats/careersite/1/home/requisition/39923?c=worldbankgroup",
 "l": "2027-01-16",
 "g": "e"
+},
+{
+"t": "Rwanda Financial Analyst",
+"e": "One Acre Fund",
+"v": "Kigali",
+"c": [
+"rw"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-23",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8510989",
+"l": "2027-03-23",
+"g": "e",
+"r": [
+"rw"
+],
+"p": 1
 },
 {
 "t": "Directeur de la restauration",
@@ -2568,6 +2727,24 @@
 "g": "e"
 },
 {
+"t": "Tupande Facility Services Management Specialist",
+"e": "One Acre Fund",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8508682",
+"l": "2027-03-22",
+"g": "e",
+"r": [
+"ke"
+],
+"p": 1
+},
+{
 "t": "Commercial Analyst – Unit Economics & Pricing",
 "e": "M-KOPA",
 "v": "",
@@ -2673,18 +2850,21 @@
 "g": "f"
 },
 {
-"t": "Political affairs officer, P3",
+"t": "Political affairs officer",
 "e": "ONU",
-"v": "Nairobi",
+"v": "Mogadishu",
 "c": [
-"ke"
+"so"
 ],
 "f": "Programmes, santé et éducation",
-"n": "c",
+"n": "j",
 "d": "2026-12-22",
-"u": "https://careers.un.org/jobSearchDescription/290887?language=en",
-"l": "2026-12-29",
-"g": "f"
+"u": "https://careers.un.org/jobSearchDescription/289998?language=en",
+"l": "2027-01-06",
+"g": "f",
+"r": [
+"so"
+]
 },
 {
 "t": "Le/la responsable de la protection des personnes et de l'inclusion(ré-ouverture)",
@@ -2712,6 +2892,22 @@
 "d": "2026-12-22",
 "u": "https://careers.b2gold.com/job/Bamako-Directeur-adjoint-de-la-cha%C3%AEne-d&apos;approvisionnement/609203317/",
 "g": "f"
+},
+{
+"t": "National Consultancy: Public Finance Specialist - Integrated Development Financing Assessment and Strategy (IDFAS)",
+"e": "UNFPA",
+"v": "",
+"c": [
+"ug"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2003/job/38746",
+"l": "2027-01-06",
+"r": [
+"ug"
+]
 },
 {
 "t": "Field Manager CAR Kaga Bandoro",
@@ -2855,18 +3051,21 @@
 "u": "https://ekhw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/396"
 },
 {
-"t": "Associate Humanitarian Affairs Officer, P2",
+"t": "Associate finance officer",
 "e": "ONU",
 "v": "Addis-Abeba",
 "c": [
 "et"
 ],
-"f": "Programmes, santé et éducation",
+"f": "Finance et risque",
 "n": "j",
 "d": "2026-12-22",
-"u": "https://careers.un.org/jobSearchDescription/290831?language=en",
-"l": "2027-01-21",
-"g": "f"
+"u": "https://careers.un.org/jobSearchDescription/290670?language=en",
+"l": "2026-12-29",
+"g": "f",
+"r": [
+"et"
+]
 },
 {
 "t": "Géologue principal de la Mine souterraine",
@@ -2971,6 +3170,20 @@
 "g": "e"
 },
 {
+"t": "Political affairs officer, P3",
+"e": "ONU",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Programmes, santé et éducation",
+"n": "c",
+"d": "2026-12-22",
+"u": "https://careers.un.org/jobSearchDescription/290887?language=en",
+"l": "2026-12-29",
+"g": "f"
+},
+{
 "t": "Associate Technical Director, HIV",
 "e": "FHI 360",
 "v": "Accra",
@@ -2981,6 +3194,20 @@
 "n": "c",
 "d": "2026-12-22",
 "u": "https://fhi.wd1.myworkdayjobs.com/FHI_360_External_Career_Portal/job/Accra-Ghana/Associate-Technical-Director--HIV_Requisition-2026201850"
+},
+{
+"t": "Associate Humanitarian Affairs Officer, P2",
+"e": "ONU",
+"v": "Addis-Abeba",
+"c": [
+"et"
+],
+"f": "Programmes, santé et éducation",
+"n": "j",
+"d": "2026-12-22",
+"u": "https://careers.un.org/jobSearchDescription/290831?language=en",
+"l": "2027-01-21",
+"g": "f"
 },
 {
 "t": "Coordinateur Sûreté",
@@ -3169,18 +3396,21 @@
 "g": "f"
 },
 {
-"t": "Consultant/Cabinet international pour la réalisation de l'état des lieux du contrat entre Etat-ESCOM",
+"t": "National expert in health system governance and strategic positioning (UHIS)",
 "e": "Expertise France",
-"v": "Abidjan",
+"v": "Le Caire",
 "c": [
-"ci"
+"eg"
 ],
 "f": "Programmes, santé et éducation",
-"n": "j",
+"n": "c",
 "d": "2026-12-21",
-"u": "https://expertise-france.gestmax.fr/16975/1/consultant-cabinet-international-pour-la-realisation-de-l-etat-des-lieux-du-contrat-entre-etat-escom/fr_FR",
+"u": "https://expertise-france.gestmax.fr/16971/1/national-expert-in-health-system-governance-and-strategic-positioning-uhis-h-f/fr_FR",
 "l": "2027-01-20",
-"g": "f"
+"g": "f",
+"r": [
+"eg"
+]
 },
 {
 "t": "Coordinateur-trice supply- pool d’urgence",
@@ -3207,6 +3437,18 @@
 "d": "2026-12-21",
 "u": "https://careers.olamagri.com/job/Assistant-Finance-Manager/58792144/",
 "g": "e"
+},
+{
+"t": "Security Analyst",
+"e": "PNUD",
+"v": "Mogadiscio",
+"c": [
+"so"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38731"
 },
 {
 "t": "HR & Administration Manager Cameroon&CAR",
@@ -3366,18 +3608,21 @@
 "g": "f"
 },
 {
-"t": "Cybersecurity Key Expert - SDBA West Africa",
+"t": "National expert in women-responsive health financing and benefit-package design (UHIS)",
 "e": "Expertise France",
-"v": "",
+"v": "Le Caire",
 "c": [
-"ng"
+"eg"
 ],
-"f": "Données et produit",
+"f": "Finance et risque",
 "n": "j",
 "d": "2026-12-21",
-"u": "https://expertise-france.gestmax.fr/16968/1/cybersecurity-key-expert-sdba-west-africa-h-f/fr_FR",
+"u": "https://expertise-france.gestmax.fr/16969/1/national-expert-in-women-responsive-health-financing-and-benefit-package-design-uhis-h-f/fr_FR",
 "l": "2027-01-20",
-"g": "e"
+"g": "f",
+"r": [
+"eg"
+]
 },
 {
 "t": "Responsable des activites de sante mentale- pool d’urgence",
@@ -3420,18 +3665,21 @@
 "g": "e"
 },
 {
-"t": "Project Manager - SDBA West Africa",
+"t": "National expert in strategic purchasing and health insurance (UHIA)",
 "e": "Expertise France",
-"v": "",
+"v": "Le Caire",
 "c": [
-"ng"
+"eg"
 ],
-"f": "Programmes, santé et éducation",
+"f": "Opérations et logistique",
 "n": "c",
 "d": "2026-12-21",
-"u": "https://expertise-france.gestmax.fr/16967/1/project-manager-sdba-west-africa-h-f/fr_FR",
+"u": "https://expertise-france.gestmax.fr/16966/1/national-expert-in-strategic-purchasing-and-health-insurance-uhia-h-f/fr_FR",
 "l": "2027-01-20",
-"g": "f"
+"g": "f",
+"r": [
+"eg"
+]
 },
 {
 "t": "Responsable de la pharmacie projet",
@@ -3474,6 +3722,23 @@
 "g": "e"
 },
 {
+"t": "National expert in healthcare quality and accreditation (GAHAR)",
+"e": "Expertise France",
+"v": "Le Caire",
+"c": [
+"eg"
+],
+"f": "Finance et risque",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://expertise-france.gestmax.fr/16965/1/national-expert-in-healthcare-quality-and-accreditation-gahar-h-f/fr_FR",
+"l": "2027-01-20",
+"g": "f",
+"r": [
+"eg"
+]
+},
+{
 "t": "Finance Coordinator Kenya Nairobi",
 "e": "Norwegian Refugee Council",
 "v": "Nairobi",
@@ -3485,6 +3750,48 @@
 "d": "2026-12-21",
 "u": "https://ekum.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2019/job/22349",
 "g": "e"
+},
+{
+"t": "Consultant/Cabinet international pour la réalisation de l'état des lieux du contrat entre Etat-ESCOM",
+"e": "Expertise France",
+"v": "Abidjan",
+"c": [
+"ci"
+],
+"f": "Programmes, santé et éducation",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://expertise-france.gestmax.fr/16975/1/consultant-cabinet-international-pour-la-realisation-de-l-etat-des-lieux-du-contrat-entre-etat-escom/fr_FR",
+"l": "2027-01-20",
+"g": "f"
+},
+{
+"t": "Cybersecurity Key Expert - SDBA West Africa",
+"e": "Expertise France",
+"v": "",
+"c": [
+"ng"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-21",
+"u": "https://expertise-france.gestmax.fr/16968/1/cybersecurity-key-expert-sdba-west-africa-h-f/fr_FR",
+"l": "2027-01-20",
+"g": "e"
+},
+{
+"t": "Project Manager - SDBA West Africa",
+"e": "Expertise France",
+"v": "",
+"c": [
+"ng"
+],
+"f": "Programmes, santé et éducation",
+"n": "c",
+"d": "2026-12-21",
+"u": "https://expertise-france.gestmax.fr/16967/1/project-manager-sdba-west-africa-h-f/fr_FR",
+"l": "2027-01-20",
+"g": "f"
 },
 {
 "t": "Marketing Manager",
@@ -3754,17 +4061,22 @@
 "g": "e"
 },
 {
-"t": "Communication Designer – Extension",
+"t": "Tupande Strategy & Operations Associate",
 "e": "One Acre Fund",
-"v": "Kigali",
+"v": "Nairobi",
 "c": [
-"rw"
+"ke"
 ],
-"f": "Commercial et marketing",
-"n": "c",
+"f": "Opérations et logistique",
+"n": "j",
 "d": "2026-12-18",
-"u": "https://oneacrefund.org/vacancies/?gh_jid=8500141",
-"g": "e"
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8498253",
+"l": "2027-03-17",
+"g": "e",
+"r": [
+"ke"
+],
+"p": 1
 },
 {
 "t": "Director, Aviation Regulatory Affairs, Africa",
@@ -4018,6 +4330,19 @@
 "n": "c",
 "d": "2026-12-18",
 "u": "https://gatesfoundation.wd1.myworkdayjobs.com/Gates/job/Johannesburg-South-Africa/Senior-Program-Officer--Regional-Product-Introduction---Women-s-Health-Innovations_B021944",
+"g": "e"
+},
+{
+"t": "Communication Designer – Extension",
+"e": "One Acre Fund",
+"v": "Kigali",
+"c": [
+"rw"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-18",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8500141",
 "g": "e"
 },
 {
@@ -4334,6 +4659,19 @@
 "g": "e"
 },
 {
+"t": "National Customer Manager",
+"e": "DHL",
+"v": "Johannesburg",
+"c": [
+"za"
+],
+"f": "Commercial et marketing",
+"n": "c",
+"d": "2026-12-17",
+"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV354980ENGLOBALEXTERNAL/",
+"g": "e"
+},
+{
 "t": "Finance Manager",
 "e": "Reckitt",
 "v": "Lagos",
@@ -4384,6 +4722,23 @@
 "d": "2026-12-17",
 "u": "https://apply.workable.com/j/30049F628F",
 "g": "f"
+},
+{
+"t": "Associate logistics officer",
+"e": "ONU",
+"v": "Addis-Abeba",
+"c": [
+"et"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-12-17",
+"u": "https://careers.un.org/jobSearchDescription/289587?language=en",
+"l": "2027-01-16",
+"g": "f",
+"r": [
+"et"
+]
 },
 {
 "t": "Chargé.e de Finance pour l'Afrque Centrale, basé.e à Bangui ou Dakar",
@@ -4598,17 +4953,22 @@
 "g": "e"
 },
 {
-"t": "Ethiopia Regional Tree Field Operations Lead",
+"t": "Uganda Senior Procurement Specialist",
 "e": "One Acre Fund",
-"v": "Addis-Abeba",
+"v": "Jinja or Mubende",
 "c": [
-"et"
+"ug"
 ],
 "f": "Opérations et logistique",
 "n": "c",
 "d": "2026-12-16",
-"u": "https://oneacrefund.org/vacancies/?gh_jid=8492530",
-"g": "e"
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8476212",
+"l": "2027-03-11",
+"g": "e",
+"r": [
+"ug"
+],
+"p": 1
 },
 {
 "t": "Lead Security Engineer",
@@ -4825,6 +5185,19 @@
 "g": "e"
 },
 {
+"t": "Ethiopia Regional Tree Field Operations Lead",
+"e": "One Acre Fund",
+"v": "Addis-Abeba",
+"c": [
+"et"
+],
+"f": "Opérations et logistique",
+"n": "c",
+"d": "2026-12-16",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8492530",
+"g": "e"
+},
+{
 "t": "Product Security Lead",
 "e": "M-KOPA",
 "v": "",
@@ -5032,6 +5405,24 @@
 "g": "e"
 },
 {
+"t": "Integrated Pest Management & Post-harvest Research Specialist",
+"e": "One Acre Fund",
+"v": "Rubengera",
+"c": [
+"rw"
+],
+"f": "Projets et expertise",
+"n": "j",
+"d": "2026-12-15",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8484858",
+"l": "2027-03-14",
+"g": "e",
+"r": [
+"rw"
+],
+"p": 1
+},
+{
 "t": "Chief Information Security Officer, TeamApt Limited",
 "e": "Moniepoint",
 "v": "Lagos",
@@ -5137,6 +5528,18 @@
 "u": "https://careers.un.org/jobSearchDescription/289134?language=en",
 "l": "2027-01-29",
 "g": "f"
+},
+{
+"t": "PBF Secretariat Programme Management Analyst",
+"e": "PNUD",
+"v": "Juba",
+"c": [
+"ss"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-12-15",
+"u": "https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38616"
 },
 {
 "t": "Monitoring and Evaluation Officer CAR Kaga Bandoro",
@@ -5401,6 +5804,22 @@
 "d": "2026-12-14",
 "u": "https://careers.unesco.org/job/Dakar-Consultant-%28-Analyse-des-politiques-educatives%29/1380018857/",
 "g": "f"
+},
+{
+"t": "Senior Project Officer - ICT4D (Nigerian Nationals Only)",
+"e": "Catholic Relief Services",
+"v": "Abuja",
+"c": [
+"ng"
+],
+"f": "Programmes, santé et éducation",
+"n": "c",
+"d": "2026-12-14",
+"u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003069",
+"g": "e",
+"r": [
+"ng"
+]
 },
 {
 "t": "Deputy Director, Strategy Planning and Management - EO & PGRP",
@@ -5896,19 +6315,6 @@
 "g": "f"
 },
 {
-"t": "Airfreight Imports Specialist",
-"e": "DHL",
-"v": "Port Elizabeth",
-"c": [
-"za"
-],
-"f": "Opérations et logistique",
-"n": "c",
-"d": "2026-12-10",
-"u": "https://careers.dhl.com/global/en/job/DPDHGLOBALAV396434ENGLOBALEXTERNAL/",
-"g": "e"
-},
-{
 "t": "SSA Regional Security Manager",
 "e": "Reckitt",
 "v": "Lagos",
@@ -6048,6 +6454,23 @@
 "d": "2026-12-09",
 "u": "https://careers.ofi.com/job/Abidjan-Cocoa-Agronomy-Manager/1457187900/",
 "g": "f"
+},
+{
+"t": "Rwanda Legal and Compliance Associate",
+"e": "One Acre Fund",
+"v": "Kigali",
+"c": [
+"rw"
+],
+"f": "Juridique et conformité",
+"n": "j",
+"d": "2026-12-09",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8446151",
+"g": "e",
+"r": [
+"rw"
+],
+"p": 1
 },
 {
 "t": "Senior Manager, Fraud Detection at Scale",
@@ -6204,6 +6627,24 @@
 "n": "j",
 "d": "2026-12-08",
 "u": "https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/6019?c=axian-group"
+},
+{
+"t": "Rwanda Investigations Specialist",
+"e": "One Acre Fund",
+"v": "Kigali",
+"c": [
+"rw"
+],
+"f": "Finance et risque",
+"n": "j",
+"d": "2026-12-08",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8462756",
+"l": "2027-03-08",
+"g": "e",
+"r": [
+"rw"
+],
+"p": 1
 },
 {
 "t": "Senior Accountant",
@@ -7431,6 +7872,24 @@
 "g": "e"
 },
 {
+"t": "Rwanda Agricultural Soil Junior Scientist",
+"e": "One Acre Fund",
+"v": "Rubengera",
+"c": [
+"rw"
+],
+"f": "Projets et expertise",
+"n": "c",
+"d": "2026-11-26",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8419128",
+"l": "2027-02-24",
+"g": "e",
+"r": [
+"rw"
+],
+"p": 1
+},
+{
 "t": "Technical Operations Manager",
 "e": "IITA",
 "v": "Antananarivo",
@@ -7587,6 +8046,24 @@
 "g": "f"
 },
 {
+"t": "Nigeria Talent Acquisition Associate",
+"e": "One Acre Fund",
+"v": "Abuja",
+"c": [
+"ng"
+],
+"f": "Ressources humaines",
+"n": "j",
+"d": "2026-11-24",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8411125",
+"l": "2027-02-21",
+"g": "e",
+"r": [
+"ng"
+],
+"p": 1
+},
+{
 "t": "Country Director",
 "e": "Zipline",
 "v": "Kigali",
@@ -7738,6 +8215,24 @@
 "u": "https://sociumjob.com/jobs/responsable-conformite-digipay-congo-sa-1795451935421",
 "l": "2027-01-03",
 "g": "f"
+},
+{
+"t": "Uganda Head of Government Relations and Partnerships",
+"e": "One Acre Fund",
+"v": "Jinja",
+"c": [
+"ug"
+],
+"f": "Juridique et conformité",
+"n": "c",
+"d": "2026-11-20",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8405570",
+"l": "2027-02-19",
+"g": "e",
+"r": [
+"ug"
+],
+"p": 1
 },
 {
 "t": "Head of Credit, Kenya",
@@ -7923,6 +8418,24 @@
 "g": "e"
 },
 {
+"t": "Rwanda Procurement Specialist",
+"e": "One Acre Fund",
+"v": "Kigali",
+"c": [
+"rw"
+],
+"f": "Opérations et logistique",
+"n": "j",
+"d": "2026-11-17",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8395342",
+"l": "2027-02-15",
+"g": "e",
+"r": [
+"rw"
+],
+"p": 1
+},
+{
 "t": "Head of HR - West Central Africa",
 "e": "DHL",
 "v": "Douala",
@@ -7988,6 +8501,24 @@
 "g": "e"
 },
 {
+"t": "Tupande Agricultural Research and Extension Associate",
+"e": "One Acre Fund",
+"v": "Kakamega",
+"c": [
+"ke"
+],
+"f": "Projets et expertise",
+"n": "j",
+"d": "2026-11-13",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8385003",
+"l": "2027-02-11",
+"g": "e",
+"r": [
+"ke"
+],
+"p": 1
+},
+{
 "t": "Responsable Ressources Humaines",
 "e": "CFAO",
 "v": "Ouagadougou",
@@ -7999,6 +8530,33 @@
 "d": "2026-11-13",
 "u": "https://cfaocareers.talent-soft.com/offre-de-emploi/emploi-responsable-ressources-humaines-h-f_4216.aspx",
 "g": "f"
+},
+{
+"t": "Nigeria IT Operations and Tech Innovation Lead",
+"e": "One Acre Fund",
+"v": "Minna",
+"c": [
+"ng"
+],
+"f": "Données et produit",
+"n": "c",
+"d": "2026-11-12",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8378751",
+"l": "2027-02-09",
+"g": "e",
+"r": [
+"cd",
+"bi",
+"rw",
+"ng",
+"ke",
+"ug",
+"tz",
+"et",
+"zm",
+"mw"
+],
+"p": 1
 },
 {
 "t": "Partnerships Manager, North Central Region, Nigeria",
@@ -8258,6 +8816,24 @@
 "n": "j",
 "d": "2026-11-08",
 "u": "https://path.wd1.myworkdayjobs.com/External/job/Democratic-Republic-of-the-Congo-Remote/Ebola-Response-Consultant--Epidemic-Preparedness-and-Response--Global-Health-Programs_JR2649"
+},
+{
+"t": "Uganda Agroforestry Lead",
+"e": "One Acre Fund",
+"v": "Jinja",
+"c": [
+"ug"
+],
+"f": "Projets et expertise",
+"n": "c",
+"d": "2026-11-06",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8358985",
+"l": "2027-02-04",
+"g": "e",
+"r": [
+"ug"
+],
+"p": 1
 },
 {
 "t": "Site Manager (Northern Cape)",
@@ -8719,17 +9295,22 @@
 "g": "f"
 },
 {
-"t": "DRC People Operations & Safety Associate",
+"t": "Financial Reporting Specialist",
 "e": "One Acre Fund",
-"v": "Kinshasa",
+"v": "Kigali",
 "c": [
-"cd"
+"rw"
 ],
-"f": "Ressources humaines",
-"n": "c",
+"f": "Finance et risque",
+"n": "j",
 "d": "2026-10-19",
-"u": "https://oneacrefund.org/vacancies/?gh_jid=8288628",
-"g": "f"
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8299613",
+"l": "2027-01-17",
+"g": "e",
+"r": [
+"rw"
+],
+"p": 1
 },
 {
 "t": "Chef comptable",
@@ -8758,6 +9339,19 @@
 "g": "f"
 },
 {
+"t": "DRC People Operations & Safety Associate",
+"e": "One Acre Fund",
+"v": "Kinshasa",
+"c": [
+"cd"
+],
+"f": "Ressources humaines",
+"n": "c",
+"d": "2026-10-19",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8288628",
+"g": "f"
+},
+{
 "t": "Chef de Division Global Markets",
 "e": "Ecobank",
 "v": "",
@@ -8769,6 +9363,24 @@
 "d": "2026-10-13",
 "u": "https://fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/1475",
 "g": "f"
+},
+{
+"t": "Agricultural Trials Lead",
+"e": "One Acre Fund",
+"v": "Nairobi",
+"c": [
+"ke"
+],
+"f": "Projets et expertise",
+"n": "c",
+"d": "2026-10-13",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8267231",
+"l": "2027-01-08",
+"g": "e",
+"r": [
+"ke"
+],
+"p": 1
 },
 {
 "t": "Burundi Government Relations Lead",
@@ -8798,6 +9410,22 @@
 "d": "2026-10-12",
 "u": "https://gozem.breezy.hr/p/0cdf578bd7f7-senior-growth-analyst",
 "g": "f"
+},
+{
+"t": "Program Manager I - Emergency Response",
+"e": "Catholic Relief Services",
+"v": "",
+"c": [
+"ug"
+],
+"f": "Programmes, santé et éducation",
+"n": "c",
+"d": "2026-10-12",
+"u": "https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3002924",
+"g": "e",
+"r": [
+"ug"
+]
 },
 {
 "t": "Accounts Payable Analyst",
@@ -8850,6 +9478,42 @@
 "d": "2026-10-09",
 "u": "https://jobs.smartrecruiters.com/accorhotel/744000154643434",
 "g": "f"
+},
+{
+"t": "Rwanda Audit Compliance Specialist",
+"e": "One Acre Fund",
+"v": "Kigali",
+"c": [
+"rw"
+],
+"f": "Juridique et conformité",
+"n": "j",
+"d": "2026-10-06",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8249183",
+"l": "2027-01-03",
+"g": "e",
+"r": [
+"rw"
+],
+"p": 1
+},
+{
+"t": "Rwanda Master Data and Integration Specialist",
+"e": "One Acre Fund",
+"v": "Kigali",
+"c": [
+"rw"
+],
+"f": "Données et produit",
+"n": "j",
+"d": "2026-10-02",
+"u": "https://oneacrefund.org/vacancies/?gh_jid=8248758",
+"l": "2027-01-03",
+"g": "e",
+"r": [
+"rw"
+],
+"p": 1
 },
 {
 "t": "Head of Service Delivery, Africa",
