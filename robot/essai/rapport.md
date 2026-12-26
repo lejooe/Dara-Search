@@ -1,48 +1,45 @@
-# Robot Dara Jobs, 2026-12-25 (publier)
+# Robot Dara Jobs, 2026-12-26 (publier)
 
-**703 offres, dont 341 en Afrique francophone.** Ajoutées : 39. Retirées : 0. À trancher : 165.
+**702 offres, dont 337 en Afrique francophone.** Ajoutées : 3. Retirées : 10. À trancher : 162.
 
 ## Alertes
-- Visa : HTTPError : HTTP Error 429: Too Many Requests, 2 jours de suite. Offres de la veille conservées.
-- FHI 360 : HTTPError : HTTP Error 429: Too Many Requests, 2 jours de suite. Offres de la veille conservées.
-- Abbott : HTTPError : HTTP Error 429: Too Many Requests, 2 jours de suite. Offres de la veille conservées.
-- Procter & Gamble : HTTPError : HTTP Error 429: Too Many Requests, 2 jours de suite. Offres de la veille conservées.
+Aucune.
 
 ## Sources
 - AXIAN Group : 276 lues, 251 dans la zone, 121 retenues, 92 au-delà du plafond
 - Wave : 70 lues, 62 dans la zone, 38 retenues, 18 au-delà du plafond
-- Ecobank : 17 lues, 17 dans la zone, 13 retenues, 3 au-delà du plafond
+- Ecobank : 15 lues, 15 dans la zone, 12 retenues, 2 au-delà du plafond
 - Nestlé : 20 lues, 12 dans la zone, 4 retenues
 - Barry Callebaut : 3 lues, 3 dans la zone, 2 retenues
 - ofi : 13 lues, 5 dans la zone, 4 retenues
 - BERD : 1 lues, 1 dans la zone, 0 retenues
-- Banque mondiale : 102 lues, 14 dans la zone, 10 retenues
-- CMA CGM : 879 lues, 10 dans la zone, 2 retenues
+- Banque mondiale : 100 lues, 14 dans la zone, 10 retenues
+- CMA CGM : 913 lues, 9 dans la zone, 2 retenues
 - Jumia : 25 lues, 23 dans la zone, 18 retenues, 8 au-delà du plafond
 - One Acre Fund : 54 lues, 43 dans la zone, 24 retenues
 - Zipline : 251 lues, 29 dans la zone, 11 retenues, 1 au-delà du plafond
-- Accor : 5107 lues, 146 dans la zone, 42 retenues, 29 au-delà du plafond
-- M-KOPA : 47 lues, 28 dans la zone, 18 retenues, 8 au-delà du plafond
+- Accor : 5100 lues, 147 dans la zone, 43 retenues, 30 au-delà du plafond
+- M-KOPA : 45 lues, 26 dans la zone, 18 retenues, 8 au-delà du plafond
 - Moniepoint : 48 lues, 31 dans la zone, 14 retenues, 4 au-delà du plafond
 - Louis Dreyfus Company : 378 lues, 2 dans la zone, 2 retenues
-- Lesaffre : 189 lues, 21 dans la zone, 5 retenues
-- SGS : 3239 lues, 91 dans la zone, 14 retenues, 4 au-delà du plafond
+- Lesaffre : 190 lues, 21 dans la zone, 5 retenues
+- SGS : 3231 lues, 91 dans la zone, 14 retenues, 4 au-delà du plafond
 - GiveDirectly : 25 lues, 8 dans la zone, 3 retenues
 - Luno : 8 lues, 5 dans la zone, 5 retenues
 - Ozow : 14 lues, 14 dans la zone, 12 retenues, 2 au-delà du plafond
-- Dangote : 177 lues, 123 dans la zone, 73 retenues, 63 au-delà du plafond
-- AGL : 626 lues, 591 dans la zone, 134 retenues, 106 au-delà du plafond
+- Dangote : 176 lues, 122 dans la zone, 72 retenues, 62 au-delà du plafond
+- AGL : 627 lues, 592 dans la zone, 135 retenues, 106 au-delà du plafond
 - CFAO : 338 lues, 259 dans la zone, 44 retenues, 27 au-delà du plafond
 - Perenco : 14 lues, 5 dans la zone, 0 retenues
 - Orange : 95 lues, 95 dans la zone, 84 retenues, 42 au-delà du plafond
-- DHL : 57 lues, 57 dans la zone, 20 retenues, 10 au-delà du plafond
-- VINCI : 5826 lues, 17 dans la zone, 13 retenues
+- DHL : 56 lues, 56 dans la zone, 19 retenues, 9 au-delà du plafond
+- VINCI : 5816 lues, 17 dans la zone, 13 retenues
 - Alstom : 31 lues, 31 dans la zone, 29 retenues, 19 au-delà du plafond
-- Reckitt : 8 lues, 6 dans la zone, 5 retenues
-- Bureau Veritas : 599 lues, 3 dans la zone, 1 retenues
+- Reckitt : 7 lues, 5 dans la zone, 5 retenues
+- Bureau Veritas : 584 lues, 3 dans la zone, 1 retenues
 - Kuehne+Nagel : 40 lues, 3 dans la zone, 0 retenues
-- Standard Chartered : 1056 lues, 3 dans la zone, 2 retenues
-- MTN : 19 lues, 19 dans la zone, 16 retenues, 6 au-delà du plafond
+- Standard Chartered : 1015 lues, 3 dans la zone, 2 retenues
+- MTN : 18 lues, 18 dans la zone, 15 retenues, 5 au-delà du plafond
 - Airtel Africa : 8 lues, 8 dans la zone, 8 retenues
 - Coris Bank : 6 lues, 6 dans la zone, 2 retenues
 - Vivo Energy : 26 lues, 21 dans la zone, 4 retenues
@@ -51,14 +48,14 @@
 - Gozem : 19 lues, 19 dans la zone, 8 retenues
 - Solevo : 12 lues, 11 dans la zone, 6 retenues
 - Enko Education : 36 lues, 26 dans la zone, 10 retenues
-- Lapaire : 26 lues, 25 dans la zone, 4 retenues
+- Lapaire : 24 lues, 23 dans la zone, 4 retenues
 - CrossBoundary : 28 lues, 16 dans la zone, 16 retenues, 6 au-delà du plafond
 - PUR : 9 lues, 4 dans la zone, 3 retenues
 - Thunes : 39 lues, 2 dans la zone, 2 retenues
-- Alan : 119 lues, 3 dans la zone, 2 retenues
-- SociumJob : 124 lues, 118 dans la zone, 18 retenues
-- TotalEnergies : 1137 lues, 48 dans la zone, 20 retenues, 5 au-delà du plafond
-- ONU : 206 lues, 29 dans la zone, 22 retenues, 8 au-delà du plafond
+- Alan : 118 lues, 3 dans la zone, 2 retenues
+- SociumJob : 123 lues, 117 dans la zone, 18 retenues
+- TotalEnergies : 1154 lues, 47 dans la zone, 20 retenues, 5 au-delà du plafond
+- ONU : 198 lues, 27 dans la zone, 20 retenues, 7 au-delà du plafond
 - Endeavour Mining : 14 lues, 13 dans la zone, 11 retenues, 1 au-delà du plafond
 - Cauridor : 27 lues, 14 dans la zone, 7 retenues
 - SIFCA : 5 lues, 5 dans la zone, 2 retenues
@@ -77,28 +74,28 @@
 - Nala : 3 lues, 1 dans la zone, 0 retenues
 - Olam Agri : 15 lues, 15 dans la zone, 11 retenues
 - Eramet : 3 lues, 1 dans la zone, 1 retenues
-- UNESCO : 5 lues, 5 dans la zone, 5 retenues
+- UNESCO : 4 lues, 4 dans la zone, 4 retenues
 - Pacific International Lines : 10 lues, 10 dans la zone, 5 retenues
-- Plan International : 21 lues, 21 dans la zone, 13 retenues
-- EY : 273 lues, 68 dans la zone, 64 retenues, 56 au-delà du plafond
+- Plan International : 20 lues, 20 dans la zone, 13 retenues
+- EY : 271 lues, 68 dans la zone, 64 retenues, 56 au-delà du plafond
 - B2Gold : 4 lues, 4 dans la zone, 2 retenues
 - Nedbank : 30 lues, 29 dans la zone, 20 retenues, 12 au-delà du plafond
 - Yara : 5 lues, 4 dans la zone, 2 retenues
-- Engie : 601 lues, 3 dans la zone, 3 retenues
-- PNUD : 125 lues, 16 dans la zone, 6 retenues
-- UNFPA : 47 lues, 8 dans la zone, 2 retenues
+- Engie : 598 lues, 3 dans la zone, 3 retenues
+- PNUD : 120 lues, 17 dans la zone, 6 retenues
+- UNFPA : 46 lues, 8 dans la zone, 2 retenues
 - Norwegian Refugee Council : 67 lues, 26 dans la zone, 18 retenues, 5 au-delà du plafond
-- Save the Children : 98 lues, 26 dans la zone, 19 retenues, 9 au-delà du plafond
-- Catholic Relief Services : 56 lues, 23 dans la zone, 21 retenues, 7 au-delà du plafond
-- Barrick : 471 lues, 17 dans la zone, 6 retenues
-- WSP : 4446 lues, 20 dans la zone, 8 retenues, 2 au-delà du plafond
+- Save the Children : 96 lues, 26 dans la zone, 19 retenues, 9 au-delà du plafond
+- Catholic Relief Services : 54 lues, 23 dans la zone, 21 retenues, 7 au-delà du plafond
+- Barrick : 469 lues, 17 dans la zone, 6 retenues
+- WSP : 4445 lues, 19 dans la zone, 7 retenues, 1 au-delà du plafond
 - Safaricom : 2 lues, 2 dans la zone, 2 retenues
 - AGRA : 1 lues, 1 dans la zone, 1 retenues
-- Hilton : 4371 lues, 81 dans la zone, 32 retenues, 26 au-delà du plafond
+- Hilton : 4363 lues, 79 dans la zone, 30 retenues, 24 au-delà du plafond
 - American Bureau of Shipping : 146 lues, 3 dans la zone, 0 retenues
 - Technip Energies : 207 lues, 0 dans la zone, 0 retenues
-- Honeywell : 1199 lues, 13 dans la zone, 8 retenues, 2 au-delà du plafond
-- Nokia : 701 lues, 1 dans la zone, 1 retenues
+- Honeywell : 1196 lues, 12 dans la zone, 8 retenues, 2 au-delà du plafond
+- Nokia : 700 lues, 1 dans la zone, 1 retenues
 - Rawbank : 1 lues, 0 dans la zone, 0 retenues
 - Sun King : 189 lues, 162 dans la zone, 82 retenues, 78 au-delà du plafond
 - Globeleq : 1 lues, 1 dans la zone, 1 retenues
@@ -113,10 +110,10 @@
 - SpaceX (Starlink) : 3636 lues, 0 dans la zone, 0 retenues
 - Coca-Cola : 10 lues, 10 dans la zone, 6 retenues
 - Visa : non lu, HTTPError : HTTP Error 429: Too Many Requests
-- GE Vernova : 12 lues, 11 dans la zone, 11 retenues, 1 au-delà du plafond
-- Fondation Gates : 9 lues, 9 dans la zone, 9 retenues
+- GE Vernova : non lu, HTTPError : HTTP Error 429: Too Many Requests
+- Fondation Gates : non lu, HTTPError : HTTP Error 429: Too Many Requests
 - FHI 360 : non lu, HTTPError : HTTP Error 429: Too Many Requests
-- PATH : non lu, HTTPError : HTTP Error 429: Too Many Requests
+- PATH : 21 lues, 18 dans la zone, 16 retenues, 5 au-delà du plafond
 - Abbott : non lu, HTTPError : HTTP Error 429: Too Many Requests
 - Management Sciences for Health : 10 lues, 5 dans la zone, 5 retenues
 - Procter & Gamble : non lu, HTTPError : HTTP Error 429: Too Many Requests
@@ -125,48 +122,21 @@
 Aucun.
 
 ## Ajoutées
-- Agricultural Trials Lead, **One Acre Fund** (Nairobi, ke) [lien](https://oneacrefund.org/vacancies/?gh_jid=8267231)
-- Financial Reporting Specialist, **One Acre Fund** (Kigali, rw) [lien](https://oneacrefund.org/vacancies/?gh_jid=8299613)
-- Integrated Pest Management & Post-harvest Research Specialist, **One Acre Fund** (Rubengera, rw) [lien](https://oneacrefund.org/vacancies/?gh_jid=8484858)
-- Nigeria IT Operations and Tech Innovation Lead, **One Acre Fund** (Minna, ng) [lien](https://oneacrefund.org/vacancies/?gh_jid=8378751)
-- Nigeria Talent Acquisition Associate, **One Acre Fund** (Abuja, ng) [lien](https://oneacrefund.org/vacancies/?gh_jid=8411125)
-- Rwanda Agricultural Soil Junior Scientist, **One Acre Fund** (Rubengera, rw) [lien](https://oneacrefund.org/vacancies/?gh_jid=8419128)
-- Rwanda Audit Compliance Specialist, **One Acre Fund** (Kigali, rw) [lien](https://oneacrefund.org/vacancies/?gh_jid=8249183)
-- Rwanda Financial Analyst, **One Acre Fund** (Kigali, rw) [lien](https://oneacrefund.org/vacancies/?gh_jid=8510989)
-- Rwanda Investigations Specialist, **One Acre Fund** (Kigali, rw) [lien](https://oneacrefund.org/vacancies/?gh_jid=8462756)
-- Rwanda Legal and Compliance Associate, **One Acre Fund** (Kigali, rw) [lien](https://oneacrefund.org/vacancies/?gh_jid=8446151)
-- Rwanda Master Data and Integration Specialist, **One Acre Fund** (Kigali, rw) [lien](https://oneacrefund.org/vacancies/?gh_jid=8248758)
-- Rwanda Procurement Specialist, **One Acre Fund** (Kigali, rw) [lien](https://oneacrefund.org/vacancies/?gh_jid=8395342)
-- Tupande Agricultural Research and Extension Associate, **One Acre Fund** (Kakamega, ke) [lien](https://oneacrefund.org/vacancies/?gh_jid=8385003)
-- Tupande Facility Services Management Specialist, **One Acre Fund** (Nairobi, ke) [lien](https://oneacrefund.org/vacancies/?gh_jid=8508682)
-- Tupande Strategy & Operations Associate, **One Acre Fund** (Nairobi, ke) [lien](https://oneacrefund.org/vacancies/?gh_jid=8498253)
-- Uganda Agroforestry Lead, **One Acre Fund** (Jinja, ug) [lien](https://oneacrefund.org/vacancies/?gh_jid=8358985)
-- Uganda Head of Government Relations and Partnerships, **One Acre Fund** (Jinja, ug) [lien](https://oneacrefund.org/vacancies/?gh_jid=8405570)
-- Uganda Senior Procurement Specialist, **One Acre Fund** (Jinja or Mubende, ug) [lien](https://oneacrefund.org/vacancies/?gh_jid=8476212)
-- National Customer Manager, **DHL** (Johannesburg, za) [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV354980ENGLOBALEXTERNAL/)
-- Political affairs officer, **ONU** (Mogadishu, so) [lien](https://careers.un.org/jobSearchDescription/289998?language=en)
-- Associate finance officer, **ONU** (Addis-Abeba, et) [lien](https://careers.un.org/jobSearchDescription/290670?language=en)
-- Associate logistics officer, **ONU** (Addis-Abeba, et) [lien](https://careers.un.org/jobSearchDescription/289587?language=en)
-- National expert in health system governance and strategic positioning (UHIS), **Expertise France** (Le Caire, eg) [lien](https://expertise-france.gestmax.fr/16971/1/national-expert-in-health-system-governance-and-strategic-positioning-uhis-h-f/fr_FR)
-- National expert in women-responsive health financing and benefit-package design (UHIS), **Expertise France** (Le Caire, eg) [lien](https://expertise-france.gestmax.fr/16969/1/national-expert-in-women-responsive-health-financing-and-benefit-package-design-uhis-h-f/fr_FR)
-- National expert in strategic purchasing and health insurance (UHIA), **Expertise France** (Le Caire, eg) [lien](https://expertise-france.gestmax.fr/16966/1/national-expert-in-strategic-purchasing-and-health-insurance-uhia-h-f/fr_FR)
-- National expert in healthcare quality and accreditation (GAHAR), **Expertise France** (Le Caire, eg) [lien](https://expertise-france.gestmax.fr/16965/1/national-expert-in-healthcare-quality-and-accreditation-gahar-h-f/fr_FR)
-- (CDI) Operations Specialist, **Pacific International Lines** (ci) [lien](https://careers.pilship.com/job/%28CDI%29-Operations-Specialist/61654644/)
-- Bid Development Lead, **Plan International** (ke) [lien](https://jobs.plan-international.org/job/Nairobi-Bid-Development-Lead/1466933233/)
-- Risk and Compliance Officer, **Plan International** (ke) [lien](https://jobs.plan-international.org/job/Nairobi-Risk-and-Compliance-Officer/1467782733/)
-- Senior Country Expert - DAPP, **Plan International** (eg) [lien](https://jobs.plan-international.org/job/Cairo-Senior-Country-Expert-DAPP/1468237333/)
-- Project Officer, UNHCR - Livelihood, **Plan International** (eg) [lien](https://jobs.plan-international.org/job/Aswan-Project-Officer%2C-UNHCR-Livelihood/1468545333/)
-- Project Manager, UNHCR - Livelihood (Alexandria), **Plan International** (eg) [lien](https://jobs.plan-international.org/job/Alexandria-Project-Manager%2C-UNHCR-Livelihood-%28Alexandria%29/1467789033/)
-- Project Manager, Cairo Culinary Training Programme - DAPP, **Plan International** (eg) [lien](https://jobs.plan-international.org/job/Cairo-Project-Manager%2C-Cairo-Culinary-Training-Programme-DAPP/1467410233/)
-- UNHCR Child Protection Project Manager (Cairo), **Plan International** (eg) [lien](https://jobs.plan-international.org/job/Cairo-UNHCR-Child-Protection-Project-Manager-%28Cairo%29/1467686033/)
-- Security Analyst, **PNUD** (Mogadiscio, so) [lien](https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38731)
-- PBF Secretariat Programme Management Analyst, **PNUD** (Juba, ss) [lien](https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/38616)
-- National Consultancy: Public Finance Specialist - Integrated Development Financing Assessment and Strategy (IDFAS), **UNFPA** (ug) [lien](https://estm.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2003/job/38746)
-- Program Manager I - Emergency Response, **Catholic Relief Services** (ug) [lien](https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3002924)
-- Senior Project Officer - ICT4D (Nigerian Nationals Only), **Catholic Relief Services** (Abuja, ng) [lien](https://eipn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3003069)
+- People Development Manager, **Accor** (Sharm El-Sheikh, eg) [lien](https://jobs.smartrecruiters.com/accorhotel/744000169003299)
+- Responsable IA, **AGL** (ci) [lien](https://acareerbyagl.talent-soft.com/offre-de-emploi/emploi-responsable-ia_10820.aspx)
+- Regional Clinical Officer 3, REACH Malaria, **PATH** (et) [lien](https://path.wd1.myworkdayjobs.com/External/job/Ethiopia-Remote/Regional-Clinical-Officer-3--REACH-Malaria_JR2083)
 
 ## Retirées
-Aucune.
+- Responsable de l’Analyse et du Pilotage de Portefeuille, **Ecobank** (sn) [lien](https://fa-emqf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1004/job/1583) : retirée par l'employeur
+- Sales Manager / Sales Officer, **Dangote** (Lagos, ng) [lien](https://careers.dangote.com/job/DIL-HQ-Lagos-Sales-Manager-Sales-Officer-DIL/1378487757/) : retirée par l'employeur
+- Administration Specialist, **DHL** (Addis-Abeba, et) [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV396690ENGLOBALEXTERNAL/) : retirée par l'employeur
+- General Manager - Human Resources, **MTN** (bj) [lien](https://ehle.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/7993) : retirée par l'employeur
+- Information systems officer, P3, **ONU** (Kinshasa, cd) [lien](https://careers.un.org/jobSearchDescription/290265?language=en) : retirée par l'employeur
+- Human rights officer, P3, **ONU** (Goma, cd) [lien](https://careers.un.org/jobSearchDescription/290285?language=en) : retirée par l'employeur
+- Project Liaison Officer, **UNESCO** (Dakar, sn) [lien](https://careers.unesco.org/job/Dakar-Project-Liaison-Officer/1379814157/) : retirée par l'employeur
+- Principal Associate: Water Infrastructure Engineering, **WSP** (Le Cap, za) [lien](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100162) : retirée par l'employeur
+- Finance Director, **Hilton** (Lagos, ng) [lien](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/230904) : retirée par l'employeur
+- Human Resources Manager, **Hilton** (gh) [lien](https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/233803) : retirée par l'employeur
 
 ## À trancher
 - Commercial Yas Store Vohémar, **AXIAN Group** (Antananarivo, MG) : intitulé ambigu [lien](https://axian-group.csod.com/ux/ats/careersite/1/home/requisition/5918?c=axian-group)
@@ -235,7 +205,6 @@ Aucune.
 - Checker: Plumbago Tiger brands, **DHL** (Kempton Park, South Africa) : intitulé ambigu [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV392452ENGLOBALEXTERNAL/)
 - Gerente de Desenvolvimento de Negócios, **DHL** (Luanda, Angola) : intitulé ambigu [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV393690ENGLOBALEXTERNAL/)
 - Customer Service Gateway - Backline, **DHL** (Cairo, Egypt) : intitulé ambigu [lien](https://careers.dhl.com/global/en/job/DPDHGLOBALAV391784ENGLOBALEXTERNAL/)
-- SAP Superuser WM/EWM, **Reckitt** (Johannesburg, Gauteng, ZA, N/A) : intitulé ambigu [lien](https://careers.reckitt.com/job/Johannesburg-SAP-Superuser-WMEWM-Gaut-NA/1465361033/)
 - Caissiers, **Coris Bank** (Burkina Faso, BF) : intitulé ambigu [lien](https://ekhw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/397)
 - Dispatcher, **Vivo Energy** (Antananarivo, MG) : intitulé ambigu [lien](https://apply.workable.com/j/6EA254D8D8)
 - Young Talent Program, **Vivo Energy** (Kigali, RW) : intitulé ambigu [lien](https://apply.workable.com/j/AAD436AD67)
@@ -255,12 +224,10 @@ Aucune.
 - Commercial (e) Externe - Abobo Samaké, Abidjan, **Lapaire** (Abobo Samaké, Abobo Samaké, Côte d'Ivoir) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/D3doF9WXu4/Commercial-e-Externe-Abobo-Samak-Abidjan)
 - Commercial (e) Externe - Divo (Côte d'Ivoire), **Lapaire** (Divo, Divo, Côte d'Ivoire) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/vxrU3H9GXH/Commercial-e-Externe-Divo-Cte-DIvoire)
 - Livreur - Abidjan, Côte d'Ivoire, **Lapaire** (Abidjan, Abidjan, Côte d'Ivoire) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/bkv82GG171/Livreur-Abidjan-Cte-DIvoire)
-- Commercial(e) - Kinshasa, RD Congo, **Lapaire** (Kinshasa, RDC, Kinshasa, Congo, The Demo) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/p799oUTSom/Commerciale-Kinshasa-RD-Congo)
 - Optometrist or Ophthalmic Clinical Office, **Lapaire** (Kampala, Uganda) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/yyJGaLESIU/Optometrist-Or-Ophthalmic-Clinical-Office)
 - Opticien(ne) - Cote d'Ivoire, **Lapaire** (Abidjan, Côte d'Ivoire) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/dLUQlsa1SI/Opticienne-Cote-DIvoire)
 - Opticien(ne) -Conakry, Guinée, **Lapaire** (conakry, Conakry, Mali) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/C1dZQ6300C/Opticienne-Conakry-Guine)
 - Opticien(ne) -Conakry, Guinée, **Lapaire** (Conakry, Conakry, Guinea) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/Zd2XlneM0m/Opticienne-Conakry-Guine)
-- Opticien(ne) - Kinshasa, Congo RDC, **Lapaire** (Brazzaville, Brazzaville, Congo) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/vcE8vWKq0j/Opticienne-Kinshasa-Congo-RDC)
 - Opticien(ne) - Douala, Cameroun, **Lapaire** (Douala, Douala, Cameroon) : intitulé ambigu [lien](https://lapaireglasses.applytojob.com/apply/ISKYb13EhH/Opticienne-Douala-Cameroun)
 - MCTC - Candidature spontanée, **SociumJob** (Matadi, CD) : intitulé ambigu [lien](https://sociumjob.com/jobs/candidature-spontanee-matadi-corridor-terminaux-a-conteneurs-sa-(mctc)-1791441295132)
 - Back office commercial reseau, **TotalEnergies** (Gabon) : intitulé ambigu [lien](https://jobs.totalenergies.com/fr_FR/careers/JobDetail/BACK-OFFICE-RESEAU-H-F/88714)
@@ -282,9 +249,9 @@ Aucune.
 - Adjoint.e Représentant.e Multi Pays pour l'Afrique de l'Ouest, basé.e à Dakar, **IMPACT Initiatives** (Dakar, Senegal) : intitulé ambigu [lien](https://impactinitiatives.teamtailor.com/jobs/8849032-adjoint-e-representant-e-multi-pays-pour-l-afrique-de-l-ouest-base-e-a-dakar-candidats-externes)
 - FX Trader, **Nala** (Nairobi, KE) : intitulé ambigu [lien](https://apply.workable.com/j/52B06721C8)
 - SAP IT Support, **Olam Agri** (CI) : intitulé ambigu [lien](https://careers.olamagri.com/job/SAP-IT-Support/62338344/)
-- Shift Miller, **Olam Agri** (NG) : intitulé ambigu [lien](https://careers.olamagri.com/job/Shift-Miller/61099344/)
 - HRBP, Commercial & Supply Chain, **Olam Agri** (NG) : intitulé ambigu [lien](https://careers.olamagri.com/job/HRBP%2C-Commercial-&-Supply-Chain/58383344/)
 - Wheat Operation Executive, **Olam Agri** (NG) : intitulé ambigu [lien](https://careers.olamagri.com/job/Wheat-Operation-Executive/61128844/)
+- Shift Miller, **Olam Agri** (NG) : intitulé ambigu [lien](https://careers.olamagri.com/job/Shift-Miller/61099344/)
 - (CDI) Business Development Executive, **Pacific International Lines** (Côte d'Ivoire) : intitulé ambigu [lien](https://careers.pilship.com/job/%28CDI%29-Business-Development-Executive/61652344/)
 - (CMR) Customer Service Executive, **Pacific International Lines** (Cameroon) : intitulé ambigu [lien](https://careers.pilship.com/job/%28CMR%29-Customer-Service-Executive/61774944/)
 - (SA) National Dry Customer Service Executive (JNB), **Pacific International Lines** (South Africa) : intitulé ambigu [lien](https://careers.pilship.com/job/%28SA%29-National-Dry-Customer-Service-Executive-%28JNB%29/62618844/)
@@ -337,12 +304,13 @@ Aucune.
 
 ## Écartées
 - trop ancienne : 876
-- poste hors cible : 682
-- réservée aux candidats internes : 29
+- poste hors cible : 677
+- réservée aux candidats internes : 30
 - date limite passée : 16
 - recrutement local : 8
 - Visa non lu : 1
+- GE Vernova non lu : 1
+- Fondation Gates non lu : 1
 - FHI 360 non lu : 1
-- PATH non lu : 1
 - Abbott non lu : 1
 - Procter & Gamble non lu : 1
